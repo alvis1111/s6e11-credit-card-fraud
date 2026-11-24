@@ -1,0 +1,68 @@
+START xgb_bin1024 0
+RESULT {"variant": "xgb_bin1024", "fold": 0, "auc": 0.9464532539947539, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9462824394306698, "0.3": 0.9463461821005228, "0.5": 0.9464091694076154}, "best_iteration": 4331, "seconds": 29.513160228729248}
+START xgb_full 0
+RESULT {"variant": "xgb_full", "fold": 0, "auc": 0.9466449669285553, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9463304966664022, "0.3": 0.9464351097460493, "0.5": 0.9465457781617383}, "best_iteration": 4284, "seconds": 19.387019872665405}
+START xgb_onehot 0
+RESULT {"variant": "xgb_onehot", "fold": 0, "auc": 0.9461387526477135, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9462411245069879, "0.3": 0.9462625202349018, "0.5": 0.946266160275202}, "best_iteration": 4340, "seconds": 18.65189814567566}
+START xgb_slow 0
+RESULT {"variant": "xgb_slow", "fold": 0, "auc": 0.9462205789507412, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9462337822566126, "0.3": 0.9462549386308944, "0.5": 0.9462684760993042}, "best_iteration": 10547, "seconds": 46.565683126449585}
+START lgb4 0
+RESULT {"variant": "lgb4", "fold": 0, "auc": 0.9465057346099461, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9463330145422718, "0.3": 0.946430226310258, "0.5": 0.9465133348648856}, "best_iteration": 4478, "seconds": 66.68361687660217}
+START lgb7 0
+RESULT {"variant": "lgb7", "fold": 0, "auc": 0.9460715937487484, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9462928559763968, "0.3": 0.9463436828755859, "0.5": 0.9463504687064787}, "best_iteration": 3095, "seconds": 58.09037518501282}
+START cat4 0
+Default metric period is 5 because AUC is/are not implemented for GPU
+RESULT {"variant": "cat4", "fold": 0, "auc": 0.944613889719244, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9461527315215228, "0.3": 0.9460248514037477, "0.5": 0.9457642108408949}, "best_iteration": 4223, "seconds": 58.19447183609009}
+START gam 0
+RESULT {"variant": "gam", "fold": 0, "auc": 0.9441303487551833, "baseline_auc": 0.9462017244123624, "blend_auc": {"0.15": 0.9462448733443937, "0.3": 0.9461648950379149, "0.5": 0.9458836607372401}, "best_iteration": 549, "seconds": 46.23980641365051}
+START gam_pair 0
+Traceback (most recent call last):
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\round3\run.py", line 142, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\round3\run.py", line 129, in main
+    model.fit(a,y[i]);vp=model.predict_proba(b)[:,1];tp=model.predict_proba(c)[:,1]
+    ~~~~~~~~~^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\pipeline.py", line 636, in fit
+    Xt = self._fit(
+        X, y, routed_params, raw_params=params, callback_ctx=callback_ctx
+    )
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\pipeline.py", line 565, in _fit
+    X, fitted_transformer = fit_transform_one_cached(
+                            ~~~~~~~~~~~~~~~~~~~~~~~~^
+        cloned_transformer,
+        ^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        callback_ctx=subcontext,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\memory.py", line 326, in __call__
+    return self.func(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\pipeline.py", line 1593, in _fit_transform_one_with_callbacks
+    Xt, transformer = _fit_transform_one(
+                      ~~~~~~~~~~~~~~~~~~^
+        transformer, X, y, weight, message_clsname, message, params
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\pipeline.py", line 1566, in _fit_transform_one
+    res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\_set_output.py", line 319, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\compose\_column_transformer.py", line 968, in fit_transform
+    self._validate_transformers()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\compose\_column_transformer.py", line 493, in _validate_transformers
+    self._validate_names(names)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\metaestimators.py", line 99, in _validate_names
+    raise ValueError(
+        "Estimator names must not contain __: got {0!r}".format(invalid_names)
+    )
+ValueError: Estimator names must not contain __: got ['merchant_risk_score__velocity_score', 'cvv_retry_count__velocity_score', 'amount_usd__velocity_score', 'customer_age__merchant_risk_score', 'cvv_retry_count__merchant_risk_score']

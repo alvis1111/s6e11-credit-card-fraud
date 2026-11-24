@@ -1,0 +1,23 @@
+[    8s] tokens built
+inner fit 503971, inner val 55997, outer val 139992
+[   16s] hashed: train (503971, 262144) nnz/row 45
+{
+  "solver": "liblinear",
+  "C": 1.0,
+  "tol": 0.0001,
+  "max_iter": 200,
+  "fit_seconds": 19.7,
+  "n_iter": 17,
+  "converged": true,
+  "convergence_warnings": [],
+  "inner_auc_margin": 0.8608317663102963,
+  "inner_logloss_stable": 0.06656700801931173,
+  "coef_norm": 20.029896608427475,
+  "margin_p01": -10.229736254578967,
+  "margin_p50": -5.383390118584089,
+  "margin_p99": -1.3692556576905859,
+  "margin_min": -13.241648433199607,
+  "margin_max": 2.0565453493532115,
+  "rows_below_minus745": 0,
+  "seconds_total": 36.0
+}

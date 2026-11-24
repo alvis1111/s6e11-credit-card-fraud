@@ -1,0 +1,19 @@
+{
+  "competition": "playground-series-s6e11",
+  "public_score": 0.94792,
+  "previous_public_score": 0.94762,
+  "public_score_gain": 0.00030,
+  "oof_auc": 0.9476991980688453,
+  "score_source": "user_report_in_chat",
+  "recorded_date": "2026-11-01",
+  "timezone": "Asia/Shanghai",
+  "kaggle_submission_ref": null,
+  "submission_file": "submissions/submission_best_0.94792.csv",
+  "sha256": "cb5fe7f6454cdfc28969ac7dcc6e72133be9112a45f310c829ca067d06f5a2be",
+  "blend_weights": {
+    "lgb_old": 0.05,
+    "xgb_old": 0.07,
+    "cat_old": 0.08,
+    "xgb_depth2": 0.80
+  }
+}

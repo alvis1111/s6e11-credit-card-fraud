@@ -1,0 +1,10 @@
+fold 0 done
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+candidate_vs_control     fold_mean -0.000000476 pooled -0.000000475 folds 2/5
+candidate_vs_k1          fold_mean -0.000010878 pooled -0.000010879 folds 1/5
+unusual_only_vs_z        fold_mean +0.000000151 pooled +0.000000152 folds 2/5
+unusual_only_vs_k1       fold_mean +0.000000151 pooled +0.000000152 folds 2/5
+GATES {"candidate_vs_control": false, "candidate_vs_k1": false, "unusual_only_vs_z": false, "unusual_only_vs_k1": false}

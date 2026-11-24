@@ -1,0 +1,5 @@
+LLR alone AUC on all 699,960 train rows: 0.933503
+tree base        0.943692306  folds 0.941725 0.945156 0.948688 0.944482 0.938947
+tree base+llr    0.942294564  folds 0.941124 0.943400 0.947066 0.942029 0.938528
+10% llr            0.952424582  delta -0.000140552  folds 1/5
+10% tree_plus_llr  0.952473261  delta -0.000091874  folds 1/5

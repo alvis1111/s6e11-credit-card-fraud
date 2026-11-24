@@ -1,0 +1,201 @@
+{
+  "inputs": {
+    "bundle": {
+      "path": "experiments/2026-11-14_public_lm_recheck/data/bundle/rank1_q17_streams.npz",
+      "sha256": "0fe4ab1263a673c8065d7145590b92da440263161bf860ce45f2976b5c4fa56f",
+      "bytes": 64574677
+    },
+    "wide_oof": {
+      "path": "experiments/2026-11-11_part12_wide_lm/data/wide_lm_stack_nested.npy",
+      "sha256": "69375871698f1adf2b4c666fc7f5180edf00ac6836668353b8e7e4ca43eb2722",
+      "bytes": 5599808
+    },
+    "wide_te": {
+      "path": "experiments/2026-11-11_part12_wide_lm/data/wide_lm_stack_test.npy",
+      "sha256": "b37471e6c34a50715284e807d68e15e5f3ad033e72400904f27876b24041f8cc",
+      "bytes": 2400000
+    },
+    "tabm_oof": {
+      "path": "experiments/2026-11-18_new_oof_hunt/data/busyaprime/tabm_oof.npy",
+      "sha256": "aa0f917f7a4727377cbd349970cc45240137d2a5e589c1ab00a33972789eafcd",
+      "bytes": 2799968
+    },
+    "tabm_test": {
+      "path": "experiments/2026-11-18_new_oof_hunt/data/busyaprime/tabm_test.npy",
+      "sha256": "bb8be80481656526e179e4132cc1e1a5086ffb685c88c39cbad905b10b23a94b",
+      "bytes": 1200064
+    },
+    "v15_sub": {
+      "path": "experiments/2026-11-17_cv_replay_audit/data/board/yekenot_realmlp_pytabkit_v15_submission.csv",
+      "sha256": "b1462d0c7f64a48a4739acc4e68673d63e4648660744acb734b6770bc5207055",
+      "bytes": 8569042
+    },
+    "v28_sub": {
+      "path": "experiments/2026-11-17_cv_replay_audit/data/board/yekenot_realmlp_pytorch_v28_submission.csv",
+      "sha256": "c8ff11aeedb8e7a6268a1617ae14133f2dc7fa347a581f3cceed0ac6d44bfc98",
+      "bytes": 8473513
+    },
+    "base_ours": {
+      "path": "experiments/2026-11-17_cv_replay_audit/data/board/goodpjw2008_v9_submission.csv",
+      "sha256": "4d88b6f6dc7612df8d5ff9d77799748815b79f9762103341c0be48aa3dd45c1d",
+      "bytes": 7880432
+    },
+    "base_bhuv": {
+      "path": "experiments/2026-11-17_cv_replay_audit/data/board/bhuvannr_step10_submission.csv",
+      "sha256": "ce020d84c6279f5946f94983db6fe68b96a0dd96b5809d0a96ecd263fe586703",
+      "bytes": 7880432
+    },
+    "stack": {
+      "path": "experiments/2026-11-17_cv_replay_audit/data/board/alexchilton_v23_submission.csv",
+      "sha256": "36686835b6ca3bd805ef578fc50cd62b3cbbe4d2a70275e50d6c38c072d4ad77",
+      "bytes": 7880392
+    },
+    "bank": {
+      "files": 140,
+      "digest": "ddd0b8e8112d49846e415a4ddbead968bce6d50fb8f351785f21a8053f420538"
+    }
+  },
+  "author_checks": [
+    {
+      "step": "step B",
+      "ours": 2.96,
+      "author": 3.0,
+      "folds_up": 4,
+      "author_folds_up": 4,
+      "matches": true
+    },
+    {
+      "step": "step A",
+      "ours": 9.94,
+      "author": 9.9,
+      "folds_up": 5,
+      "author_folds_up": 5,
+      "matches": true
+    },
+    {
+      "step": "1.5 x step B",
+      "ours": 2.78,
+      "author": 2.8,
+      "folds_up": 4,
+      "author_folds_up": 4,
+      "matches": true
+    },
+    {
+      "step": "step C",
+      "ours": 10.65,
+      "author": 10.7,
+      "folds_up": 5,
+      "author_folds_up": 5,
+      "matches": true
+    },
+    {
+      "step": "v19",
+      "ours": -9.45,
+      "author": -9.4,
+      "folds_up": 1,
+      "author_folds_up": 1,
+      "matches": true
+    },
+    {
+      "step": "step D",
+      "ours": 16.47,
+      "author": 16.5,
+      "folds_up": 5,
+      "author_folds_up": 5,
+      "matches": true
+    },
+    {
+      "step": "v20",
+      "ours": 11.46,
+      "author": 11.5,
+      "folds_up": 4,
+      "author_folds_up": 4,
+      "matches": true
+    },
+    {
+      "step": "step E",
+      "ours": 6.72,
+      "author": 6.7,
+      "folds_up": 4,
+      "author_folds_up": 4,
+      "matches": true
+    },
+    {
+      "step": "step F",
+      "ours": -8.18,
+      "author": -8.2,
+      "folds_up": 0,
+      "author_folds_up": 0,
+      "matches": true
+    }
+  ],
+  "limits": [
+    "OOF side is in-sample: the step weights saw all five folds",
+    "base_ours / base_bhuv / stack have no OOF and are replayed from a test-side linear fit",
+    "step weights were chosen with public scores in the model"
+  ],
+  "fold_vector_agreement_with_seed42": 1.0,
+  "replay_r2": {
+    "stack": 0.9987465731087493,
+    "base_ours": 0.9875983744646358,
+    "base_bhuv": 0.9872773925376848
+  },
+  "oof_levels": {
+    "0.95442 base (TOP_O)": 0.9518512533523347,
+    "step B": 0.9518808179384614,
+    "1.5x step B": 0.9518790685723185,
+    "step C": 0.9519855908501903,
+    "v19": 0.9517567844731836,
+    "step D": 0.9519214636665255,
+    "v20": 0.9518713526669133,
+    "step E": 0.9519385456538969
+  },
+  "comparisons": {
+    "step_e_vs_primary": {
+      "candidate": "step E OOF vs primary(K1+0.15delta)",
+      "auc": 0.9519385456538969,
+      "baseline_auc": 0.9527175531638284,
+      "delta": -0.0007790075099315397,
+      "per_fold": [
+        -0.0010207717454290277,
+        -0.0011137786197384925,
+        -0.00035988932616315417,
+        -0.0007459162652054818,
+        -0.0005554087377654948
+      ],
+      "folds_better": 0,
+      "spearman": 0.9930671086027575
+    },
+    "step_e_vs_k1": {
+      "candidate": "step E OOF vs K1",
+      "auc": 0.9519385456538969,
+      "baseline_auc": 0.9526642487071364,
+      "delta": -0.0007257030532394904,
+      "per_fold": [
+        -0.0009959038356062155,
+        -0.0010818523272598801,
+        -0.00024036847297781438,
+        -0.0007297837775607219,
+        -0.00046236728745119304
+      ],
+      "folds_better": 0,
+      "spearman": 0.9915668135137761
+    },
+    "primary_folds": [
+      0.9517379241857318,
+      0.9527079822243849,
+      0.9576555166526733,
+      0.9527663972412801,
+      0.9486939197660795
+    ],
+    "step_e_folds": [
+      0.9507171524403027,
+      0.9515942036046464,
+      0.9572956273265102,
+      0.9520204809760746,
+      0.948138511028314
+    ]
+  },
+  "step_e_oof_auc": 0.9519385456538969,
+  "primary_oof_auc": 0.9527175531638284
+}

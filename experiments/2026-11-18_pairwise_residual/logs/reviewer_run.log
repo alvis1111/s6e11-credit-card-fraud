@@ -1,0 +1,14 @@
+{
+  "k1_auc": 0.9526642487071364,
+  "candidate_auc": 0.9526585655666804,
+  "pooled_delta": -5.683140456014257e-06,
+  "fold_deltas": [
+    -1.3055652656968064e-05,
+    2.9425011170980397e-06,
+    -9.616727515537882e-06,
+    -1.273944517432568e-06,
+    -1.3205522436443573e-05
+  ],
+  "passed": false,
+  "limitation": "Exploratory meta-level test on previously used folds; K1 upstream was not retrained."
+}

@@ -1,0 +1,71 @@
+{
+  "experiment": "2026-11-20_lm_update_check",
+  "files": [
+    {
+      "path": "data/lm_member.py",
+      "bytes": 24618,
+      "sha256": "e090cfe92942abf4af45797df50f7ccb92dff7d992eb1e35a144a6543e831a7f",
+      "role": "script"
+    },
+    {
+      "path": "data/lm_oof.npy",
+      "bytes": 2799968,
+      "sha256": "181ceac8f3a48fcf9a1702e1222ee13178f0688a28c1aff22c8f881532ea981a",
+      "role": "data"
+    },
+    {
+      "path": "data/lm_test.npy",
+      "bytes": 1200064,
+      "sha256": "3168779be644a530c6bdc4c141cae168bfc2feb01ac21090c917cc978a7687d3",
+      "role": "data"
+    },
+    {
+      "path": "data/lm_test_fold0.npy",
+      "bytes": 1200064,
+      "sha256": "2341e5f26af88e2e73bd8e1fe11b61373b23c00c7314849b4d2d41bd88d75893",
+      "role": "data"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 804,
+      "sha256": "e63cded25262c9f029731b6edf1427531dbcec58fda6b0696ce490c31cf5e5c0",
+      "role": "doc"
+    },
+    {
+      "path": "logs/check.log",
+      "bytes": 452,
+      "sha256": "3cfef55c32cf6a33a718f6ff9b1df0ad9896abf584e70b1fa7b95dbe5f2b39a7",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2041,
+      "sha256": "a24b5d401322a5cd7a67ef27547d077b4047b8092765d35a4ade19e847a59454",
+      "role": "doc"
+    },
+    {
+      "path": "results/lm_update.json",
+      "bytes": 450,
+      "sha256": "3e0efdbe58884b82dc71f21faa8f5edc64a7fb6889137f1255516e08bde6c1c9",
+      "role": "result"
+    },
+    {
+      "path": "scripts/check_lm_update.py",
+      "bytes": 2073,
+      "sha256": "ca274d60ce5677ec231520818d091c810543baad0bae8205687d764381381d8b",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 9,
+    "bytes": 5230534,
+    "by_role": {
+      "script": 2,
+      "data": 3,
+      "result": 1,
+      "doc": 2,
+      "other": 1
+    }
+  }
+}

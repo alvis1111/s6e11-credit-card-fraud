@@ -1,0 +1,484 @@
+{
+  "experiment": "2026-11-04_combo_te",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1996,
+      "sha256": "ce95023b85a63701a80d7105c7816199f732a0e2926769902077970cff0ca75f",
+      "role": "doc"
+    },
+    {
+      "path": "results/combo_screening.json",
+      "bytes": 5244,
+      "sha256": "07998ab7694c7a2dba7580bf6633513408619ed7333f74ee1f88c1e860bbfc67",
+      "role": "result"
+    },
+    {
+      "path": "results/outer0_card_auth_stacked.npz",
+      "bytes": 2334900,
+      "sha256": "bffeb1d1fd6c7120de54284ac1ed73513eb069253e27f1e2103aea22e65034f6",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_channel_device_stacked.npz",
+      "bytes": 2334684,
+      "sha256": "d90cd8b2294d375c24e13389b2bc62a78c441cc8cb957453d478ad87a4f331d4",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_merchant_card_stacked.npz",
+      "bytes": 2334635,
+      "sha256": "ba70317bbc615e6aef53317d250f34160d32abf300c581245a750bbf02c3b109",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_merchant_channel_stacked.npz",
+      "bytes": 2334793,
+      "sha256": "cb2a680ebadb1dd8dfee681ae5faf2224c6f71b2297b8a3dcd515aae99c27e0c",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_single_control.npz",
+      "bytes": 2334869,
+      "sha256": "711f7e261d980c06032a24123257d60a5aa749ee19f8de06c2cf9826404f68c1",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_card_auth_stacked.npz",
+      "bytes": 2334609,
+      "sha256": "0fa30f4b95c18ebb8c58390b8e5fa0d41c1311e11f4d054e5e81aca7697608ec",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_channel_device_stacked.npz",
+      "bytes": 2334672,
+      "sha256": "c54bc378396675671a7a4a4acd922ffc8d008fdfa1f9b3bc25a3e62863079bb5",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_merchant_card_stacked.npz",
+      "bytes": 2334762,
+      "sha256": "7982301e7adad2343575613c0e8b6c186ae2313656bd63cf6ade2cd6c5e21f6c",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_merchant_channel_stacked.npz",
+      "bytes": 2334850,
+      "sha256": "8be884bf53435f29905a55807db64866fd93483c99403a11598830e8456591c4",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_single_control.npz",
+      "bytes": 2334691,
+      "sha256": "21e0741bbd3954ed26e2ff69b83d91a4dba11129214afb59a2700f12d4662c5d",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner0_seed0.json",
+      "bytes": 794,
+      "sha256": "f41e66da0367b6f492f96ff6fdce6fb9bd395b6785b29bcc2400e994b0cacf4e",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner0_seed0.npz",
+      "bytes": 2552254,
+      "sha256": "f38e831e130f17aa2b7ad035021e1d733365345799b2227d0951ee45ab31c9c8",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner1_seed0.json",
+      "bytes": 794,
+      "sha256": "c7b0ace1f9b305a3cd13a909fc77ff65c4c3f0115f8f3681e84dcbbcb561ce3c",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner1_seed0.npz",
+      "bytes": 2552740,
+      "sha256": "1960e2b985263a4b2f283e2ce68c29121f08733991864ba264152f40ecefaa29",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner2_seed0.json",
+      "bytes": 794,
+      "sha256": "47548d3ab5f8a5e7e638fb6089842603c5de45533d9a11a98925e5717218c1ae",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner2_seed0.npz",
+      "bytes": 2553431,
+      "sha256": "11dfb9633602ca7453bf2d357e6fd2e330a492838da2430fb05bdaad2c61912e",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner3_seed0.json",
+      "bytes": 794,
+      "sha256": "ef3cd8654475053d85cb508aed5581fd058d5c716f16b7296a2b2bb36e7805ae",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_card_auth_inner3_seed0.npz",
+      "bytes": 2554522,
+      "sha256": "f72380635b867e30dbb772626a65f300a6d33abc514ac7a1ab65bc9d45f24f07",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner0_seed0.json",
+      "bytes": 798,
+      "sha256": "51c6f2f2bb6b5b560d8358b942622271a998b56e774e39a949cc127d36e28ac0",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner0_seed0.npz",
+      "bytes": 2552429,
+      "sha256": "edf2f2c5107fc656d5610748cc0a9ce7873d667adcb0d773db676fd649cbadc7",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner1_seed0.json",
+      "bytes": 797,
+      "sha256": "b667475b99513c5faaba0feeccadfe7232a5397572ac8626df9c50530de6faf7",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner1_seed0.npz",
+      "bytes": 2552763,
+      "sha256": "9e3ccad6396a884a1d5a5c9ebd3c4aefbdc4ee754903823fd5de26979dbaf126",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner2_seed0.json",
+      "bytes": 797,
+      "sha256": "216803a432484bfe1ce1d1b65f87e22cd8e146b67525ed3828a0fd74702eb4fb",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner2_seed0.npz",
+      "bytes": 2553504,
+      "sha256": "bb60716305ee358f07cfbaa10efc2ccfea978f248ecdf77d46d0e93be56be02e",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner3_seed0.json",
+      "bytes": 797,
+      "sha256": "78da501b7cd38c354f31d2627262727e134ee02e3cfc26976c4371be01a1c894",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_channel_device_inner3_seed0.npz",
+      "bytes": 2553011,
+      "sha256": "3c1fca29d2fdfa13f1478d3b8b199a8a73b3f652bfe97d602797ffe805c8ad56",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner0_seed0.json",
+      "bytes": 804,
+      "sha256": "42d6b4d0e3f799f39f575fbe11a712193495770e56b2a4c13efec3488bcac5ae",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner0_seed0.npz",
+      "bytes": 2552125,
+      "sha256": "b7632e5b7fd11f270b9fbea5ad7bb7f7b92b95634383a045e8940be43441a797",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner1_seed0.json",
+      "bytes": 804,
+      "sha256": "4932c8c7c8d00dcd4cb86e2b38ea1ea963ff92986dffbb0a37769bd7e7ba9343",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner1_seed0.npz",
+      "bytes": 2552730,
+      "sha256": "ec406f5a5f4692392927aa138a3ef1fea6e875c2de9df3b56375621df7fa2313",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner2_seed0.json",
+      "bytes": 804,
+      "sha256": "98f8eef1970d22a2d108b2e9613209a48bc4a16a747be9234c158c8ef08308a4",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner2_seed0.npz",
+      "bytes": 2553270,
+      "sha256": "f787bb9bed8d5a13cee1a13f4dcc492f0582ba48d12356a1e9d9a973a77c3076",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner3_seed0.json",
+      "bytes": 804,
+      "sha256": "3574a35789199c0f1b2a2b64ad81bc26d724d53b25c6365fbfd7939cae6a1a21",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_card_inner3_seed0.npz",
+      "bytes": 2553168,
+      "sha256": "8b18d2e4079a5645120e502d877d0fd4cf87720be69eaffc0ad86d6ec9db3b69",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner0_seed0.json",
+      "bytes": 805,
+      "sha256": "f8d14a58610491c54223d51be7135065c8f16f8991ba79bffbb6c71a1d31e4f8",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner0_seed0.npz",
+      "bytes": 2552724,
+      "sha256": "48676f0895f6b749a70765d4f77f40079531403ae5cbee9777a3ef55f1da997a",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner1_seed0.json",
+      "bytes": 805,
+      "sha256": "ee57864782f85549f9cf982731cbd67554052826e3f46b202304f4bbb7b3a627",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner1_seed0.npz",
+      "bytes": 2552902,
+      "sha256": "dd31e6b9f5123934dac7faadaade6d94229d072d7636948621660f2a52c893e7",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner2_seed0.json",
+      "bytes": 805,
+      "sha256": "d69de1790b56720e17a8b3338214c359c9b278f8cf9d7cd466892f12b63e92f6",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner2_seed0.npz",
+      "bytes": 2552985,
+      "sha256": "336c017877eb26b71c578642d960737115c978f655f82fb54b294f9dcebd20c4",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner3_seed0.json",
+      "bytes": 804,
+      "sha256": "f4465c63ae80089d1c6406ab0f081ea7252d88cec49f9b368c67b0b0f54118f6",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_merchant_channel_inner3_seed0.npz",
+      "bytes": 2553327,
+      "sha256": "b9e810621eed6ed815b7c334ecb5fe1760cda8143e3a823931ad8b175f830f29",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner0_seed0.json",
+      "bytes": 794,
+      "sha256": "edd2eee5059e64f3b5187c974446d86e51a78958c007cb815255cc3a3611656b",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner0_seed0.npz",
+      "bytes": 2552374,
+      "sha256": "d597027e8773d3548fdae1a862c23d07200c5bae64a13fc86d477ad32a59469b",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner1_seed0.json",
+      "bytes": 794,
+      "sha256": "a15f41626bf28bdd4045d5271f0a8a59e505553583bab0f3366cbe8c88a2845b",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner1_seed0.npz",
+      "bytes": 2552394,
+      "sha256": "d52b800bc59c896ddabf0ae25a9af6450047e3cbf37b6e35e7d8a0789a347802",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner2_seed0.json",
+      "bytes": 794,
+      "sha256": "dbe8b4d9ccbed29740a1424b880560e297138b587d02af90b23163f12d93345e",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner2_seed0.npz",
+      "bytes": 2553778,
+      "sha256": "bc2edb9d3506cbf162d9233067c9b3ee583d3e13d7aff9139b0d3d3313fad179",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner3_seed0.json",
+      "bytes": 794,
+      "sha256": "835c04c9ca1ec6be7064aef4d751e5de21cae1c888de7a01dd6b2793aed973e3",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_card_auth_inner3_seed0.npz",
+      "bytes": 2552908,
+      "sha256": "4cf94a54aaa5cb5251d7f8d7e767eed9011df761d625ed3a677cc47318c684fd",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner0_seed0.json",
+      "bytes": 797,
+      "sha256": "99e774750f9ec5695876af1348cea758d3edc388ad394f098ca68be50cb968ef",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner0_seed0.npz",
+      "bytes": 2553182,
+      "sha256": "20dcf0720a6bcfbe151b0aacfd2b07cb092ba9efdead2bc9afd76f2136d8e858",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner1_seed0.json",
+      "bytes": 798,
+      "sha256": "0e6d585426a430acf3ec54872210f8fd5bbc256c3368ad7e87a9be04905ddbc3",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner1_seed0.npz",
+      "bytes": 2552212,
+      "sha256": "8ab07c82278f3007ac3d49350fdc17fe6dfd6155a92c62a8bc169ef2d24f2f1b",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner2_seed0.json",
+      "bytes": 797,
+      "sha256": "00068979efd186ca62d5b590a32a9467aa97f17cc895583d79b02a842da45f7e",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner2_seed0.npz",
+      "bytes": 2553332,
+      "sha256": "e0525c56456131cbc543ceb2c2c87ce29fd96dd570d4ea7a6224dcbbd9b61f52",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner3_seed0.json",
+      "bytes": 798,
+      "sha256": "da78d7f4ccf19bd5daed9c45cfa2d137434de5a7fa69ca9968f4c14812eeb930",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_channel_device_inner3_seed0.npz",
+      "bytes": 2552899,
+      "sha256": "8c2ec8c492347c52ee20f3c06501517197e68039735a854681236a8859e66253",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner0_seed0.json",
+      "bytes": 804,
+      "sha256": "ef3519b2cd7a52846760ff2a4a05d2053c67c7bbff96dd2467e9e4ff4f6e4642",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner0_seed0.npz",
+      "bytes": 2553316,
+      "sha256": "133bb1562eb4caa1deceeab988fb5b34d358b0d0c30497bc6887558fd1108eef",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner1_seed0.json",
+      "bytes": 804,
+      "sha256": "a71a22dc8875a4dd95f0c6f53e003ee11abb0ad82f0d935f84baf6bdc4300856",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner1_seed0.npz",
+      "bytes": 2552675,
+      "sha256": "98662341cf659b64e97fb056fef800dd974890854526c7c6ce6dc8a64f4a8c56",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner2_seed0.json",
+      "bytes": 804,
+      "sha256": "b015cf9a68cdbadab5455d367aa76c327a8310a01c145e646fe3a4f1518f5d62",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner2_seed0.npz",
+      "bytes": 2553369,
+      "sha256": "a40ae064fea6c917bace5be2538111536f523070a1dee0e3b2efc8e6a9d77d8c",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner3_seed0.json",
+      "bytes": 804,
+      "sha256": "9af076718b5ed87e263a28261e85eb1c15a7dda1d0fcd8f7ba97539e912b2dad",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_card_inner3_seed0.npz",
+      "bytes": 2553033,
+      "sha256": "b8631d8bc6ae3d4f77c1181e43b253488fed9b105792dbe44d69f7147d985474",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner0_seed0.json",
+      "bytes": 803,
+      "sha256": "85cda66627a3edf2ae7bd6ed356d30d3f7750172e72a9cadefe65fc8ed762a78",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner0_seed0.npz",
+      "bytes": 2553146,
+      "sha256": "3c55cdb39dbaab1d3c031eade5a422c3fb5a1c21c5dd640c386b462780f78eae",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner1_seed0.json",
+      "bytes": 806,
+      "sha256": "244416e89cd0d3d07c6d353251a285f7c8dc7291a33bdd85b2b5fdcbf9156a48",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner1_seed0.npz",
+      "bytes": 2552246,
+      "sha256": "10e4bc3cb8fc18b005fc6df8df91574097582536786922fb603a8c47b9ccaf27",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner2_seed0.json",
+      "bytes": 805,
+      "sha256": "80bb913a1886daece3929d1d4a7c25d79e3a1c420be5f428925980573845a217",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner2_seed0.npz",
+      "bytes": 2553577,
+      "sha256": "c94fedd77e8f4a430591257999f59471d44a28213d065a1513d77377326cefc6",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner3_seed0.json",
+      "bytes": 805,
+      "sha256": "92623e63202a594b1368a9417a3c65abbee848dadf7e7559635ede3ddc411989",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_merchant_channel_inner3_seed0.npz",
+      "bytes": 2552836,
+      "sha256": "8f7208471b321c54c69a16c85c17a9f1c06712e162e37a2c64cf5a3acf24703c",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate_combos.py",
+      "bytes": 9527,
+      "sha256": "8c5d93f128d4d6db10dff394a22bd6a1733beeab6e0fd385cdda0263454d2b05",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_combo_te.py",
+      "bytes": 6405,
+      "sha256": "7548398b5ef282bff283d660fbf30233b14917e57ceb21f2eecc074ec852fe32",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 78,
+    "bytes": 105091400,
+    "by_role": {
+      "script": 2,
+      "data": 42,
+      "result": 1,
+      "doc": 33,
+      "other": 0
+    }
+  }
+}

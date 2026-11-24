@@ -1,0 +1,25 @@
+{
+  "public_score": 0.95388,
+  "previous_public_best": 0.95347,
+  "public_delta": 0.00041,
+  "source": "Kaggle API read-back",
+  "submission_ref": 58338873,
+  "submitted_at": "2026-11-14 09:38:04 UTC",
+  "reported_at": "2026-11-14 17:42 Asia/Shanghai",
+  "archived_best": "submissions/submission_best_0.95388.csv",
+  "previous_best_retained": "submissions/submission_best_0.95347.csv",
+  "candidate": "submissions/submission_candidate_areeb_095388_test_only.csv",
+  "candidate_sha256": "b097969454128762dcd4929116d08fc9f00b3a6ebfe65fcbf7979ffaea3d729b",
+  "author_out_sha256": "b097969454128762dcd4929116d08fc9f00b3a6ebfe65fcbf7979ffaea3d729b",
+  "byte_identical_to_public_reference": true,
+  "oof": null,
+  "root_submission_updated": true,
+  "rank_after_submit": "68 / 1755 (competition list, 2026-11-14)",
+  "verification": {
+    "primary_inputs_hash_checked": 4,
+    "bank_test_arrays_hash_checked": 70,
+    "rows": 299984,
+    "ids_match_sample_submission": true
+  },
+  "notes": "Reproduced the author's file byte for byte and it scored exactly the author's reported 0.95388, the same pattern as 0.95347. The recipe is a fixed 87-member mix with negative weights summing to -0.1193 and no matching OOF. The public score improved by 0.00041 as measured; whether the same ordering holds on the private 80% cannot be judged from the material available, and no paired comparison against the top of the board was made."
+}

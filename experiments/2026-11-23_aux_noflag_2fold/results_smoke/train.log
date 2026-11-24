@@ -1,0 +1,8 @@
+[control] epoch 00 loss 0.64238 val_auc 0.850433821
+[control] epoch 01 loss 0.50069 val_auc 0.850266845
+[treatment] epoch 00 loss 0.90341 val_auc 0.802039468
+[treatment] epoch 01 loss 0.72938 val_auc 0.724205483
+[control] epoch 00 loss 0.64202 val_auc 0.861679023
+[control] epoch 01 loss 0.50083 val_auc 0.865307763
+[treatment] epoch 00 loss 0.90230 val_auc 0.819569813
+[treatment] epoch 01 loss 0.73171 val_auc 0.739594226

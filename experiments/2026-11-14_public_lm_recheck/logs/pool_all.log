@@ -1,0 +1,4 @@
+pool 135 members (baseline71=70, bundle84=84, dropped 3)
+dropped: [('s:megayak_5f_lm', 'duplicate or missing'), ('s:gbn_bag5_w512', 'duplicate or missing'), ('s:gb_bag5', 'duplicate or missing')]
+pool 135: meta OOF 0.952462462 | part12 0.952565134 | delta -0.000102672 | folds better 1/5
+90/10 blend -0.000000430  folds 2/5  (54.6s)

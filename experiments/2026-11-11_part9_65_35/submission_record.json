@@ -1,0 +1,12 @@
+{
+  "user_reported_public_score": 0.95300,
+  "previous_public_best": 0.95285,
+  "public_delta": 0.00015,
+  "reported_at": "2026-11-11 21:10 Asia/Shanghai",
+  "candidate": "submissions/submission_candidate_part12_part9_ranklogit65_35_test_only.csv",
+  "archived_best": "submissions/submission_best_0.95300.csv",
+  "previous_best_retained": "submissions/submission_best_0.95285.csv",
+  "candidate_sha256": "e6e3934d84b96c9aaa740d0e9ae826d6012046cd0f5e83690e6a448a9a915b28",
+  "oof": null,
+  "root_submission_updated": true
+}

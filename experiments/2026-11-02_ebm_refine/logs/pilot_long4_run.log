@@ -1,0 +1,12 @@
+START long4 0 {"interactions": 10, "max_interaction_bins": 64, "learning_rate": 0.02, "early_stopping_rounds": 100, "min_samples_leaf": 20, "reg_lambda": 1.0, "n_jobs": 4, "random_state": 42, "max_bins": 1024, "outer_bags": 4, "max_rounds": 8000}
+Traceback (most recent call last):
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 326, in main
+    registry[rtype][name] -= 1
+    ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\GEM07\\AppData\\Local\\Packages\\sandbox.{3025a8c8-f31f-4746-92a5-188f3e1abebf}\\AC\\Temp\\joblib_memmapping_folder_41864_a3e49718b0104e38b4caa88bc4d7eb42_6d964a62957a463ebda34f226f062e0f\\41864-1871184775888-083940d944224a058b8bdca907810e41.pkl'
+Traceback (most recent call last):
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 326, in main
+    registry[rtype][name] -= 1
+    ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\GEM07\\AppData\\Local\\Packages\\sandbox.{3025a8c8-f31f-4746-92a5-188f3e1abebf}\\AC\\Temp\\joblib_memmapping_folder_41864_a3e49718b0104e38b4caa88bc4d7eb42_6d964a62957a463ebda34f226f062e0f\\41864-1871184775888-d922c72a8be0432f92e6cc9905279e97.pkl'
+RESULT {"variant": "long4", "fold": 0, "seconds": 415.87863087654114, "auc": 0.9473019522381639, "baseline_auc": 0.9470603511687692, "replacement_auc": 0.9472506746081093, "half_replacement_auc": 0.9471660428940047, "best_iteration": [[141823, 161973, 159052, 192000], [2092, 2918, 1827, 2068]], "model_sha256": "78090e11c192c8874091860487c72ca91d3d51676b43f6b2e8a176487c068cce"}

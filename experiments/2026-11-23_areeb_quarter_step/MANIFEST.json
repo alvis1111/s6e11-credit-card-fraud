@@ -1,0 +1,58 @@
+{
+  "experiment": "2026-11-23_areeb_quarter_step",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1878,
+      "sha256": "af96ec99211ba51b5998fdc792145020299472c32cf58a809b591eae42ab7eb0",
+      "role": "doc"
+    },
+    {
+      "path": "data/output_files.csv",
+      "bytes": 86,
+      "sha256": "eb1264ad9e7b9575b83a45b1cf3beae41b8e9812c7248579e4a859ae79b80b92",
+      "role": "data"
+    },
+    {
+      "path": "data/source.txt",
+      "bytes": 18635,
+      "sha256": "a8646f4ea39058ab0584cb7712b504e29e3bd27f8487fea4e5784ccaf63695dd",
+      "role": "data"
+    },
+    {
+      "path": "data/submission.csv",
+      "bytes": 7880432,
+      "sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
+      "role": "data"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 1412,
+      "sha256": "f6a36282c01feab1d29dc5dbea55f0280ebf5a83425e01450c2ae6020f82dfb7",
+      "role": "result"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 457,
+      "sha256": "b7b58217ed4e2ac01e980ff7f6842409d92866a984114a4bf074b15659c81585",
+      "role": "result"
+    },
+    {
+      "path": "scripts/verify_submission.py",
+      "bytes": 2995,
+      "sha256": "b752b0b70fc8caf6683ea5f1c04dda62a6090bf4fc19d036bb3c09d012ae3900",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 7,
+    "bytes": 7905895,
+    "by_role": {
+      "doc": 1,
+      "data": 3,
+      "result": 2,
+      "script": 1
+    }
+  }
+}

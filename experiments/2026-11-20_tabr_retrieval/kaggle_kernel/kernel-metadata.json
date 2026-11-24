@@ -1,0 +1,13 @@
+{
+  "id": "elvisgem/s6e11-tabr-retrieval-screen",
+  "title": "S6E11 TabR retrieval screen",
+  "code_file": "tabr_screen.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ]
+}

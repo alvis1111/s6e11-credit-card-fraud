@@ -1,0 +1,12 @@
+{
+  "ref": 58780904,
+  "fileName": "submission_candidate_areeb_v43_quarter_step_author_public_0.95567.csv",
+  "date_utc": "2026-11-23 13:46:05.063000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": 0.95567,
+  "privateScore": null,
+  "sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
+  "source": "kaggle competitions submissions API and user confirmation",
+  "role": "public_backup",
+  "matched_oof": null
+}

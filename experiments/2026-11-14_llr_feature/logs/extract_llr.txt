@@ -1,0 +1,24 @@
+checkpoint sha256 18fd1bd5e15937a9 (330 MB)
+  rows 0-100000 done, 12.1 min
+  rows 100000-200000 done, 24.1 min
+  rows 200000-300000 done, 36.0 min
+  rows 300000-400000 done, 48.0 min
+  rows 400000-500000 done, 60.1 min
+  rows 500000-600000 done, 72.1 min
+  rows 600000-699960 done, 84.2 min
+  rows 699960-799960 done, 96.2 min
+  rows 799960-899960 done, 108.2 min
+  rows 899960-999944 done, 120.3 min
+{
+  "checkpoint": "C:\\Users\\GEM07\\OneDrive\\Desktop\\s6e11-credit-card-fraud\\experiments\\2026-11-12_lm_member_v1\\ckpt\\replica_b0_l0_n1.pt",
+  "checkpoint_sha256": "18fd1bd5e15937a96ba5530477fca993d1fe43584205f1737ccac7f1fc269a45",
+  "k_orders": 2,
+  "seed": 20261114,
+  "prior": 0.016699525687182123,
+  "train_rows": 699960,
+  "test_rows": 299984,
+  "auc_train_llr": 0.9335029756021398,
+  "llr_sd_train": 1.4005911289337065,
+  "llr_sd_test": 1.4002429132426368,
+  "seconds": 7216.6
+}

@@ -1,0 +1,113 @@
+{
+  "experiment": "2026-11-22_post_upgrade_screen",
+  "files": [
+    {
+      "path": "data/davut_log/lm_gpt2_seed2027_oof.npy",
+      "bytes": 2799968,
+      "sha256": "6b663d57562cc32406812c769c68a47ccc365b532dc548ce8d9021220f73ffa8",
+      "role": "data"
+    },
+    {
+      "path": "data/inputs_sha256.json",
+      "bytes": 4170,
+      "sha256": "1fd2ec2f60c871e223e58163c2c1fec66afaf88aaf6d28a10ba48e3568e7b4f7",
+      "role": "doc"
+    },
+    {
+      "path": "data/mayank/model_comparison.csv",
+      "bytes": 795,
+      "sha256": "84b72e99c86bda9822fa349009243bc86ccc5ceae7b17b9ebe6ce5b244f109b2",
+      "role": "data"
+    },
+    {
+      "path": "data/mayank/oof_prediction.npy",
+      "bytes": 2799968,
+      "sha256": "741cb03153a02a282fc959db03c589aafa88a89c15cbb9e63205c3ceacc00330",
+      "role": "data"
+    },
+    {
+      "path": "data/megayak/mlp4_oof.npy",
+      "bytes": 2799968,
+      "sha256": "a52c9155365e99177ab5fdbe04b8a4a8faba6852e3a7f682c66499dae6223cb9",
+      "role": "data"
+    },
+    {
+      "path": "data/megayak/mlp_oof.npy",
+      "bytes": 2799968,
+      "sha256": "b5b820f0c1b3868bfe7342a7c332841391b53ab3ba67f29ed50b0c19d6e633ed",
+      "role": "data"
+    },
+    {
+      "path": "data/megayak/README.md",
+      "bytes": 934,
+      "sha256": "35d0db0050f4709084547a13fc2775d733a616deb204e1cff5ea95721f52fb2d",
+      "role": "doc"
+    },
+    {
+      "path": "data/megayak/run_mlp.py",
+      "bytes": 5978,
+      "sha256": "36b8c9723cb43bd8897249b0450fb9af873f3df5e392a5c9d6b69dbf77f02cc7",
+      "role": "script"
+    },
+    {
+      "path": "data/mojjeed/k9_summary.json",
+      "bytes": 7729,
+      "sha256": "2e793e100676abb98c47e7e03bcd82174ea3ebacfec792786dc68262b0392d19",
+      "role": "doc"
+    },
+    {
+      "path": "data/mojjeed/oof_fields.npy",
+      "bytes": 67196288,
+      "sha256": "03d48b46bf17891d69c357b3931de57dfca909ce00cc821e7fac5f84d90ddc0d",
+      "role": "data"
+    },
+    {
+      "path": "data/mojjeed/oof_lse.npy",
+      "bytes": 2799968,
+      "sha256": "a14c10c42cad6d87b6b83faea6eb83c0b5f9722b9090f9b459d2152e16cb2fda",
+      "role": "data"
+    },
+    {
+      "path": "data/mojjeed/oof_mean.npy",
+      "bytes": 2799968,
+      "sha256": "9d5f5c3822383884254ad9564c6b4c895094d52e1625b9908136149acaac51ff",
+      "role": "data"
+    },
+    {
+      "path": "logs/screen.log",
+      "bytes": 1886,
+      "sha256": "3ba9e66969f024a16bee834526d74f2a3237a3694519b4032fc6ad7989e1f683",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3876,
+      "sha256": "a8ed75efbced502ad2e839ca6941ed1fa2b0c43ab677962c1993557bdc001387",
+      "role": "doc"
+    },
+    {
+      "path": "results/screen.json",
+      "bytes": 6040,
+      "sha256": "bc30639d85ba6442960a2f9658a6c45a72697d91b4f5bf7de5f1c8f1740ceab4",
+      "role": "result"
+    },
+    {
+      "path": "scripts/run_screen.py",
+      "bytes": 9535,
+      "sha256": "a38bc247d319a947d4bf1ed7d6bb285e24244e198078c7debf850f9101ee075b",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 16,
+    "bytes": 84037039,
+    "by_role": {
+      "script": 2,
+      "data": 8,
+      "result": 1,
+      "doc": 4,
+      "other": 1
+    }
+  }
+}

@@ -1,0 +1,19 @@
+device=cuda torch=2.11.0+cu128
+{"fold": 0, "train": 503971, "inner": 55997, "val": 139992, "pos_rate": 0.016699526458978653, "cat_sizes": [13, 6, 6, 6, 9]}
+C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-18_digit_transformer_pilot\scripts\train_fold0.py:54: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=N_LAYER)
+params=236.1k
+{"epoch": 0, "train_loss": 0.09226486397537625, "inner_auc": 0.914521685520474, "seconds": 25.56, "lr": 0.002}
+{"epoch": 1, "train_loss": 0.053486703710276105, "inner_auc": 0.9371402135502283, "seconds": 8.67, "lr": 0.0019863613034027225}
+{"epoch": 2, "train_loss": 0.048902902096087636, "inner_auc": 0.942610187407603, "seconds": 8.72, "lr": 0.0019458172417006346}
+{"epoch": 3, "train_loss": 0.04848837622475286, "inner_auc": 0.9434909738113401, "seconds": 8.72, "lr": 0.001879473751206489}
+{"epoch": 4, "train_loss": 0.04715611994537989, "inner_auc": 0.9441287963767436, "seconds": 8.73, "lr": 0.0017891405093963938}
+{"epoch": 5, "train_loss": 0.04719125289424711, "inner_auc": 0.9444463965462753, "seconds": 8.72, "lr": 0.0016772815716257412}
+{"epoch": 6, "train_loss": 0.046493131840820254, "inner_auc": 0.9424913325707511, "seconds": 8.71, "lr": 0.0015469481581224269}
+{"epoch": 7, "train_loss": 0.04626999064706839, "inner_auc": 0.9461312158175801, "seconds": 8.73, "lr": 0.0014016954246529696}
+{"epoch": 8, "train_loss": 0.04616047708159275, "inner_auc": 0.945837740130377, "seconds": 8.73, "lr": 0.0012454854871407992}
+{"epoch": 9, "train_loss": 0.045859958410926674, "inner_auc": 0.9450711079799786, "seconds": 8.73, "lr": 0.0010825793454723326}
+{"epoch": 10, "train_loss": 0.045204719328717426, "inner_auc": 0.9452174087858567, "seconds": 8.73, "lr": 0.0009174206545276678}
+early stop at epoch 10 (best 7 auc 0.946131)
+{"fold": 0, "val_auc": 0.9437193381586093, "best_inner_epoch": 7, "best_inner_auc": 0.9461312158175801, "params": 236129}
+wrote C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-18_digit_transformer_pilot\results\fold0_summary.json

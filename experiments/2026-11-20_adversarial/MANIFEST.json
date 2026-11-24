@@ -1,0 +1,41 @@
+{
+  "experiment": "2026-11-20_adversarial",
+  "files": [
+    {
+      "path": "logs/adversarial.log",
+      "bytes": 3557,
+      "sha256": "fcd878bc8219985133fed2c3e9b6cf5b6174ba7a9caf1ab6510137897cf96fc3",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2566,
+      "sha256": "689e07cd69e8327b865ed05b378815b2fd8f3d7b442d3a4f5a659bfa815ec0c3",
+      "role": "doc"
+    },
+    {
+      "path": "results/adversarial.json",
+      "bytes": 3555,
+      "sha256": "98b0f539266ea038565d034144b04d7b70d51661bf66ffe56f89c03e24fea7c1",
+      "role": "result"
+    },
+    {
+      "path": "scripts/adversarial.py",
+      "bytes": 3238,
+      "sha256": "0846a2cac727e441e5f7d74d43807879fed8611d63790c0a9a877d4c69dc2334",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 4,
+    "bytes": 12916,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

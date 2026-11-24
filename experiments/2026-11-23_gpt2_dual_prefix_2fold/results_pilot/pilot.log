@@ -1,0 +1,2 @@
+11-22 21:55:38 control_fold0 ep 1/1 step 2000/17499 loss 0.5609 156 rows/s
+11-22 22:12:18 fold 0 control: AUC 0.947566842 (train 6.8 min)

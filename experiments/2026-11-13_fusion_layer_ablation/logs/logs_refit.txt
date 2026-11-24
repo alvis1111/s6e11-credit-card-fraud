@@ -1,0 +1,83 @@
+full 70-member refit: 0.951461597  (6.3s)
+
+sign agreement refit vs proxy: 24% | spearman +0.139
+
+members whose removal helps most (refit):
+          member              family   delta_refit  delta_proxy
+  lgb_diglead_l2   LightGBM 2 leaves -2.530204e-06    -0.000009
+   gbn_bag5_w512       GLM-boost MLP -8.478348e-07    -0.000055
+         glm_ohk GLM (joint one-hot) -8.192463e-07    -0.000008
+realmlp_dig_s100             RealMLP  3.947385e-06    -0.000293
+         glm_dig       GLM (splines)  6.934197e-06     0.000003
+
+members whose removal hurts most (refit):
+     member             family  delta_refit  delta_proxy
+ glm_dl_bag        GLM (plain)     0.000041     0.000008
+    ebm_dig                EBM     0.000042    -0.000008
+   gbe_bag3      GLM-boost EBM     0.000050    -0.000019
+lgb_raw_l31           LightGBM     0.000053    -0.000006
+   gbr_bag3 GLM-boost LightGBM     0.000056     0.000010
+
+family ablations (refit):
+{
+ "EBM": {
+  "n_members": 11,
+  "delta_refit": 9.258377989596056e-06
+ },
+ "GLM (joint one-hot)": {
+  "n_members": 6,
+  "delta_refit": 2.956346744742433e-05
+ },
+ "GLM (plain)": {
+  "n_members": 4,
+  "delta_refit": 4.201579970752878e-05
+ },
+ "GLM (splines)": {
+  "n_members": 3,
+  "delta_refit": 1.6429237883031078e-05
+ },
+ "GLM-boost CatBoost": {
+  "n_members": 1,
+  "delta_refit": 2.3557712253263752e-05
+ },
+ "GLM-boost EBM": {
+  "n_members": 1,
+  "delta_refit": 4.99594185401353e-05
+ },
+ "GLM-boost LightGBM": {
+  "n_members": 5,
+  "delta_refit": -3.0501542356953237e-05
+ },
+ "GLM-boost MLP": {
+  "n_members": 2,
+  "delta_refit": -1.3604385695753507e-07
+ },
+ "GLM-boost XGBoost": {
+  "n_members": 2,
+  "delta_refit": 2.0321558906077897e-05
+ },
+ "LightGBM": {
+  "n_members": 16,
+  "delta_refit": 3.5098569316160955e-05
+ },
+ "LightGBM 2 leaves": {
+  "n_members": 1,
+  "delta_refit": -2.5302044337482954e-06
+ },
+ "LightGBM 3 leaves": {
+  "n_members": 2,
+  "delta_refit": 2.984406955530705e-05
+ },
+ "LightGBM 4 leaves": {
+  "n_members": 3,
+  "delta_refit": 2.5877915685423858e-05
+ },
+ "RealMLP": {
+  "n_members": 10,
+  "delta_refit": 1.996053617170368e-05
+ },
+ "XGBoost": {
+  "n_members": 3,
+  "delta_refit": 3.4600508343363146e-05
+ }
+}

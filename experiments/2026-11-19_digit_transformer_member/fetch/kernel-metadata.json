@@ -1,0 +1,29 @@
+{
+  "id": "bhuvannr2006/s6e11-fable-two-families-forecast-lb-0-95426",
+  "id_no": 142681960,
+  "title": "S6E11 | Fable & Two families Forecast | LB 0.95426",
+  "code_file": "s6e11-fable-two-families-forecast-lb-0-95426.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "goodpjw2008/s6e11-compact-lm-seed7",
+    "goodpjw2008/s6e11-fraud-series-artifacts",
+    "goodpjw2008/s6e11-oof-bank",
+    "amanatar/s6e11-rank1-q17-meta-bundle"
+  ],
+  "kernel_sources": [
+    "",
+    "alexchilton/credit-card-fraud-lb-0-9548-shallow-tree-stack"
+  ],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

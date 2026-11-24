@@ -1,0 +1,4 @@
+[     7s] tokens built; mean chars/row 1069
+[    24s] {"fold": 0, "rows": 139992, "own_auc": 0.7670375855298731, "part12_auc": 0.9517736034193499, "blend_auc": 0.9517500566172366, "delta": -2.354680211336113e-05, "passes_done": 2, "seconds": 16.5}
+[    41s] {"fold": 1, "rows": 139992, "own_auc": 0.7473231271900117, "part12_auc": 0.9525308138281967, "blend_auc": 0.9522242717054947, "delta": -0.00030654212270198045, "passes_done": 2, "seconds": 16.3}
+[    41s] POOLED {"part12_auc": 0.9521522878823392, "blend_auc": 0.9519872136671402, "delta": -0.00016507421519895704, "folds_better": 0, "passed_gate": false}

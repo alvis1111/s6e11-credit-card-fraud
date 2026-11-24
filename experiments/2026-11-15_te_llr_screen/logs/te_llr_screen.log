@@ -1,0 +1,36 @@
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+fold 0: base 0.948698332 | +llr 0.947390867 | delta -0.001307465 | iters 2854/5490
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+fold 1: base 0.950494292 | +llr 0.947984047 | delta -0.002510246 | iters 2326/4060
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+fold 2: base 0.954707214 | +llr 0.952926004 | delta -0.001781211 | iters 2582/5483
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+fold 3: base 0.949887121 | +llr 0.947125377 | delta -0.002761744 | iters 3640/4802
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+fold 4: base 0.944113014 | +llr 0.941626271 | delta -0.002486743 | iters 2644/3341
+{
+  "pooled": {
+    "base_auc": 0.9495251142068012,
+    "plus_llr_auc": 0.9473493063199369,
+    "n_rows": 699960,
+    "delta": -0.002175807886864334,
+    "folds_better": 0,
+    "passed_gate": false
+  },
+  "blend_10pct": {
+    "base": {
+      "auc": 0.9525422839288498,
+      "delta_vs_part12": -2.2850520362771576e-05
+    },
+    "plus_llr": {
+      "auc": 0.9525165651142488,
+      "delta_vs_part12": -4.8569334963777244e-05
+    }
+  },
+  "part12_auc": 0.9525651344492125
+}

@@ -1,0 +1,77 @@
+{
+  "experiment": "2026-11-18_step_e_oof",
+  "files": [
+    {
+      "path": "data/inputs.json",
+      "bytes": 1562,
+      "sha256": "fbe06e9a8c26d2c3e711575ef185cec2fe29e2384160b3059fe42910b577cba6",
+      "role": "doc"
+    },
+    {
+      "path": "data/rmlp_pytabkit/oof_preds.csv",
+      "bytes": 19883936,
+      "sha256": "4fe262f0115b90a68bf229e0ece95e1056b0c62b83ba96194a57933ac3f43774",
+      "role": "data"
+    },
+    {
+      "path": "data/rmlp_pytabkit/ps-s6-e11-realmlp-pytabkit.log",
+      "bytes": 17559,
+      "sha256": "ad8d67a994d41adb6590f4f9f853375a0a287aa787ce95729383ca5e454c5953",
+      "role": "other"
+    },
+    {
+      "path": "data/rmlp_pytabkit/submission.csv",
+      "bytes": 8569042,
+      "sha256": "b1462d0c7f64a48a4739acc4e68673d63e4648660744acb734b6770bc5207055",
+      "role": "data"
+    },
+    {
+      "path": "logs/reproduce.log",
+      "bytes": 6009,
+      "sha256": "6eb7310ccdf9e5ef180e2dce7bac933dbd511609abb0cb1c794a972b87864c5b",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5520,
+      "sha256": "0de9dc60c2ac2589469e14ea49356a678b54a734d5bdd0be6eea52fd7acc7519",
+      "role": "doc"
+    },
+    {
+      "path": "results/chain.json",
+      "bytes": 6007,
+      "sha256": "9cc8de8f52aa305c3c5cd62d1d41d61e32284f897063b78fd992a25ea1593c40",
+      "role": "result"
+    },
+    {
+      "path": "results/step_e_oof.npy",
+      "bytes": 5599808,
+      "sha256": "6a71520d5ad98935ec41c79e962e83d7d8aec6306f560acde810cf4c1bc59b38",
+      "role": "data"
+    },
+    {
+      "path": "results/v20_oof.npy",
+      "bytes": 5599808,
+      "sha256": "eb06d4e93b8539383097f02486b76093de3ab53a9446a75408f7af0a1283493f",
+      "role": "data"
+    },
+    {
+      "path": "scripts/reproduce_step_e_oof.py",
+      "bytes": 11865,
+      "sha256": "ecae3bcf9895b4b02ae03a19591769a19fbe3c8041870adf26648384e70712e4",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 10,
+    "bytes": 39701116,
+    "by_role": {
+      "script": 1,
+      "data": 4,
+      "result": 1,
+      "doc": 2,
+      "other": 2
+    }
+  }
+}

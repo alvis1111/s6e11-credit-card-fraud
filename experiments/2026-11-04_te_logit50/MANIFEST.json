@@ -1,0 +1,52 @@
+{
+  "experiment": "2026-11-04_te_logit50",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1636,
+      "sha256": "bdce583fd2a52dc43e5e6928e81ee9207038a41f6e290a29a54ef724833e28b9",
+      "role": "doc"
+    },
+    {
+      "path": "results/candidate_metrics.json",
+      "bytes": 1739,
+      "sha256": "84b68889d8210dfa7e0f6061e7582c594e77296d8952c1d8c710bc74b773b27d",
+      "role": "result"
+    },
+    {
+      "path": "results/predictions.npz",
+      "bytes": 7563583,
+      "sha256": "ce83cd1298a506057e753fdf98e75a90b8f2fbed1ecc23976800d2dc0eea99da",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_te_logit50.csv",
+      "bytes": 8765045,
+      "sha256": "bf559215c6f91e3945f1b932576f366ac74e0ce148ef7f0e5dde0de4e5351adf",
+      "role": "data"
+    },
+    {
+      "path": "scripts/build_candidate.py",
+      "bytes": 3394,
+      "sha256": "94806ec85eede5a9b9ff6ace0ce0b56dd258ac82c0b6752eeea12edfc8635502",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 437,
+      "sha256": "ed87e90ba0836eb17eb337046d648a2e3b5337776b64ab452b5c3505df75fd81",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "bytes": 16335834,
+    "by_role": {
+      "script": 1,
+      "data": 2,
+      "result": 1,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

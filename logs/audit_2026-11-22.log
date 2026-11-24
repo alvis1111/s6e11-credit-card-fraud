@@ -1,0 +1,10 @@
+experiment dirs: 93, manifested: 93
+files re-hashed: 3433, bytes: 10.44 GB, excluded: 15131
+index rows: 93
+duplicate submission groups: 19
+   dup: ['submission_best_0.94792.csv', 'submission_candidate_oof_0.947699.csv']
+   dup: ['submission_best_0.94793.csv', 'submission_candidate_oof_0.947735.csv']
+   dup: ['submission_best_0.94866.csv', 'submission_candidate_oof_0.948475.csv']
+   dup: ['submission_best_0.94883.csv', 'submission_candidate_repeated_cv_full_ebm40_oof_0.948855.csv']
+   dup: ['submission_best_0.94885.csv', 'submission_candidate_stacking_oof_0.948941.csv']
+problems: 0

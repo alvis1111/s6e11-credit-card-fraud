@@ -1,0 +1,88 @@
+{
+  "experiment": "2026-11-04_gpt2_public_blend",
+  "files": [
+    {
+      "path": "data/gpt2_oof.zip",
+      "bytes": 7731555,
+      "sha256": "7d60d3acd8c2b13e106cfaf5d9292865973edff79f340ba91fccc497a61c86d5",
+      "role": "other"
+    },
+    {
+      "path": "data/public/fold_ids.npy",
+      "bytes": 700088,
+      "sha256": "1d459900f6c3a001ff971c09d9c607b383bdc732105c54701587189e52eeab45",
+      "role": "data"
+    },
+    {
+      "path": "data/public/manifest.json",
+      "bytes": 4894,
+      "sha256": "0083d23b46f71311ceeed66874b093ec927d25d98b37f6d2e78b1de17f0f22d0",
+      "role": "doc"
+    },
+    {
+      "path": "data/public/oof.npy",
+      "bytes": 5599808,
+      "sha256": "3468aaaeb7851739ec0de1e06b780da6d2777fcaeef638a6852c56e68e67a206",
+      "role": "data"
+    },
+    {
+      "path": "data/public/README.md",
+      "bytes": 2186,
+      "sha256": "77f8cd8c822955a30d02714988622aa9d9aa93d50ea5b4f40cd9d7d297598725",
+      "role": "doc"
+    },
+    {
+      "path": "data/public/test.npy",
+      "bytes": 2400000,
+      "sha256": "6c27aff7be744f7a0cc17809e0cd04fcdea0664234af88e3040a25235fb67906",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2558,
+      "sha256": "21a4a6141e8ac62ee9661e5d49a10a0edf05ff61feb657e7eda77e576a340709",
+      "role": "doc"
+    },
+    {
+      "path": "results/blend_metrics.json",
+      "bytes": 6551,
+      "sha256": "bd1d3b171e77c319ecb2da484b60281d128c891806767525b12f6b975b87638f",
+      "role": "result"
+    },
+    {
+      "path": "results/predictions.npz",
+      "bytes": 22690710,
+      "sha256": "58723ce10288e6766aaeb948e02d3acbf411fe6b334bfbeb5a537b2bae162d48",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_gpt2_logit20_oof_0.951487.csv",
+      "bytes": 8782652,
+      "sha256": "a31626efeed36ee483a74f2fc6a415648cb47dd680e490132e2a28707f213a4f",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate_blend.py",
+      "bytes": 6736,
+      "sha256": "196495a15fc7180f6934ed2d1f66261995c97d0310d9b98220ae4e98edaa3764",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 453,
+      "sha256": "78f66182ab4f1ac10a36857ca8b91e8561b379ad543ae6f03d004a3a4f98b821",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "bytes": 47928191,
+    "by_role": {
+      "script": 1,
+      "data": 5,
+      "result": 1,
+      "doc": 4,
+      "other": 1
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "experiment": "2026-11-17_public_solution_search_round3",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 12046,
+      "sha256": "15fb591762537adadcb411bc1dbd560eccb7daffa43e90da3d7da2cbb670e5d6",
+      "role": "doc"
+    },
+    {
+      "path": "results/cv_candidate_audit.json",
+      "bytes": 2892,
+      "sha256": "9812a236123ec9e2645453b2d803fd9091440c0fe27292463a4006a753f6ccf8",
+      "role": "result"
+    },
+    {
+      "path": "scripts/extract_notebooks.py",
+      "bytes": 1002,
+      "sha256": "437c49dca5d81521e12c7010c463a98e35e108c6e751a6e04ed9dcaf550ea093",
+      "role": "script"
+    },
+    {
+      "path": "scripts/verify_cv_candidate.py",
+      "bytes": 1744,
+      "sha256": "8325713fc2ae50c86ca91d42fe4752cb7e879b5bf577b6ed4bdd32f398f4baba",
+      "role": "script"
+    },
+    {
+      "path": "sources/alex_09542/credit-card-fraud-lb-0-9542-shallow-tree-stack.ipynb",
+      "bytes": 328011,
+      "sha256": "e5ec0a9e992c448c5027b6fffaa17aa82e18573b88a890d21e83bb1823e2cb25",
+      "role": "other"
+    },
+    {
+      "path": "sources/alex_09542/credit-card-fraud-lb-0-9542-shallow-tree-stack.txt",
+      "bytes": 320807,
+      "sha256": "a3815c7f5fc4b153433b7b7e603e6620f6c413dbf1552d7374157ea3a9fecc5c",
+      "role": "doc"
+    },
+    {
+      "path": "sources/by_last_run.csv",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "data"
+    },
+    {
+      "path": "sources/by_score.csv",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "data"
+    },
+    {
+      "path": "sources/by_votes.csv",
+      "bytes": 13493,
+      "sha256": "89db5712754fa68791c1396dff983266592a15febdf0e153eab76e769660d929",
+      "role": "data"
+    },
+    {
+      "path": "sources/davut_what_worked/s6e11-what-worked-what-didn-t-lb-0-9526.ipynb",
+      "bytes": 131412,
+      "sha256": "ca04097d2905b1b4acadfe3c18c84e86279c30ccfca8bb813bece9e9a345a9b2",
+      "role": "other"
+    },
+    {
+      "path": "sources/davut_what_worked/s6e11-what-worked-what-didn-t-lb-0-9526.txt",
+      "bytes": 126848,
+      "sha256": "b46a5ae51d8ee9fa246a1f88ad54885bbe0f3adea92dd0423f1418d2a59e380d",
+      "role": "doc"
+    },
+    {
+      "path": "sources/fable_two_families/s6e11-fable-two-families-forecast-lb-0-95426.ipynb",
+      "bytes": 91881,
+      "sha256": "d553ff6d3bfbcacf02fcc842c84e460d3bb3f790613f0564ec3519038ed4cf83",
+      "role": "other"
+    },
+    {
+      "path": "sources/fable_two_families/s6e11-fable-two-families-forecast-lb-0-95426.txt",
+      "bytes": 85992,
+      "sha256": "9d97544354f43ee51d6c28b15bc5feadbe94db3c613f82fbcb881c82baddce44",
+      "role": "doc"
+    },
+    {
+      "path": "sources/glm_offset_review/s6e11-fraud-glm-offset-trees-review-budgets.ipynb",
+      "bytes": 996667,
+      "sha256": "3691ec6837515efe4f01a8630f20e274ebd342581cdb2aa7afb91248833eb1d7",
+      "role": "other"
+    },
+    {
+      "path": "sources/glm_offset_review/s6e11-fraud-glm-offset-trees-review-budgets.txt",
+      "bytes": 984577,
+      "sha256": "3af5c815f8b4836c43a621fa60fc9f2125766b261e5e321e6ab5e9de15f613d8",
+      "role": "doc"
+    },
+    {
+      "path": "sources/ladder_meets_stack/s6e11-lm-ladder-ladder-meets-stack-lb-0-95432.ipynb",
+      "bytes": 131166,
+      "sha256": "ffd16e02174a8d738bd402c7be73320e1bd5a874d562ae4322fdab7add2fec6b",
+      "role": "other"
+    },
+    {
+      "path": "sources/ladder_meets_stack/s6e11-lm-ladder-ladder-meets-stack-lb-0-95432.txt",
+      "bytes": 127024,
+      "sha256": "b8e2e0b1bfad3b619559842d36425c2b31c872d8fb5a26a455d4e081c3220a4a",
+      "role": "doc"
+    },
+    {
+      "path": "sources/score_not_real/s6e11-lb-0-95428-this-score-is-not-real.ipynb",
+      "bytes": 357924,
+      "sha256": "b655aff46bdb26afe8e52a94f783fc8d60848a77289dae529adc05af1834aa69",
+      "role": "other"
+    },
+    {
+      "path": "sources/score_not_real/s6e11-lb-0-95428-this-score-is-not-real.txt",
+      "bytes": 338135,
+      "sha256": "1c9c51c99a2da3f988af8e1e653094372a7f6f70ea76099f0f42994d85ecfc13",
+      "role": "doc"
+    },
+    {
+      "path": "sources/split_then_push/s6e11-split-then-push-lb-0-95431.ipynb",
+      "bytes": 17801,
+      "sha256": "868ecf98c86f805b439e9b0eb06fe2cce16c4661ed4cd439e221b9f067cf0453",
+      "role": "other"
+    },
+    {
+      "path": "sources/split_then_push/s6e11-split-then-push-lb-0-95431.txt",
+      "bytes": 17457,
+      "sha256": "e8ac502e034222faaf886dd068d1655f4d548eee2cfd77e63f19660b410393c1",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 21,
+    "bytes": 4086879,
+    "by_role": {
+      "script": 2,
+      "data": 3,
+      "result": 1,
+      "doc": 8,
+      "other": 7
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "probes": [
+    {
+      "probe": "train_vs_test",
+      "rows_a": 699960,
+      "rows_b": 299984,
+      "auc": 0.5017100156655668,
+      "per_fold": [
+        0.49717957115258654,
+        0.5012751041146548,
+        0.5030261395777372,
+        0.5039883770766248,
+        0.501352059952272
+      ],
+      "top_features": [
+        {
+          "feature": "merchant_risk_score",
+          "gain": 208.97672786712647
+        },
+        {
+          "feature": "distance_from_home_km",
+          "gain": 208.74843378067015
+        },
+        {
+          "feature": "account_balance_usd",
+          "gain": 191.93674755096436
+        },
+        {
+          "feature": "customer_age",
+          "gain": 137.12450771331788
+        },
+        {
+          "feature": "amount_usd",
+          "gain": 128.96674365997313
+        },
+        {
+          "feature": "merchant_category",
+          "gain": 123.28975620269776
+        },
+        {
+          "feature": "device_type",
+          "gain": 110.93144397735595
+        },
+        {
+          "feature": "time_of_day_hour",
+          "gain": 93.94395418167115
+        }
+      ]
+    },
+    {
+      "probe": "original_vs_train",
+      "rows_a": 20000,
+      "rows_b": 699960,
+      "auc": 0.9000493850362877,
+      "per_fold": [
+        0.8982350866478084,
+        0.8991580036716383,
+        0.905155771401223,
+        0.9016764886564945,
+        0.8960900658609064
+      ],
+      "top_features": [
+        {
+          "feature": "amount_usd",
+          "gain": 181979.97680606841
+        },
+        {
+          "feature": "distance_from_home_km",
+          "gain": 83914.27542181015
+        },
+        {
+          "feature": "account_balance_usd",
+          "gain": 78056.9897851944
+        },
+        {
+          "feature": "merchant_category",
+          "gain": 58270.026852416995
+        },
+        {
+          "feature": "merchant_risk_score",
+          "gain": 50294.60495290756
+        },
+        {
+          "feature": "hours_since_last_txn",
+          "gain": 21324.397012138368
+        },
+        {
+          "feature": "velocity_score",
+          "gain": 14778.615506362916
+        },
+        {
+          "feature": "card_age_months",
+          "gain": 13401.345968341828
+        }
+      ]
+    },
+    {
+      "probe": "original_vs_test",
+      "rows_a": 20000,
+      "rows_b": 299984,
+      "auc": 0.8994594765054136,
+      "per_fold": [
+        0.8965774580395686,
+        0.9012406787006018,
+        0.9031996808173741,
+        0.9001698376585495,
+        0.8962137850856725
+      ],
+      "top_features": [
+        {
+          "feature": "amount_usd",
+          "gain": 161715.74596533776
+        },
+        {
+          "feature": "account_balance_usd",
+          "gain": 72719.18198099136
+        },
+        {
+          "feature": "distance_from_home_km",
+          "gain": 68922.22978429795
+        },
+        {
+          "feature": "merchant_category",
+          "gain": 50691.737163066864
+        },
+        {
+          "feature": "merchant_risk_score",
+          "gain": 32595.101974201203
+        },
+        {
+          "feature": "hours_since_last_txn",
+          "gain": 17956.36763048172
+        },
+        {
+          "feature": "velocity_score",
+          "gain": 13038.539902925491
+        },
+        {
+          "feature": "customer_age",
+          "gain": 11268.31483106613
+        }
+      ]
+    }
+  ],
+  "original_columns_matched": true
+}

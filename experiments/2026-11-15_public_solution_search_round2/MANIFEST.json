@@ -1,0 +1,172 @@
+{
+  "experiment": "2026-11-15_public_solution_search_round2",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8415,
+      "sha256": "e6128809522df54cc72344ab909d33b2892a2f97ae2038e24c923576285e4504",
+      "role": "doc"
+    },
+    {
+      "path": "results/candidate_audit.csv",
+      "bytes": 2616,
+      "sha256": "71f390e4c264af99d542a37f5b0ab592f126c82d193f2a2340f7816f456129e1",
+      "role": "data"
+    },
+    {
+      "path": "scripts/extract_notebooks.py",
+      "bytes": 1002,
+      "sha256": "437c49dca5d81521e12c7010c463a98e35e108c6e751a6e04ed9dcaf550ea093",
+      "role": "script"
+    },
+    {
+      "path": "sources/competition_by_last_run.csv",
+      "bytes": 13362,
+      "sha256": "36251e91f3c136eec81cb65c1fe950816378241c8c5924948f95f8b2d2be6ef5",
+      "role": "data"
+    },
+    {
+      "path": "sources/competition_by_score.csv",
+      "bytes": 13484,
+      "sha256": "c71a378b9dee3812913d93b83986823571d0a8c14ac7362b75c38578a8394307",
+      "role": "data"
+    },
+    {
+      "path": "sources/kernels_by_votes.csv",
+      "bytes": 6845,
+      "sha256": "1498c4c4820a902ae2105e4a8261fd5a6054b7d39c9ca3b175ac00c4f42d53f3",
+      "role": "data"
+    },
+    {
+      "path": "sources/s6e11-digit-keys-tabpfn-publicstack-lb-0-95212/s6e11-digit-keys-tabpfn-publicstack-lb-0-95212.ipynb",
+      "bytes": 21910,
+      "sha256": "2bdb3221c4194905d3968ff6188e22c6530e2030de6dbec1115b0fc8c32dc710",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-digit-keys-tabpfn-publicstack-lb-0-95212/s6e11-digit-keys-tabpfn-publicstack-lb-0-95212.txt",
+      "bytes": 19552,
+      "sha256": "26a4e8354b8e3796af3ad07aaaa8d16f73289b75d41047d7b06ce881422280bf",
+      "role": "doc"
+    },
+    {
+      "path": "sources/s6e11-final-pick-check-cv-vs-the-public-top/s6e11-final-pick-check-cv-vs-the-public-top.ipynb",
+      "bytes": 18641,
+      "sha256": "f84642f5c5383c67fe88fe06d7fcafe2afea72ccb460d7c50699edd2930bc871",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-final-pick-check-cv-vs-the-public-top/s6e11-final-pick-check-cv-vs-the-public-top.txt",
+      "bytes": 17346,
+      "sha256": "74fb24d06b414477ee3c740ced36fc6f9f1d50597d9b642a601245d76263c2f5",
+      "role": "doc"
+    },
+    {
+      "path": "sources/s6e11-fraud-pair-risk-stack/s6e11-fraud-pair-risk-stack.ipynb",
+      "bytes": 13097,
+      "sha256": "0ab913dd863b7b8c90559a41c9c1fd6957f883675da2dbf79be4812c1ebef832",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-fraud-pair-risk-stack/s6e11-fraud-pair-risk-stack.txt",
+      "bytes": 12747,
+      "sha256": "bea2d331166658ed98700f2d2a23935f19fb9708f0569c04ecb8121daeaebcc7",
+      "role": "doc"
+    },
+    {
+      "path": "sources/s6e11-fraud-seed-and-fold-averaging-measured/s6e11-fraud-seed-and-fold-averaging-measured.ipynb",
+      "bytes": 27989,
+      "sha256": "26196ad6e907319888b178d07e0f0e9f459881c0ffd17aa88241bd5ef79440cd",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-fraud-seed-and-fold-averaging-measured/s6e11-fraud-seed-and-fold-averaging-measured.txt",
+      "bytes": 26039,
+      "sha256": "480e0bbf69dd5746120fbf7c698f14bbf8dbe4e2dcf4f75853c6f1cf9ed8a371",
+      "role": "doc"
+    },
+    {
+      "path": "sources/s6e11-from-0-94934-to-0-95382-with-q17-v21/s6e11-from-0-94934-to-0-95382-with-q17-v21.ipynb",
+      "bytes": 32706,
+      "sha256": "93d8227c4e5b5df50dd3da6a2a55535ba702f75b42a70897fdfd8c1cd60427a8",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-from-0-94934-to-0-95382-with-q17-v21/s6e11-from-0-94934-to-0-95382-with-q17-v21.txt",
+      "bytes": 31369,
+      "sha256": "b961ebb07cf6e8baabf336310690fbd9a99f714ccee65812a2eb85e28dfabf0f",
+      "role": "doc"
+    },
+    {
+      "path": "sources/s6e11-how-much-of-the-public-top-is-real/s6e11-how-much-of-the-public-top-is-real.ipynb",
+      "bytes": 215993,
+      "sha256": "b5c8526079f915ad8bd24038cd469b669cc6b519fffaa38778531fc4e6662b58",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-how-much-of-the-public-top-is-real/s6e11-how-much-of-the-public-top-is-real.txt",
+      "bytes": 203537,
+      "sha256": "89154ccb491af2c199d37998470933ba61269e5d829d84cf764924df6b33e2ad",
+      "role": "doc"
+    },
+    {
+      "path": "sources/s6e11-scale-aware-digit-glm/s6e11-scale-aware-digit-glm.ipynb",
+      "bytes": 46324,
+      "sha256": "693120339d79bce37246affe20cfae83eab6c3bd14dfaa1bf63477520a529644",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-scale-aware-digit-glm/s6e11-scale-aware-digit-glm.txt",
+      "bytes": 43315,
+      "sha256": "23e050035af505c4b314b2012e21d36e2192918b0a94a082c2061552662231ab",
+      "role": "doc"
+    },
+    {
+      "path": "sources/s6e11-tabpfn-3-5-fine-tuning/s6e11-tabpfn-3-5-fine-tuning.ipynb",
+      "bytes": 6989,
+      "sha256": "c2c2612a800736f656870a0574d6fc53eb7f9d50d4031b18f885c01920be56bf",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-tabpfn-3-5-fine-tuning/s6e11-tabpfn-3-5-fine-tuning.txt",
+      "bytes": 5336,
+      "sha256": "9f577df4b1dd001562c8c567005af250c7df45e5875ef89dff595884d1280760",
+      "role": "doc"
+    },
+    {
+      "path": "sources/tabpfn-3-5-starter-playground-series-s6e11/tabpfn-3-5-starter-playground-series-s6e11.ipynb",
+      "bytes": 5786,
+      "sha256": "24081e95b60ae69643f807e2c5385553175c9f61ec6e7b270fb4b314a3df51d8",
+      "role": "other"
+    },
+    {
+      "path": "sources/tabpfn-3-5-starter-playground-series-s6e11/tabpfn-3-5-starter-playground-series-s6e11.txt",
+      "bytes": 4900,
+      "sha256": "69549c2ef04136b7734e9096cba89ac704206265e0e118b8bb8ede06a2a325e0",
+      "role": "doc"
+    },
+    {
+      "path": "sources/two-stacks-digit-cnn-lb-0-95226/two-stacks-digit-cnn-lb-0-95226.ipynb",
+      "bytes": 19344,
+      "sha256": "27203e86f2e47ef4b51ae472a473c71b3b6eed14397193f0c5282d2fb0bed4b6",
+      "role": "other"
+    },
+    {
+      "path": "sources/two-stacks-digit-cnn-lb-0-95226/two-stacks-digit-cnn-lb-0-95226.txt",
+      "bytes": 18289,
+      "sha256": "32132bc15c47b7ffc77bea9e1f3884935bdab56f9ad948654692c3b4b189f560",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 26,
+    "bytes": 836933,
+    "by_role": {
+      "script": 1,
+      "data": 4,
+      "result": 0,
+      "doc": 11,
+      "other": 10
+    }
+  }
+}

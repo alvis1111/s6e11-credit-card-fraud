@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-11-15T18:25:00+08:00",
+  "status": "submitted_probe_failed_keep_previous_best",
+  "candidate": {
+    "file": "submissions/submission_candidate_public095424_step7_ranklogit10_test_only.csv",
+    "sha256": "484fc6d5b230cc48353f7b4490a04b6c563e2b02b7e91c5442a15b6bde8c03fd",
+    "public_score": null
+  },
+  "baseline": {
+    "public_score": 0.95424,
+    "sha256": "04152fd4352264e811618a9e05bf6fca3c54c82f9e1135e70ce76324fb183c04"
+  },
+  "input": {
+    "public_score": 0.95417,
+    "sha256": "d143a60b14b4a8cc1ed963f846f5b0ebe6a28989e92b363d7e7c06595299ac15",
+    "source": "goodpjw2008/s6e11-lm-ladder-forecast-the-board-lb-0-95417"
+  },
+  "matched_independent_oof": null,
+  "pre_registered_weight": 0.1,
+  "adopt_if": "submitted public score > 0.95424; otherwise keep 0.95424 and close this line",
+  "root_submission_changed": false,
+  "confirmed_at": "2026-11-15T18:35:00+08:00",
+  "confirmed_by": "user submission report",
+  "submitted_public_score": 0.95423,
+  "delta_vs_baseline": -1e-05,
+  "decision": "Pre-registered gate (score > 0.95424) not met. Keep 0.95424 as best; do not try weights 0.25/0.40."
+}

@@ -1,0 +1,28 @@
+# 2026-11-23 availability scan (verbatim key lines)
+
+$ kaggle kernels files bhuvannr/s6e11-target-first-digit-transformer
+You don't have access to this resource.
+If this is a competition, you may need to accept its rules first at
+  https://www.kaggle.com/competitions/<competition>/rules
+
+$ kaggle kernels files bhuvannr2006/s6e11-40-scored-files-one-forecast-lb-0-95534
+name                         size  creationDate
+submission.csv                897  2:19 am, Saturday 21 November 2026 UTC
+submission_0p95534.csv        921  2:19 am, Saturday 21 November 2026 UTC
+submission_private_pick.csv   936  2:19 am, Saturday 21 November 2026 UTC
+submission_probe1.csv         918  2:19 am, Saturday 21 November 2026 UTC
+submission_probe2.csv         918  2:19 am, Saturday 21 November 2026 UTC
+
+$ kaggle datasets files malyshevdanil/s6e11-nov22-public-frontier
+README.md                        3129
+additional_observations.json     5755
+additional_scored_rankings.npz   24223828
+new_member_logits.npy            1200064
+new_member_names.json            31
+provenance.json                  15855
+
+$ kaggle datasets files hosen42/s6e11-e1-inputs-public
+goodpjw_step_j.csv ... goodpjw_step_o_0p95536.csv (6 x 7880432)
+
+$ kaggle datasets files asteriospanoras/s6e11-public-board-files
+SHA256SUMS + per-author submission CSVs

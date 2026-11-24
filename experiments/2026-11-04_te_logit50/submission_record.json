@@ -1,0 +1,12 @@
+{
+  "reported_at": "2026-11-04",
+  "public_score": 0.95128,
+  "previous_public_score": 0.94989,
+  "public_delta": 0.00139,
+  "source": "user report; submission id not provided",
+  "candidate": "submissions/submission_candidate_te_logit50.csv",
+  "archived_best": "submissions/submission_best_0.95128.csv",
+  "oof_auc": 0.950783764253249,
+  "sha256": "bf559215c6f91e3945f1b932576f366ac74e0ce148ef7f0e5dde0de4e5351adf",
+  "rows": 299984
+}

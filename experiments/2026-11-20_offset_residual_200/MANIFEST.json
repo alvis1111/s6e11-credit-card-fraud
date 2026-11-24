@@ -1,0 +1,65 @@
+{
+  "experiment": "2026-11-20_offset_residual_200",
+  "files": [
+    {
+      "path": "logs/offset_residual.log",
+      "bytes": 295,
+      "sha256": "43d931f96ddcd171048b5032fb662ba9d02f4879d89f6c54f52e4c47936c5d4e",
+      "role": "other"
+    },
+    {
+      "path": "logs/offset_residual_v2.log",
+      "bytes": 221,
+      "sha256": "0f6f6f2a5f382b253c04eecf791ef68e182f0c4f3df4a98711fedebb0df2e3d4",
+      "role": "other"
+    },
+    {
+      "path": "logs/offset_residual_v3.log",
+      "bytes": 1296,
+      "sha256": "675a1454d1092ffb39f7960520eb98ddbbef93e51e7f64a5bab8f4ebd6ff7bdd",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4371,
+      "sha256": "d64a174aa16e87775cd179233238b2f3ad0f8d953685860e8b968ece4cd9f00d",
+      "role": "doc"
+    },
+    {
+      "path": "results/offset_residual_v3.json",
+      "bytes": 896,
+      "sha256": "4a126e5bb6914788aaa330b26937456540ef4276c2b59c9d4222316b1a33415b",
+      "role": "result"
+    },
+    {
+      "path": "scripts/offset_residual.py",
+      "bytes": 4562,
+      "sha256": "e1109de64b46fc751b7dd7e7c9bef0579c80b4e6065922578689e08d95bd99fc",
+      "role": "script"
+    },
+    {
+      "path": "scripts/offset_residual_v2.py",
+      "bytes": 5239,
+      "sha256": "34a0166e0bebf20c60948db702a3c6437392719d51343042a53222349fdf8a0b",
+      "role": "script"
+    },
+    {
+      "path": "scripts/offset_residual_v3.py",
+      "bytes": 5676,
+      "sha256": "9f002fc56b448d74cbece7f9084f5568508275091b9b5e0ab713beef8c1cca79",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 8,
+    "bytes": 22556,
+    "by_role": {
+      "script": 3,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 3
+    }
+  }
+}

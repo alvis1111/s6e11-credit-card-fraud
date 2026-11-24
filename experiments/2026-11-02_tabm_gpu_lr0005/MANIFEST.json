@@ -1,0 +1,61 @@
+{
+  "experiment": "2026-11-02_tabm_gpu_lr0005",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1888,
+      "sha256": "f129b6e2e3590d60c801533060c0c9a0521048d3171309e8acca6f4ecec75341",
+      "role": "doc"
+    },
+    {
+      "path": "results/fold0_history.json",
+      "bytes": 12446,
+      "sha256": "f295ee47357a3709957142fdb7f4ae405f5b4402cedc7874dbad4bde4960d736",
+      "role": "result"
+    },
+    {
+      "path": "results/fold0_result.json",
+      "bytes": 895,
+      "sha256": "52de6689a0614d8cb80bfa37fe40f20dd7f79d97f47aad7b5ebd542c03b521b6",
+      "role": "result"
+    },
+    {
+      "path": "runs/fold0_best.pt",
+      "bytes": 821168,
+      "sha256": "4300c99c63173a8ea166951e388e241cad0063979851d80fe86839629ced70f9",
+      "role": "data"
+    },
+    {
+      "path": "runs/fold0_checkpoint.pt",
+      "bytes": 2464501,
+      "sha256": "42e9e88223e26a999987b395dd598217b953073f88baef09ee8c47819a2a0baa",
+      "role": "data"
+    },
+    {
+      "path": "runs/tabm_fold0.npz",
+      "bytes": 1851306,
+      "sha256": "5cb5d986562006333d0edeb996732b0b48bacc267aeef66fa7ca8dd2a1151b7e",
+      "role": "data"
+    },
+    {
+      "path": "scripts/run_fold0.py",
+      "bytes": 9860,
+      "sha256": "ee1888644df5dffeac6dd47da54c623588a4dfc9e41bcb913dba12373802f234",
+      "role": "script"
+    }
+  ],
+  "excluded": [
+    "vendor"
+  ],
+  "totals": {
+    "files": 7,
+    "bytes": 5162064,
+    "by_role": {
+      "script": 1,
+      "data": 3,
+      "result": 2,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

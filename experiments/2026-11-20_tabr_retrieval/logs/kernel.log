@@ -1,0 +1,45 @@
+[{"stream_name":"stderr","time":10.126425771,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.127977248,"data":"  File \"/kaggle/src/script.py\", line 200, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.127998882,"data":"    main()\n"}
+,{"stream_name":"stderr","time":10.128002635,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.128024464,"data":"  File \"/kaggle/src/script.py\", line 195, in main\n"}
+,{"stream_name":"stderr","time":10.128029542,"data":"    run([int(x) for x in args.folds.split(\",\")], args.variants.split(\",\"), args.epochs, args.lr,\n"}
+,{"stream_name":"stderr","time":10.128034146,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.128038848,"data":"        args.batch, args.k, args.seed, not args.no_self_exclude, out_dir, args.limit, args.quick)\n"}
+,{"stream_name":"stderr","time":10.128042963,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.128047047,"data":"  File \"/kaggle/src/script.py\", line 115, in run\n"}
+,{"stream_name":"stderr","time":10.12805105,"data":"    train, y, num, cat, boo = load_data(limit)\n"}
+,{"stream_name":"stderr","time":10.128054959,"data":"                              ~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.128058824,"data":"  File \"/kaggle/src/script.py\", line 101, in load_data\n"}
+,{"stream_name":"stderr","time":10.128062806,"data":"    train = pd.read_csv(f\"{DATA}/train.csv\")\n"}
+,{"stream_name":"stderr","time":10.128067008,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/io/parsers/readers.py\", line 1026, in read_csv\n"}
+,{"stream_name":"stderr","time":10.128075029,"data":"    return _read(filepath_or_buffer, kwds)\n"}
+,{"stream_name":"stderr","time":10.128077965,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/io/parsers/readers.py\", line 620, in _read\n"}
+,{"stream_name":"stderr","time":10.128080708,"data":"    parser = TextFileReader(filepath_or_buffer, **kwds)\n"}
+,{"stream_name":"stderr","time":10.128083327,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/io/parsers/readers.py\", line 1620, in __init__\n"}
+,{"stream_name":"stderr","time":10.128086031,"data":"    self._engine = self._make_engine(f, self.engine)\n"}
+,{"stream_name":"stderr","time":10.128088679,"data":"                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.128091262,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/io/parsers/readers.py\", line 1880, in _make_engine\n"}
+,{"stream_name":"stderr","time":10.128094039,"data":"    self.handles = get_handle(\n"}
+,{"stream_name":"stderr","time":10.128096654,"data":"                   ~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":10.128099263,"data":"        f,\n"}
+,{"stream_name":"stderr","time":10.128101793,"data":"        ^^\n"}
+,{"stream_name":"stderr","time":10.128104319,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":10.128107082,"data":"        storage_options=self.options.get(\"storage_options\", None),\n"}
+,{"stream_name":"stderr","time":10.128109857,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.12811253,"data":"    )\n"}
+,{"stream_name":"stderr","time":10.128115087,"data":"    ^\n"}
+,{"stream_name":"stderr","time":10.128117565,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/io/common.py\", line 873, in get_handle\n"}
+,{"stream_name":"stderr","time":10.128120305,"data":"    handle = open(\n"}
+,{"stream_name":"stderr","time":10.128130432,"data":"        handle,\n"}
+,{"stream_name":"stderr","time":10.128133207,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":10.12813581,"data":"        newline=\"\",\n"}
+,{"stream_name":"stderr","time":10.128138413,"data":"    )\n"}
+,{"stream_name":"stderr","time":10.128140915,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/playground-series-s6e11/train.csv'\n"}
+,{"stream_name":"stderr","time":14.923897012,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14.923926115,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15.177553989,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.177579559,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.041074423,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":17.015014976,"data":"[NbConvertApp] Writing 332390 bytes to __results__.html\n"}
+]

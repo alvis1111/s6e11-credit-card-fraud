@@ -1,0 +1,136 @@
+{
+  "experiment": "2026-11-17_cv_replay_audit",
+  "files": [
+    {
+      "path": "data/board/alexchilton_v23_submission.csv",
+      "bytes": 7880392,
+      "sha256": "36686835b6ca3bd805ef578fc50cd62b3cbbe4d2a70275e50d6c38c072d4ad77",
+      "role": "data"
+    },
+    {
+      "path": "data/board/alexchilton_v23_submission_cvled_wide10.csv",
+      "bytes": 7880392,
+      "sha256": "cfcc0c3cf6ed6b77ba8c83cb3825713a12724b923c799f937a9e8053d6b923bf",
+      "role": "data"
+    },
+    {
+      "path": "data/board/alexchilton_v23_submission_s417_wide10.csv",
+      "bytes": 7880392,
+      "sha256": "c403f3d93b269ef4fa89b1055dd4b069c119586f0957c7d4ceaeeab1edf65b14",
+      "role": "data"
+    },
+    {
+      "path": "data/board/areebali_v22_submission.csv",
+      "bytes": 7880432,
+      "sha256": "b08485cffab7f66cac99ff7872c8d1d1563128c6d63d88f26dc72452feb1ce14",
+      "role": "data"
+    },
+    {
+      "path": "data/board/asteriospanoras_v11_submission.csv",
+      "bytes": 7880432,
+      "sha256": "9ecd6ea1ed92bfaa69e609d5ad2d95f039d7728e1b797f4b537a948399c463fc",
+      "role": "data"
+    },
+    {
+      "path": "data/board/bhuvannr_step10_submission.csv",
+      "bytes": 7880432,
+      "sha256": "ce020d84c6279f5946f94983db6fe68b96a0dd96b5809d0a96ecd263fe586703",
+      "role": "data"
+    },
+    {
+      "path": "data/board/bhuvannr_submission_0p95420.csv",
+      "bytes": 7880432,
+      "sha256": "a2363d422158dc4d01e5172397bb3c05f9c455600cd88846e77f3f0cd9b69577",
+      "role": "data"
+    },
+    {
+      "path": "data/board/goodpjw2008_v6_submission.csv",
+      "bytes": 7880432,
+      "sha256": "c89e236a7d7cd59c744246045deb5dbcd6fe9371d0b58a9442438b0b8423f714",
+      "role": "data"
+    },
+    {
+      "path": "data/board/goodpjw2008_v8_submission.csv",
+      "bytes": 7880435,
+      "sha256": "aba55fd729e87a1db78a4d3d64fa1e5f54fd8495c28490f121221133a3121e8d",
+      "role": "data"
+    },
+    {
+      "path": "data/board/goodpjw2008_v9_submission.csv",
+      "bytes": 7880432,
+      "sha256": "4d88b6f6dc7612df8d5ff9d77799748815b79f9762103341c0be48aa3dd45c1d",
+      "role": "data"
+    },
+    {
+      "path": "data/board/SHA256SUMS",
+      "bytes": 1213,
+      "sha256": "2613828333faf66c9e1db9500caefd5cf9e934a1f312afcc0ea1c1debba9241c",
+      "role": "other"
+    },
+    {
+      "path": "data/board/yekenot_realmlp_pytabkit_v15_submission.csv",
+      "bytes": 8569042,
+      "sha256": "b1462d0c7f64a48a4739acc4e68673d63e4648660744acb734b6770bc5207055",
+      "role": "data"
+    },
+    {
+      "path": "data/board/yekenot_realmlp_pytorch_v28_submission.csv",
+      "bytes": 8473513,
+      "sha256": "c8ff11aeedb8e7a6268a1617ae14133f2dc7fa347a581f3cceed0ac6d44bfc98",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3583,
+      "sha256": "787682a4847fa9213253f89dc7d1f68d557a39ca44f109da26a30aac453fa33d",
+      "role": "doc"
+    },
+    {
+      "path": "results/K1_O.npy",
+      "bytes": 5599808,
+      "sha256": "91017aecc7adc1f42834fa22ab7e60d968d61dad29a54aa75f4c51d9df07dd3b",
+      "role": "data"
+    },
+    {
+      "path": "results/k1_plus_own_te.json",
+      "bytes": 1062,
+      "sha256": "333769199c0b4c32dd2c5a45b6454962f31145bf3698f943940c0c96dd7cb998",
+      "role": "result"
+    },
+    {
+      "path": "results/ref7.npy",
+      "bytes": 5599808,
+      "sha256": "de402da5ae36c9da4f89e2b68fdd586f75259e1c81115bc85bc2c1b929d6f7e4",
+      "role": "data"
+    },
+    {
+      "path": "results/replay_k1.json",
+      "bytes": 1589,
+      "sha256": "612a988ed379cdaff30b71122b1f1bdc84aec0e565e02dbe87b3e1d38538d4c8",
+      "role": "result"
+    },
+    {
+      "path": "scripts/inventory_pins.py",
+      "bytes": 2474,
+      "sha256": "20ede9bc11d006ab90679762ff6dbb76e50e8fde8634f1ca0ae812b9ab41c1df",
+      "role": "script"
+    },
+    {
+      "path": "scripts/replay_k1.py",
+      "bytes": 8438,
+      "sha256": "21c1bb2ead2e534227f7413525f1793d47ff17736402b73852c49d179471f147",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 20,
+    "bytes": 107064733,
+    "by_role": {
+      "script": 2,
+      "data": 14,
+      "result": 2,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

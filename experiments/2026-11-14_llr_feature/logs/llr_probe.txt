@@ -1,0 +1,24 @@
+checkpoint C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-12_lm_member_v1\ckpt\replica_b0_l0_n1.pt mtime=2026-11-12 13:00
+{
+  "checkpoint": "C:\\Users\\GEM07\\OneDrive\\Desktop\\s6e11-credit-card-fraud\\experiments\\2026-11-12_lm_member_v1\\ckpt\\replica_b0_l0_n1.pt",
+  "checkpoint_mtime": "2026-11-12 13:00",
+  "ftm": "b0_l0_n1",
+  "natural": 1,
+  "model": "gpt2",
+  "rows_provenance": {
+    "ntr": 699960,
+    "nte": 299984,
+    "n_total": 1019944,
+    "replica_rows": "arange(699960+299984, 1019944) = the 20000 original rows"
+  },
+  "n_rows": 20000,
+  "orders": 2,
+  "prior": 0.016699525687182123,
+  "auc_bayes": 0.9268231588896477,
+  "auc_single_order": 0.9242770431130118,
+  "llr_sd": 1.398744867447683,
+  "seconds": 149.3,
+  "rows_per_second": 268.0,
+  "projected_hours_700k_one_order": 0.73,
+  "projected_hours_300k_one_order": 0.31
+}

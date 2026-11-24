@@ -1,0 +1,30 @@
+lam=1 (reviewer) fold 0: delta -0.000013056 |coef| 1.228e-02 sd(corr) 5.155e-03 nit 3
+lam=1 (reviewer) fold 1: delta +0.000002943 |coef| 1.110e-02 sd(corr) 4.581e-03 nit 3
+lam=1 (reviewer) fold 2: delta -0.000009617 |coef| 1.225e-02 sd(corr) 5.170e-03 nit 3
+lam=1 (reviewer) fold 3: delta -0.000001274 |coef| 1.189e-02 sd(corr) 4.834e-03 nit 3
+lam=1 (reviewer) fold 4: delta -0.000013206 |coef| 1.183e-02 sd(corr) 4.906e-03 nit 3
+lam=1 (reviewer): pooled -0.000005683 folds 1/5
+lam=1/N (C=1) fold 0: delta -0.001814192 |coef| 2.501e+00 sd(corr) 5.231e-01 nit 98
+lam=1/N (C=1) fold 1: delta -0.000942153 |coef| 2.537e+00 sd(corr) 4.930e-01 nit 79
+lam=1/N (C=1) fold 2: delta -0.001150403 |coef| 2.815e+00 sd(corr) 5.160e-01 nit 79
+lam=1/N (C=1) fold 3: delta -0.001368313 |coef| 2.062e+00 sd(corr) 5.190e-01 nit 58
+lam=1/N (C=1) fold 4: delta -0.000841201 |coef| 2.511e+00 sd(corr) 5.189e-01 nit 78
+lam=1/N (C=1): pooled -0.001271387 folds 0/5
+lam=10/N (C=0.1) fold 0: delta -0.001779924 |coef| 1.954e+00 sd(corr) 5.173e-01 nit 54
+lam=10/N (C=0.1) fold 1: delta -0.000922538 |coef| 1.875e+00 sd(corr) 4.874e-01 nit 54
+lam=10/N (C=0.1) fold 2: delta -0.001124259 |coef| 1.994e+00 sd(corr) 5.095e-01 nit 55
+lam=10/N (C=0.1) fold 3: delta -0.001365296 |coef| 1.877e+00 sd(corr) 5.128e-01 nit 53
+lam=10/N (C=0.1) fold 4: delta -0.000832610 |coef| 1.951e+00 sd(corr) 5.125e-01 nit 52
+lam=10/N (C=0.1): pooled -0.001267709 folds 0/5
+lam=100/N (C=0.01) fold 0: delta -0.001622584 |coef| 1.567e+00 sd(corr) 4.732e-01 nit 27
+lam=100/N (C=0.01) fold 1: delta -0.000822474 |coef| 1.485e+00 sd(corr) 4.466e-01 nit 27
+lam=100/N (C=0.01) fold 2: delta -0.001027185 |coef| 1.519e+00 sd(corr) 4.643e-01 nit 29
+lam=100/N (C=0.01) fold 3: delta -0.001228353 |coef| 1.577e+00 sd(corr) 4.655e-01 nit 29
+lam=100/N (C=0.01) fold 4: delta -0.000811226 |coef| 1.522e+00 sd(corr) 4.669e-01 nit 29
+lam=100/N (C=0.01): pooled -0.001229306 folds 0/5
+lam=1e4/N (C=1e-4) fold 0: delta -0.000312204 |coef| 2.475e-01 sd(corr) 9.764e-02 nit 6
+lam=1e4/N (C=1e-4) fold 1: delta -0.000031998 |coef| 2.304e-01 sd(corr) 8.979e-02 nit 5
+lam=1e4/N (C=1e-4) fold 2: delta -0.000236733 |coef| 2.455e-01 sd(corr) 9.789e-02 nit 6
+lam=1e4/N (C=1e-4) fold 3: delta -0.000132204 |coef| 2.442e-01 sd(corr) 9.320e-02 nit 6
+lam=1e4/N (C=1e-4) fold 4: delta -0.000281020 |coef| 2.392e-01 sd(corr) 9.385e-02 nit 5
+lam=1e4/N (C=1e-4): pooled -0.000194457 folds 0/5

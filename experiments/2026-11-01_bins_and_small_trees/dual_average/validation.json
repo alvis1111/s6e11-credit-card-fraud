@@ -1,0 +1,16 @@
+{
+  "candidate": "xgb_full_lgb4_average",
+  "weight": 1.0,
+  "baseline_auc": 0.9477345919695497,
+  "candidate_auc": 0.9481640644650352,
+  "delta_auc": 0.0004294724954855278,
+  "improved_folds": 5,
+  "selection_rule": "Overall AUC improves, positive delta excluding screening fold 0, and at least 4/5 folds improve.",
+  "confirmation_delta": 0.00039327269268374376,
+  "selected": true,
+  "rows": 299984,
+  "minimum": 2.680062517697137e-07,
+  "maximum": 0.9993274293342292,
+  "sha256": "ba89c36c28814ae6a5b3450249ef15c32ac3f066292f89947117d58f0fb49402",
+  "public_score": null
+}

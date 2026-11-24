@@ -1,0 +1,18 @@
+{
+  "id": "elvisgem/s6e11-gpt2-dual-fold0",
+  "title": "s6e11 gpt2 dual prefix fold0",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "dataset_sources": [
+    "elvisgem/s6e11-nat1-lm-checkpoints"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

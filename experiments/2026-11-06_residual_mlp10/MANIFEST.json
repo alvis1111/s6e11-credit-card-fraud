@@ -1,0 +1,46 @@
+{
+  "experiment": "2026-11-06_residual_mlp10",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3040,
+      "sha256": "b61a8d906d6ef2d758f3fee6402c01f79f987d2c59e2520761d121d32c7659fc",
+      "role": "doc"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 8984,
+      "sha256": "11c1d400c568d265e05cf8900301f3c71a159574cbf49cae79432a138305c646",
+      "role": "result"
+    },
+    {
+      "path": "results/predictions.npz",
+      "bytes": 25375368,
+      "sha256": "50e85715313b943276ecc98ad18adae8b5a3d8958ff45ef016e2fea92139790a",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_residual_gbn_bag5_w128_rank10_oof_0.951746.csv",
+      "bytes": 8179973,
+      "sha256": "7910a4d172cf848077c7c08f8eca1bdc7d5d0cb5f64ae818483ea2ea158229ea",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 7693,
+      "sha256": "95c25d3851a0829535cdb3827152b5990219ed205fde00fd469323775496f420",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "bytes": 33575058,
+    "by_role": {
+      "script": 1,
+      "data": 2,
+      "result": 1,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

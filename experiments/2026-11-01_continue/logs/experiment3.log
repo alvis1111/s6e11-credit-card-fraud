@@ -1,0 +1,11 @@
+d3_s42: 0.947232
+d3_s2026: 0.947259
+d3_s777: 0.947272
+d2_s42: 0.947661
+d3_seedavg(3): 0.947363
+old3+0.5_d3_s42: 0.947281
+old3+0.5_d3_seedavg: 0.947316
+old3+0.5_d2_s42: 0.947538
+
+BEST old3+0.5_d2_s42 OOF 0.947538
+saved C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\submission.csv (elapsed 202s)

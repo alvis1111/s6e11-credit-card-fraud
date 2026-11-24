@@ -1,0 +1,166 @@
+{
+  "experiment": "2026-11-15_scale_aware_digit_te",
+  "files": [
+    {
+      "path": "logs/two_fold_training.log",
+      "bytes": 8827,
+      "sha256": "13697e7c8fa1e5920108f4745fb719f2f12e284a9b38b71818d75f42b60d6ed7",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3582,
+      "sha256": "7a45d596ef043ec576ca9643a5f028973a2f67ba232a2aa08fc23a37ab1d216e",
+      "role": "doc"
+    },
+    {
+      "path": "results/outer0_control.npz",
+      "bytes": 2334869,
+      "sha256": "711f7e261d980c06032a24123257d60a5aa749ee19f8de06c2cf9826404f68c1",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_scale_aware_stacked.npz",
+      "bytes": 2334726,
+      "sha256": "b67a054aa2a1d07fc640e0c56138061c2923cd1aa2e6f535390301cb19bf77bd",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_control.npz",
+      "bytes": 2334691,
+      "sha256": "21e0741bbd3954ed26e2ff69b83d91a4dba11129214afb59a2700f12d4662c5d",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_scale_aware_stacked.npz",
+      "bytes": 2334612,
+      "sha256": "9c31adbcff201d68e6628c5bfcb7690681b7923959e7d161ead3305a81454be5",
+      "role": "data"
+    },
+    {
+      "path": "results/scale_aware_screening.json",
+      "bytes": 2292,
+      "sha256": "48d79ce29aeb815aaffca23eddfc6a9ae6f8a6466ff8bce165ebc3ca5de00f3a",
+      "role": "result"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner0_seed0.json",
+      "bytes": 1152,
+      "sha256": "e706754df0528d8540b827a1a29a49469c7bcb6a5e3859d219c7f8f569a54415",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner0_seed0.npz",
+      "bytes": 2552499,
+      "sha256": "636144462bce79d9e33aac0cbaa9fb75e6a49d1479bec0b534da568062b0604a",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner1_seed0.json",
+      "bytes": 1153,
+      "sha256": "6a7eeb985e6fc7441ee40234f635e1d098f7f890de074d7a8fcc9a848caf8ee0",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner1_seed0.npz",
+      "bytes": 2552355,
+      "sha256": "46afe82cf1d1ebfb63761a48c03aeacfd038be1a4e0247fc3569b11af453128e",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner2_seed0.json",
+      "bytes": 1150,
+      "sha256": "6492f411d7f02e7b88e9c0680f33767039bb27f9cf1dfa64fd8260faa369afe6",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner2_seed0.npz",
+      "bytes": 2553020,
+      "sha256": "42ea39ca01fb4b2ff38ed043cee3b4ec4fc4c731d9dfd94f09cf50e8c0d8b000",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner3_seed0.json",
+      "bytes": 1152,
+      "sha256": "48512fe1fb3f46665e2914ad6112326e130e2dfef6a01221192a7018f3fd073a",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_scale_aware_inner3_seed0.npz",
+      "bytes": 2554544,
+      "sha256": "9cb282f10cadb5ec7a0be2199eac7e5c5f665f76870fa8ea5b950470b20037bc",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner0_seed0.json",
+      "bytes": 1151,
+      "sha256": "0a7078dec76d9a4384d90a2dd312fb3af450ed353e6081beef21bc7c2d4d0632",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner0_seed0.npz",
+      "bytes": 2552977,
+      "sha256": "cc72e67a3dc879ccddcab6b6e4a1fff2ed1f9fe567dd7c49a338358758190036",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner1_seed0.json",
+      "bytes": 1152,
+      "sha256": "e5e03767a473297e3b793d065f3015f8c6e2f79ba522a5e89e3bfe3f702788c6",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner1_seed0.npz",
+      "bytes": 2552738,
+      "sha256": "444681b53a0fdddf4d342acc219f39a6ee4b890566b31cb49a3d884cfa3d263f",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner2_seed0.json",
+      "bytes": 1152,
+      "sha256": "e2179522d9b03ceba770f2cfb8f7b9169fc039ee756d89a0f37d0ef7be6f3543",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner2_seed0.npz",
+      "bytes": 2553261,
+      "sha256": "4b2b2c910573e98bc5dff6e8a8bad9455374f03f572beaa4b8b9536048e374b6",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner3_seed0.json",
+      "bytes": 1153,
+      "sha256": "d8d9720c492b060fac1593af8331f25efea712959aedb2f77bbeaecce7d3a271",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_scale_aware_inner3_seed0.npz",
+      "bytes": 2552826,
+      "sha256": "fdfe2487e4562b36b9346a3b1f42dd45e87a1a1cffc5aca39604d8070168ec0b",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 10328,
+      "sha256": "6958f9c67f3906ce7ebfe86b01b191cccd531d9d0b3be0dc049dd1c6407b9b2f",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_scale_aware.py",
+      "bytes": 7390,
+      "sha256": "e99bd446c414efa9c013c19dcd3fe82cafbe1225f5791f23c27271e3abdb78d3",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 25,
+    "bytes": 29804752,
+    "by_role": {
+      "script": 2,
+      "data": 12,
+      "result": 1,
+      "doc": 9,
+      "other": 1
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "experiment": "2026-11-20_nested_stack",
+  "files": [
+    {
+      "path": "logs/c_path.log",
+      "bytes": 711,
+      "sha256": "3147bf8afb797bd008f3cc5fcc3c2be40e6f708e88cf45519a12c2e21b31047e",
+      "role": "other"
+    },
+    {
+      "path": "logs/fit_full.log",
+      "bytes": 1267,
+      "sha256": "c0b576cc4a11cddd084a13999fd9228686bd122146ee2e827aeace7aa371a5c3",
+      "role": "other"
+    },
+    {
+      "path": "logs/fit_two_level.log",
+      "bytes": 969,
+      "sha256": "a6ac4b8d215b4eb3e4d0e7f421f00ea81152ee56d53995105b2fc281b02b4d86",
+      "role": "other"
+    },
+    {
+      "path": "logs/inventory.log",
+      "bytes": 270,
+      "sha256": "7dca10b9aa17b6544fdd21b9de6c01bb557fcb1ff4a076fb4ab7599305a01349",
+      "role": "other"
+    },
+    {
+      "path": "logs/meta_gbdt.log",
+      "bytes": 564,
+      "sha256": "3426c2a4140bc6cda2750846a6ce20aad3e163e741fd73f123d5722e286f79e5",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4768,
+      "sha256": "584b26e5de283d2b6c59f8de356c722d0374054eea57d02bb106bd4f16638465",
+      "role": "doc"
+    },
+    {
+      "path": "results/c_path.json",
+      "bytes": 1066,
+      "sha256": "1083bae4e0b7332abe488291f307da8296153c3d1e103b7fcf044e5505e563e7",
+      "role": "result"
+    },
+    {
+      "path": "results/full_stack.json",
+      "bytes": 7123,
+      "sha256": "39950dddb9cba4f0afaa5bccbd2ab50afb4d8945e30b9d7496e021cb21c0b804",
+      "role": "result"
+    },
+    {
+      "path": "results/members.json",
+      "bytes": 102887,
+      "sha256": "b6530d8af3e44cc33c0a2b7642ad19ccdadc82c0d326b3b6e3a5e952704beffc",
+      "role": "result"
+    },
+    {
+      "path": "results/meta_gbdt.json",
+      "bytes": 461,
+      "sha256": "1cdd2a530c38ec5664c2a89264dcfcaae6aed2fdd6edbef6e8c9aecc8f6adc81",
+      "role": "result"
+    },
+    {
+      "path": "results/nested_stack.json",
+      "bytes": 1052,
+      "sha256": "925e858b353afa6a73c7fe4ee63d1f5bfe3cfad23addfcbe8be477cd3e7f3c91",
+      "role": "result"
+    },
+    {
+      "path": "scripts/c_path.py",
+      "bytes": 2566,
+      "sha256": "74bcef30c87f0b44d24297575e4f01ff8a90f70ba14f4e4a6fa7a163adddb4d2",
+      "role": "script"
+    },
+    {
+      "path": "scripts/fit_full.py",
+      "bytes": 3793,
+      "sha256": "126e4993bcad9f71099c1b6e3f9eb7b695be40ff478068458d9b48f7598a3074",
+      "role": "script"
+    },
+    {
+      "path": "scripts/fit_two_level.py",
+      "bytes": 7689,
+      "sha256": "fed6421f9e0525376d375c38b0a65d76f49570190d670da2b2ef598d97f5a21b",
+      "role": "script"
+    },
+    {
+      "path": "scripts/inventory.py",
+      "bytes": 7636,
+      "sha256": "dbb0d6ebd459cf8b2ffb7f19f25040b2fd4f82f27eaf6ad32a09e51dec2f7f85",
+      "role": "script"
+    },
+    {
+      "path": "scripts/meta_gbdt.py",
+      "bytes": 2999,
+      "sha256": "1b6cf046707ffb92e4dfcb8d47208683c883f10c9eaf12daed5e8cd2d3040756",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 16,
+    "bytes": 145821,
+    "by_role": {
+      "script": 5,
+      "data": 0,
+      "result": 5,
+      "doc": 1,
+      "other": 5
+    }
+  }
+}

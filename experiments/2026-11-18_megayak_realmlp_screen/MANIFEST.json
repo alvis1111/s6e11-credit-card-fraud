@@ -1,0 +1,65 @@
+{
+  "experiment": "2026-11-18_megayak_realmlp_screen",
+  "files": [
+    {
+      "path": "data/mlp_oof.npy",
+      "bytes": 2799968,
+      "sha256": "b5b820f0c1b3868bfe7342a7c332841391b53ab3ba67f29ed50b0c19d6e633ed",
+      "role": "data"
+    },
+    {
+      "path": "data/mlp_test.npy",
+      "bytes": 1200064,
+      "sha256": "b7f06bd827fe067163c946c33ee768bbfb1db7a864fa79905446e662ef3a8183",
+      "role": "data"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 669,
+      "sha256": "1a04eebd161a667a1e551ec3a43157cfb0ddfbad6fc2dc509b503de2dfe424f5",
+      "role": "doc"
+    },
+    {
+      "path": "data/run_mlp.py",
+      "bytes": 5978,
+      "sha256": "36b8c9723cb43bd8897249b0450fb9af873f3df5e392a5c9d6b69dbf77f02cc7",
+      "role": "script"
+    },
+    {
+      "path": "logs/screen.log",
+      "bytes": 1888,
+      "sha256": "1bf9a36ba2a621f99c3e6f45e907cb0a8b813532a9f3ca560b317d550d2a55ed",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2542,
+      "sha256": "205e94faffc6d5a038cf1cab7360e37392f2e24c842bbdf694712e8a82b863af",
+      "role": "doc"
+    },
+    {
+      "path": "results/screen.json",
+      "bytes": 1886,
+      "sha256": "ed9cfa08125f29a49de8cf60b8e93498e60cd421930a69275755470f9aa8e5b8",
+      "role": "result"
+    },
+    {
+      "path": "scripts/screen.py",
+      "bytes": 3913,
+      "sha256": "0277ec8386d3e5b5386a08e6fc3c26aa8cd9815f7c8f37d16153f02fab5031cc",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 8,
+    "bytes": 4016908,
+    "by_role": {
+      "script": 2,
+      "data": 2,
+      "result": 1,
+      "doc": 2,
+      "other": 1
+    }
+  }
+}

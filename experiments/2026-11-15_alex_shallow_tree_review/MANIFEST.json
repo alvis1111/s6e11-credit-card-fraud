@@ -1,0 +1,40 @@
+{
+  "experiment": "2026-11-15_alex_shallow_tree_review",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1700,
+      "sha256": "f5922ec37b697d3f35e3092ea9ff52c0b4b54a957b75c37613d926bcdb9d218f",
+      "role": "doc"
+    },
+    {
+      "path": "scripts/extract_notebook.py",
+      "bytes": 847,
+      "sha256": "e3b8b788fa01261a29a8dab8b2165d1c24fae355a1e3624bbfbf348f74e15da9",
+      "role": "script"
+    },
+    {
+      "path": "source/credit-card-fraud-lb-0-9539-shallow-tree-stack.ipynb",
+      "bytes": 288037,
+      "sha256": "938208e6560af77da880d9c9bda5b3d5ee80080a41f368419c3670ce89ed7190",
+      "role": "other"
+    },
+    {
+      "path": "source/notebook_extracted.txt",
+      "bytes": 281093,
+      "sha256": "66f5fd9d6adc23edab35972304442cd9101b582aceccad6dc1e72ad3814a8d2e",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "bytes": 571677,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 0,
+      "doc": 2,
+      "other": 1
+    }
+  }
+}

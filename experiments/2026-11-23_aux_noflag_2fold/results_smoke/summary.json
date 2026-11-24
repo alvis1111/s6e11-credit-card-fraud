@@ -1,0 +1,129 @@
+{
+  "config": {
+    "data_dir": "C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/data/playground-series-s6e11",
+    "out": "C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-23_aux_noflag_2fold/results_smoke",
+    "folds": [
+      0,
+      1
+    ],
+    "epochs": 2,
+    "batch": 2048,
+    "hidden": 64,
+    "lam": 0.2,
+    "seed": 42,
+    "device": "cpu",
+    "smoke": true
+  },
+  "cards": [
+    12,
+    5,
+    5,
+    5,
+    8
+  ],
+  "num_cols": [
+    "amount_usd",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "merchant_risk_score",
+    "prior_disputes",
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "is_ai_generated_scam_attempt"
+  ],
+  "clean_rows": 37152,
+  "clean_frauds": 136,
+  "folds": {
+    "0": {
+      "n_val": 12000,
+      "n_val_fraud": 201,
+      "n_val_clean_fraud": 24,
+      "arms": {
+        "control": {
+          "auc": 0.8502668452803361,
+          "seconds": 0.8738362789154053,
+          "history": [
+            {
+              "epoch": 0,
+              "loss": 0.6423752725919087,
+              "val_auc": 0.8504338212320043
+            },
+            {
+              "epoch": 1,
+              "loss": 0.5006948497295379,
+              "val_auc": 0.8502668452803361
+            }
+          ]
+        },
+        "treatment": {
+          "auc": 0.724205483304724,
+          "seconds": 0.8128809928894043,
+          "history": [
+            {
+              "epoch": 0,
+              "loss": 0.9034050436019897,
+              "val_auc": 0.8020394678864344
+            },
+            {
+              "epoch": 1,
+              "loss": 0.7293817796707154,
+              "val_auc": 0.724205483304724
+            }
+          ]
+        }
+      },
+      "delta_treat_minus_control": -0.12606136197561213
+    },
+    "1": {
+      "n_val": 12000,
+      "n_val_fraud": 202,
+      "n_val_clean_fraud": 29,
+      "arms": {
+        "control": {
+          "auc": 0.8653077631885921,
+          "seconds": 0.7945115566253662,
+          "history": [
+            {
+              "epoch": 0,
+              "loss": 0.6420245258013407,
+              "val_auc": 0.8616790226234016
+            },
+            {
+              "epoch": 1,
+              "loss": 0.5008336311181386,
+              "val_auc": 0.8653077631885921
+            }
+          ]
+        },
+        "treatment": {
+          "auc": 0.7395942255693614,
+          "seconds": 1.0019450187683105,
+          "history": [
+            {
+              "epoch": 0,
+              "loss": 0.9023042284647623,
+              "val_auc": 0.8195698129738384
+            },
+            {
+              "epoch": 1,
+              "loss": 0.7317139409383138,
+              "val_auc": 0.7395942255693614
+            }
+          ]
+        }
+      },
+      "delta_treat_minus_control": -0.12571353761923076
+    }
+  }
+}

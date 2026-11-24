@@ -1,0 +1,12 @@
+{
+  "public_score": null,
+  "oof_auc": 0.9486079597224228,
+  "selected": true,
+  "submission": {
+    "rows": 299984,
+    "sha256": "fd111fe5aa0c02fa87ad0ebacdb916c6262074026ec8a5b49d05340f1d0a238a",
+    "min": 1.5577137842016208e-07,
+    "max": 0.9994642226383
+  },
+  "recipe": "70% \u9ad8\u5206\u7bb1\u53cc\u6a21\u578b + 30% \u65b0 EBM"
+}

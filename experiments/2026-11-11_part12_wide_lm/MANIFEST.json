@@ -1,0 +1,100 @@
+{
+  "experiment": "2026-11-11_part12_wide_lm",
+  "files": [
+    {
+      "path": "data/dataset-metadata.json",
+      "bytes": 3142,
+      "sha256": "136703681cd501c1dfd21f462036fea48cf3dfba911b241af2991ef4f500b944",
+      "role": "doc"
+    },
+    {
+      "path": "data/kaggle_files.txt",
+      "bytes": 1526,
+      "sha256": "749e8f24b13099482c4aa06967662d531799f80af8d70161a20e351203dba5c5",
+      "role": "doc"
+    },
+    {
+      "path": "data/kaggle_files_full.json",
+      "bytes": 8097,
+      "sha256": "c20507ba517d130deb7724f7fce58aab1b269b8ae065278652c40f4551d2b275",
+      "role": "doc"
+    },
+    {
+      "path": "data/oof_bank_files.txt",
+      "bytes": 1580,
+      "sha256": "65134c560fecd42d9b894eeeb6aa2869b5745218cd9e3f09a3e82968414b7644",
+      "role": "doc"
+    },
+    {
+      "path": "data/wide_lm_stack_members.csv",
+      "bytes": 8940,
+      "sha256": "d30c825850fe3ab93eb88b82366b60be80b737eef25f3aee40e5b7b3e9e28336",
+      "role": "data"
+    },
+    {
+      "path": "data/wide_lm_stack_nested.npy",
+      "bytes": 5599808,
+      "sha256": "69375871698f1adf2b4c666fc7f5180edf00ac6836668353b8e7e4ca43eb2722",
+      "role": "data"
+    },
+    {
+      "path": "data/wide_lm_stack_test.npy",
+      "bytes": 2400000,
+      "sha256": "b37471e6c34a50715284e807d68e15e5f3ad033e72400904f27876b24041f8cc",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4094,
+      "sha256": "5add138e440e83fe7678c413b4586bee132779bdd20fa746a174e275e50a6812",
+      "role": "doc"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 13551,
+      "sha256": "0967f5fc6ca37f1706d8cb72ad5b0641e6d8694b032a62bb503af4e602b7b4d4",
+      "role": "result"
+    },
+    {
+      "path": "results/predictions.npz",
+      "bytes": 31292039,
+      "sha256": "babbf2f8c2efe1e4da94cd88d4e982d1f811b11058cbaca3b46e4d10f56089e2",
+      "role": "data"
+    },
+    {
+      "path": "results/run_output.json",
+      "bytes": 12034,
+      "sha256": "fe4b65cab95f9f6c1ca841de6d645ee92de678f3294db2d9908cde6b630a1d3d",
+      "role": "result"
+    },
+    {
+      "path": "results/submission_candidate_part12_wide_lm_ranklogit100_oof_0.952565.csv",
+      "bytes": 8180707,
+      "sha256": "ec61a3c82c6b4c71cf5a1e4c269c8ebae6f55d951f53f7c180a1f6e10a558679",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 10162,
+      "sha256": "5ee1fcbc5db8b2c94dae13c3fa3f97161740c79f6598250c6979e1ddbfff79e5",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 511,
+      "sha256": "be2d28a4a04cafd20c6eddc650aab2b6052a0b2daac4e4892038085b8eb3fd84",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 14,
+    "bytes": 47536191,
+    "by_role": {
+      "script": 1,
+      "data": 5,
+      "result": 2,
+      "doc": 6,
+      "other": 0
+    }
+  }
+}

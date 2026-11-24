@@ -1,0 +1,20 @@
+{
+  "weights": 0.15,
+  "sha_v5_oof": {
+    "path": "oof_preds.csv",
+    "got": "763a02adcfde258035bff0c9499328b1674651d3b507cd9eb999d91514667844",
+    "matches_reviewer": true
+  },
+  "sha_v28_oof": {
+    "path": "oof_preds.csv",
+    "got": "0e6f163836ad6c1ec93b284fd51ffeefe34995ad7879bc6240730bc1000e3245",
+    "matches_reviewer": true
+  },
+  "sha_candidate": {
+    "path": "submission_k1_realmlp_v5_v28.csv",
+    "got": "a75a4fb2717d453e811c378da4ce5735c8148f2c4ab4e824ab8491f1cf274e80",
+    "matches_reviewer": true
+  }
+}
+OOF {"base_auc": 0.9526642487071364, "candidate_auc": 0.9527175531638284, "delta": 5.330445669204931e-05, "folds_better": 5, "max_abs_diff_per_fold": 0.0, "both_fold_ranked_delta": 5.7100509128882315e-05}
+TEST {"rank_exact_match": true, "max_abs_prob_diff": 0.0005437664226414785, "spearman_like_rank_agreement": 1.0}

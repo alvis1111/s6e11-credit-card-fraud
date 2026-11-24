@@ -1,0 +1,17 @@
+{
+  "competition": "playground-series-s6e11",
+  "ref": 58705235,
+  "submitted_at_utc": "2026-11-22 05:53:13.593000",
+  "status": "COMPLETE",
+  "file": "submissions/submission_candidate_primary_davut_wall35_oof_0.952772.csv",
+  "final_selection_path": "final_selection/submission_cv_0.95393.csv",
+  "sha256": "93f1873b029ec73b3fc1f9b2c9810c4aa96c9ef22f5a962d9798588de0b06f8d",
+  "bytes": 7880557,
+  "public_score": 0.95393,
+  "public_delta_vs_prev_primary": 8e-05,
+  "oof_auc_global": 0.9527723622444482,
+  "oof_delta_vs_prev_primary": 5.480908061972212e-05,
+  "oof_nested_delta": 5.513411916369115e-05,
+  "folds_better": 5,
+  "source": "kaggle competitions submissions API + user confirmation"
+}

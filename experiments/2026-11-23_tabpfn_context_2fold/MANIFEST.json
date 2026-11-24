@@ -1,0 +1,125 @@
+{
+  "experiment": "2026-11-23_tabpfn_context_2fold",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4801,
+      "sha256": "1a6e684059d893e362c5745d72c252c570e79c5fbc1363a7e7d2cc494aa9e341",
+      "role": "doc"
+    },
+    {
+      "path": "results/run_f0.json",
+      "bytes": 158,
+      "sha256": "08bcf1a1e83c5a7f875617583f74d48277511b050ddecea66315d7a4ac0a8e7c",
+      "role": "result"
+    },
+    {
+      "path": "results/run_f1.json",
+      "bytes": 158,
+      "sha256": "73b5ede2b237170616caeb80e8ca64e96db792abc7c20ff6b5b3fc373f073ac0",
+      "role": "result"
+    },
+    {
+      "path": "results/screen.json",
+      "bytes": 6754,
+      "sha256": "a3081a98bdacb0c3abcef4492d52019491f8c4b0df4221d0aa3c550ac64dde2c",
+      "role": "result"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 1809,
+      "sha256": "77a00aa1215c6c63c8f2ac08a6fbbf93140ce40c3d503e0311131f634a9500ac",
+      "role": "result"
+    },
+    {
+      "path": "results/tabpfn_scores_f0.npz",
+      "bytes": 886315,
+      "sha256": "4d71b40a661b260e5dce7de2c96a5b550a01182c010492d9013d8fb1d2fcf1e6",
+      "role": "data"
+    },
+    {
+      "path": "results/tabpfn_scores_f1.npz",
+      "bytes": 890680,
+      "sha256": "ca5c64fd24a46094ba85051dfd11624df102f5d0b171bf676105ef9e6ac6f551",
+      "role": "data"
+    },
+    {
+      "path": "runs/gpu_monitor.csv",
+      "bytes": 1334,
+      "sha256": "55b73d6df7c837161c2b3296d6fe66c05d65ae4483f90f7983606b92db082912",
+      "role": "data"
+    },
+    {
+      "path": "runs/gpu_monitor2.csv",
+      "bytes": 30598,
+      "sha256": "7e34e1f85a64aba8731711af77972760262489394b650eaac770250d0e2e67c8",
+      "role": "data"
+    },
+    {
+      "path": "runs/gpu_monitor_screen.csv",
+      "bytes": 24737,
+      "sha256": "a4b9b0bf5e20844c7ef604721f71fb205a39c824b56f6d63c656ca56a4cd1f8a",
+      "role": "data"
+    },
+    {
+      "path": "runs/guarded.jsonl",
+      "bytes": 534,
+      "sha256": "9f3584334846352b03f2dbe7b91c99ea2473511cc0179d4f7f0a192b1567aded",
+      "role": "other"
+    },
+    {
+      "path": "runs/ladder.jsonl",
+      "bytes": 277,
+      "sha256": "aa633d20b1908e188d59ab70daf54303246b84af5e742aeebba8c74ed9e94857",
+      "role": "other"
+    },
+    {
+      "path": "runs/screen.log",
+      "bytes": 2461,
+      "sha256": "3c227b82fb98c5eb039b3a0b88ab30d184660f4f3d95d44a5309bcbed158ea8e",
+      "role": "other"
+    },
+    {
+      "path": "scripts/evaluate_screen.py",
+      "bytes": 4946,
+      "sha256": "69788133c04bde675fe3c7d0aa00aad70d5d2754cae7e20e08ccba981872a9f3",
+      "role": "script"
+    },
+    {
+      "path": "scripts/gpu_ladder.py",
+      "bytes": 2017,
+      "sha256": "55ee94ddeaaef1e4d9ffb5be70aade48ad7f57f5ce9e490874a26468f7a23a6c",
+      "role": "script"
+    },
+    {
+      "path": "scripts/guarded_probe.py",
+      "bytes": 2280,
+      "sha256": "55cb5d8b31626b83190242d68156984c0c3f3262c1f7df6a6da7342c41e3334f",
+      "role": "script"
+    },
+    {
+      "path": "scripts/monitor_gpu.py",
+      "bytes": 816,
+      "sha256": "97c01f0e6aa22aa8a83c542bd2b1a83911a4591ba6575e5222b99bcd57ee0baa",
+      "role": "script"
+    },
+    {
+      "path": "scripts/tabpfn_screen.py",
+      "bytes": 5973,
+      "sha256": "2643f72a9f1859fa8b31e5cf6274e075a600245c210c435bb4aa37675d617937",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 18,
+    "bytes": 1866648,
+    "by_role": {
+      "script": 5,
+      "data": 5,
+      "result": 4,
+      "doc": 1,
+      "other": 3
+    }
+  }
+}

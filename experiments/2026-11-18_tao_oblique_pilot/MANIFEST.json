@@ -1,0 +1,40 @@
+{
+  "experiment": "2026-11-18_tao_oblique_pilot",
+  "files": [
+    {
+      "path": "logs/tao_fold0.log",
+      "bytes": 444,
+      "sha256": "ad335a0d7a60daf82f8e40e0591c8b65fa3047d0c0f9442cdb4550d1cabdbae3",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2755,
+      "sha256": "150c44fb577da87ce78e6001430bcc66d933cd5dc7da995d496843fc61e4071e",
+      "role": "doc"
+    },
+    {
+      "path": "results/tao_fold0.json",
+      "bytes": 411,
+      "sha256": "288938bcc4a357c55b1fc224068f247cf5940a50a45bb2f585da8d6af469efb5",
+      "role": "result"
+    },
+    {
+      "path": "scripts/tao_fold0.py",
+      "bytes": 8198,
+      "sha256": "ecc84fd64776f17b25561781dcefdb553c80f99d4096e8f502e026f41b337818",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "bytes": 11808,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

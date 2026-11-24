@@ -1,0 +1,46 @@
+{
+  "experiment": "2026-11-15_te_llr_screen",
+  "files": [
+    {
+      "path": "logs/te_llr_screen.log",
+      "bytes": 2774,
+      "sha256": "b9540813e9201d7fbc934c365587b1ff645776c75350bb0cf2465db571a17d29",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3433,
+      "sha256": "0d8f41322e2efe30b4a4a12031b2b33243bd331f74359f19441140a1e1ad95e1",
+      "role": "doc"
+    },
+    {
+      "path": "results/te_llr_oof.npz",
+      "bytes": 10609129,
+      "sha256": "39f9033525425299adad72be66b1a734a69b63019520067c51696ad51227f262",
+      "role": "data"
+    },
+    {
+      "path": "results/te_llr_screen.json",
+      "bytes": 3254,
+      "sha256": "567c9c3332b519361dfc05d7d305661cb5959f9f6c1416c5f4982f91bb65b4c7",
+      "role": "result"
+    },
+    {
+      "path": "scripts/te_llr_screen.py",
+      "bytes": 8226,
+      "sha256": "78a18c6e188ab3ba1674e5270e8c10d68f2c0f5dabccffd5affb9f73a0ebf9b6",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "bytes": 10626816,
+    "by_role": {
+      "script": 1,
+      "data": 1,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

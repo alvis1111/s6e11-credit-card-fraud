@@ -1,0 +1,21 @@
+{
+  "competition": "playground-series-s6e11",
+  "id_col": "id",
+  "target_col": "is_fraud",
+  "metric": "roc_auc",
+  "n_folds": 5,
+  "seed": 42,
+  "data": {
+    "train": "data/playground-series-s6e11/train.csv",
+    "test": "data/playground-series-s6e11/test.csv",
+    "sample_submission": "data/sample_submission.csv"
+  },
+  "paths": {
+    "experiments": "experiments",
+    "submissions": "submissions",
+    "final_selection": "final_selection",
+    "references": "reference"
+  },
+  "gate": {"min_pooled_delta": 5e-05, "min_folds_better": 4},
+  "submission": {"target_range": [0.0, 1.0], "null_ok": false}
+}

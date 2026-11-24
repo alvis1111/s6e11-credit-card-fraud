@@ -1,0 +1,94 @@
+{
+  "experiment": "2026-11-17_rbf_kernel_features",
+  "files": [
+    {
+      "path": "logs/run.log",
+      "bytes": 805,
+      "sha256": "262de89d5e7e53d1a636ce138c01734a5d08f767af8d2a43408b42d861391dfd",
+      "role": "other"
+    },
+    {
+      "path": "logs/run_five_fold2.log",
+      "bytes": 2018,
+      "sha256": "d98ecb5abbccec788dc9b27d79fc94ac43f9093647869e009b1464a8866feae2",
+      "role": "other"
+    },
+    {
+      "path": "logs/run_five_fold_superseded_bad_label_order.log",
+      "bytes": 2023,
+      "sha256": "1e266252fa226ec0165de88d735ef824cf5fd49bd01969fad4da6033dac30865",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5765,
+      "sha256": "5da33be02b5a65699d465ae62ef81b7a284233c6597bfd930b4f38db4e5d2772",
+      "role": "doc"
+    },
+    {
+      "path": "results/rbf_features.json",
+      "bytes": 1238,
+      "sha256": "c052e0613a14a8b8f6e7720a2f78a1dc28b35a29e2e702fc959d1df94b235714",
+      "role": "result"
+    },
+    {
+      "path": "results/rbf_five_fold.json",
+      "bytes": 3049,
+      "sha256": "1eb9dc2140754806052a2b72c2ce9e8c926d1c0c01e4c851563dfecbb06e20cc",
+      "role": "result"
+    },
+    {
+      "path": "results/rbf_pred_fold0.npy",
+      "bytes": 1120064,
+      "sha256": "1433d08f113de28c02b3049ef04e3451476745fb22ba0d1810e9dc8b6bb0af42",
+      "role": "data"
+    },
+    {
+      "path": "results/rbf_pred_fold1.npy",
+      "bytes": 1120064,
+      "sha256": "57465370de8a70c596b1201c87418abed0a30321f3d53fc507e617548b584a6a",
+      "role": "data"
+    },
+    {
+      "path": "results/rbf_pred_fold2.npy",
+      "bytes": 1120064,
+      "sha256": "de3edfb824ffaa965345100d417eec1ec0120ac06d249e2b18ba6dae74cd78b3",
+      "role": "data"
+    },
+    {
+      "path": "results/rbf_pred_fold3.npy",
+      "bytes": 1120064,
+      "sha256": "4bd69e653b81cf3856380c710331f98d104eaa677c0d7b8d736992ff939e4643",
+      "role": "data"
+    },
+    {
+      "path": "results/rbf_pred_fold4.npy",
+      "bytes": 1120064,
+      "sha256": "e4de5353e0c5c1742de8f3c7db60b724c528c499e337e3c3f557c4518f6077f6",
+      "role": "data"
+    },
+    {
+      "path": "scripts/run_rbf.py",
+      "bytes": 6023,
+      "sha256": "8a504b4ed6e4020b1b76555c8c84419e032776ebf5c1a7fec93d2a4066bda12e",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_rbf_five_fold.py",
+      "bytes": 6859,
+      "sha256": "5864b4f3a097b12358d27a9ba5d81c9573f684c50b9c2210aaf445f80a172ee1",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 13,
+    "bytes": 5628100,
+    "by_role": {
+      "script": 2,
+      "data": 5,
+      "result": 2,
+      "doc": 1,
+      "other": 3
+    }
+  }
+}

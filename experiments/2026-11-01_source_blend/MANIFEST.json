@@ -1,0 +1,35 @@
+{
+  "experiment": "2026-11-01_source_blend",
+  "files": [
+    {
+      "path": "results/metrics.json",
+      "bytes": 774,
+      "sha256": "29e6c3c00532beecd4c4c3e131c657d351a9e7f0772c6fff83e871193567b9c1",
+      "role": "result"
+    },
+    {
+      "path": "results/source_predictions.npz",
+      "bytes": 14400484,
+      "sha256": "9305c6c3194f4e6bae637b598396fd352169920087ae11e01dcb17fc1bf3c01a",
+      "role": "data"
+    },
+    {
+      "path": "scripts/source_blend.py",
+      "bytes": 5560,
+      "sha256": "62200c8ae205db9ae0ebf9a276a7390e044e4e52e8df45fb17d0cc3a642fca09",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 3,
+    "bytes": 14406818,
+    "by_role": {
+      "script": 1,
+      "data": 1,
+      "result": 1,
+      "doc": 0,
+      "other": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "elvisgem/s6e11-qwen-digit-target-first-fold0",
+  "title": "S6E11 Qwen digit target-first fold0",
+  "code_file": "qwen_tf.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": []
+}

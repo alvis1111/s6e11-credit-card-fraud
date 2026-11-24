@@ -1,0 +1,15 @@
+{
+  "id": "elvisgem/s6e11-amount-rarity-screen",
+  "title": "S6E11 amount rarity screen",
+  "code_file": "amount_rarity.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": []
+}

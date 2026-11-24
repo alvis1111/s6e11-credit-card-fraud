@@ -1,0 +1,4 @@
+[2026-11-13 13:42:27] armed: will stop after 'fold_1: epoch 8/8 done'
+[2026-11-13 16:31:59] armed: will stop after 'fold_1: epoch 6/8 done'
+[2026-11-13 17:06:09] epoch 6 saved; stopping the process
+[2026-11-13 17:06:10] stop issued

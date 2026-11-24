@@ -1,0 +1,11 @@
+device=cuda torch=2.11.0+cu128
+{"fold": 0, "train": 503971, "inner": 55997, "val": 139992, "pos_rate": 0.016699526458978653, "cat_sizes": [13, 6, 6, 6, 9]}
+C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-18_digit_transformer_pilot\scripts\train_fold0.py:54: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=N_LAYER)
+params=236.1k
+probe step 20 loss=0.10623 rows/s=2247 (911.6 ms/step)
+probe step 40 loss=0.07622 rows/s=4334 (472.6 ms/step)
+probe step 60 loss=0.08274 rows/s=6277 (326.3 ms/step)
+probe step 80 loss=0.07117 rows/s=8091 (253.1 ms/step)
+probe step 100 loss=0.07605 rows/s=9786 (209.3 ms/step)
+{"probe_steps": 100, "rows_per_s": 9776.50087787728, "epoch_seconds_projected": 51.742032179832464}

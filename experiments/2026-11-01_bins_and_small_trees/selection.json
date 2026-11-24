@@ -1,0 +1,20 @@
+{
+  "screening_folds": [
+    0
+  ],
+  "confirmation_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "primary": {
+    "candidate": "xgb_full_lgb4_average",
+    "weight": 0.75
+  },
+  "fallback": {
+    "candidate": "xgb_full",
+    "weight": 0.75
+  },
+  "selection_rule": "Primary must improve total OOF and confirmation OOF and at least 4/5 folds. Evaluate fallback only if primary fails; do not optimize weights after confirmation."
+}

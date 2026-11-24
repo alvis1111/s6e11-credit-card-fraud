@@ -1,0 +1,14 @@
+{
+  "baseline_oof_auc": 0.9484752041616781,
+  "baseline_public_score": null,
+  "current_public_best": 0.94793,
+  "screening_fold": 0,
+  "outer_fold_seed": 42,
+  "primary_variant": "long4: EBM 4 bags, 8000 rounds, max_bins 1024, early_stop 100",
+  "secondary_variant": "bins4096: same as long4, max_bins 4096, only if primary gain is insufficient",
+  "primary_recipe": "0.70 high-bin dual model + 0.30 refined EBM",
+  "fallback_recipe": "half previous candidate + half primary recipe",
+  "screening_rule": "Use replacement if pilot delta >= 0.00002, else test bins4096. If both fail replacement, choose half replacement only if pilot delta >= 0.00002. Otherwise stop.",
+  "confirmation_rule": "Freeze variant and recipe before folds 1-4. Require positive total delta, positive pooled delta excluding fold 0, at least 4/5 positive folds, and total delta >= 0.00003.",
+  "limitations": "Same historic five-fold split has been used for repeated tuning. Confirmation is a check on this specific change, not a fresh unbiased holdout. Public leaderboard improvement remains unverified."
+}

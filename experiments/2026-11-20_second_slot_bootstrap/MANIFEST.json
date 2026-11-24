@@ -1,0 +1,41 @@
+{
+  "experiment": "2026-11-20_second_slot_bootstrap",
+  "files": [
+    {
+      "path": "logs/bootstrap.log",
+      "bytes": 1676,
+      "sha256": "8154075f1940cf53bc6c3de24ee54a35245a5581d344e6082082248dc42d56f5",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3240,
+      "sha256": "d694498fc74a7857a2949166ac207afc0e258b9d106a87d84f477616d40d97ab",
+      "role": "doc"
+    },
+    {
+      "path": "results/bootstrap.json",
+      "bytes": 1256,
+      "sha256": "5d14365d1ed22eafe48cf7c24c1dfe2999c938c2ffd622a26dfa3d6912a5509f",
+      "role": "result"
+    },
+    {
+      "path": "scripts/bootstrap.py",
+      "bytes": 3077,
+      "sha256": "1b979f18ba67175f8219708c2f19c104d43987b69302c919e9edbacd5b64630d",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 4,
+    "bytes": 9249,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

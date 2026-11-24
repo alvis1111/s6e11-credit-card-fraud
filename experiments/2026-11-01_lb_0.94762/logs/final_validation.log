@@ -1,0 +1,36 @@
+{
+  "rows": 299984,
+  "columns": [
+    "id",
+    "is_fraud"
+  ],
+  "ids_exact_match": true,
+  "ids_unique": true,
+  "finite": true,
+  "prediction_min": 6.8602819234386826e-06,
+  "prediction_max": 0.9976891158748372,
+  "prediction_mean": 0.016505416660889758,
+  "original_submission_spearman": 0.9929292996677305,
+  "sha256": "f7791d082806a5db45ffae97b1669081694e77bcef501fe30f07e0fe2981ff6b",
+  "paired_all": {
+    "delta_auc": 0.0005553325779406038,
+    "standard_error": 7.988396388243096e-05,
+    "interval_95": [
+      0.00039876000873103907,
+      0.0007119051471501684
+    ],
+    "two_sided_p": 3.6080694488645953e-12,
+    "note": "Paired sample uncertainty only; does not include model selection or overlapping training-fold dependence."
+  },
+  "paired_confirmation": {
+    "delta_auc": 0.0005875305884953663,
+    "standard_error": 8.960291016863011e-05,
+    "interval_95": [
+      0.0004119088845648513,
+      0.0007631522924258813
+    ],
+    "two_sided_p": 5.488332900080844e-11,
+    "note": "Paired sample uncertainty only; does not include model selection or overlapping training-fold dependence."
+  }
+}
+BUNDLE_MB 150.8

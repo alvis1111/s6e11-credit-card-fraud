@@ -1,0 +1,47 @@
+{
+  "experiment": "2026-11-23_nonlinear_residual_5fold",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2961,
+      "sha256": "5c8b1fb3a939d4d03ba3298a784ff31669f0abc22ccf30b51944a3d440a34112",
+      "role": "doc"
+    },
+    {
+      "path": "results/oof.npz",
+      "bytes": 7419243,
+      "sha256": "6ed47571c26e02174afea4986b0bb4b7a6e20b3c92cfc07452a2e0bb09ddf85e",
+      "role": "data"
+    },
+    {
+      "path": "results/results.json",
+      "bytes": 1309,
+      "sha256": "4b88561e715cbf7c02a6b66a4b6abd3b8c5e60b0179a98a20b32b95e63016dc5",
+      "role": "result"
+    },
+    {
+      "path": "results/run.log",
+      "bytes": 1014,
+      "sha256": "ecf3896c04e9004802592a67bc35bb3c7fe17449371868a302d030e916fdfa3a",
+      "role": "other"
+    },
+    {
+      "path": "run.py",
+      "bytes": 4748,
+      "sha256": "f70aa9fafa1eb6ebcb40287af85bfb1f458f6c203b0af4c927f7a116617734d8",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 5,
+    "bytes": 7429275,
+    "by_role": {
+      "script": 1,
+      "data": 1,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

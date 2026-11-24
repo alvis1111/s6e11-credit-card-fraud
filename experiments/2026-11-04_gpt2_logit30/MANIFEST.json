@@ -1,0 +1,46 @@
+{
+  "experiment": "2026-11-04_gpt2_logit30",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1717,
+      "sha256": "e3ba8121ac42622875521b5144b4fe0fe085cdae1ef8c9e1a91afeda3104ab65",
+      "role": "doc"
+    },
+    {
+      "path": "results/gpt30_metrics.json",
+      "bytes": 3130,
+      "sha256": "373e15614846cb7a0d37f31828a719e5e3eabc06d1de88bb56d20ceb446ca1a7",
+      "role": "result"
+    },
+    {
+      "path": "results/predictions.npz",
+      "bytes": 15127950,
+      "sha256": "d5311dddedf6846df2c3df993c2cc1c456f6ba69cbec638317ba5c44921bb544",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_gpt2_logit30_oof_0.951592.csv",
+      "bytes": 8790423,
+      "sha256": "1f0fa08e98f85dfdf6b8e81c4644212b15e4987b2e73fd07f62623bfe66fafd3",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 6007,
+      "sha256": "8a4a26cdb0783c69815a967196ddfe767722509f72252ce31137b85296965ac5",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "bytes": 23929227,
+    "by_role": {
+      "script": 1,
+      "data": 2,
+      "result": 1,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

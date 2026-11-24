@@ -1,0 +1,12 @@
+{
+  "primary": "baseline_prob+0.50_xgb_raw",
+  "secondary": "baseline_prob+0.50_lgb_small",
+  "screening_fold": 0,
+  "confirmation_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "chosen_after_pilot": true
+}

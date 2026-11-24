@@ -1,0 +1,64 @@
+{
+  "experiment": "2026-11-01_continue",
+  "files": [
+    {
+      "path": "logs/experiment2.log",
+      "bytes": 529,
+      "sha256": "7d54f70071af09b0d0d7a47de1a4df42b76d18202e64037a7281fa926d48b920",
+      "role": "other"
+    },
+    {
+      "path": "logs/experiment3.log",
+      "bytes": 315,
+      "sha256": "d24c7d8a105b90ca6b4a4c869517d1da7e8979dd1a7e8f0e37fd1bb6a9aed6b6",
+      "role": "other"
+    },
+    {
+      "path": "logs/experiment4.log",
+      "bytes": 226,
+      "sha256": "b7ae9392729f09b9b8fadbe2ff01b27c59215186a76fe3821248e984dead1460",
+      "role": "other"
+    },
+    {
+      "path": "runs/experiment2_oof.npz",
+      "bytes": 70300780,
+      "sha256": "474047c8e5b32dd5f0567aaeb93f6a9799e19adb49722fd65df1e0b5bdddeb4d",
+      "role": "data"
+    },
+    {
+      "path": "runs/experiment3.npz",
+      "bytes": 16000138,
+      "sha256": "87880561a3653ce68990ecad195152b58bcc459a4aa1022d02efdc0c4ed2f0e8",
+      "role": "data"
+    },
+    {
+      "path": "scripts/experiment2.py",
+      "bytes": 7873,
+      "sha256": "52a6b812582fa4cf8a41832fb7aa45e7028a6390a1acabdc5cc7560bb71eef6b",
+      "role": "script"
+    },
+    {
+      "path": "scripts/experiment3.py",
+      "bytes": 4479,
+      "sha256": "39d7ce1a92e97e4a278685ad2a8bd4a06c9c2f41217c70c660303f37d9a55a3b",
+      "role": "script"
+    },
+    {
+      "path": "scripts/experiment4.py",
+      "bytes": 4022,
+      "sha256": "e97523756ac79591e0aeba0face791e4c74afa1125faab71d4acfaab4352d734",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 8,
+    "bytes": 86318362,
+    "by_role": {
+      "script": 3,
+      "data": 2,
+      "result": 0,
+      "doc": 0,
+      "other": 3
+    }
+  }
+}

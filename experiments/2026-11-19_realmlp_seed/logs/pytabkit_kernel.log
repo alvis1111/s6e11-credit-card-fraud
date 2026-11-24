@@ -1,0 +1,93 @@
+[{"stream_name":"stderr","time":6.457825752,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.457880435,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.457887319,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.457892067,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.014814825,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.0148369,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.014851236,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.014855561,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.687737957,"data":"CPU times: user 39 ms, sys: 10.6 ms, total: 49.6 ms\n"}
+,{"stream_name":"stdout","time":11.687779655,"data":"Wall time: 3.64 s\n"}
+,{"stream_name":"stdout","time":36.917312645,"data":"PyTorch  version: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":36.917339394,"data":"PyTabKit version: 1.8.0\n"}
+,{"stream_name":"stdout","time":39.870397085,"data":"Train shape: (699960, 26)\n"}
+,{"stream_name":"stdout","time":39.870436442,"data":"Test shape : (299984, 25)\n"}
+,{"stream_name":"stdout","time":40.072357069,"data":"X      init shape: (699960, 24)\n"}
+,{"stream_name":"stdout","time":40.072389884,"data":"X_test init shape: (299984, 24) \n"}
+,{"stream_name":"stdout","time":40.072394762,"data":"\n"}
+,{"stream_name":"stdout","time":40.072399059,"data":"init len(cat_cols): 11\n"}
+,{"stream_name":"stdout","time":40.072403912,"data":"init len(num_cols): 13 \n"}
+,{"stream_name":"stdout","time":40.072408278,"data":"\n"}
+,{"stream_name":"stdout","time":42.055060689,"data":"len(new_cat_cols): 22\n"}
+,{"stream_name":"stdout","time":42.055095836,"data":"len(new_num_cols): 4 \n"}
+,{"stream_name":"stdout","time":42.055102082,"data":"\n"}
+,{"stream_name":"stdout","time":42.055106353,"data":"prep len(cat_cols): 33\n"}
+,{"stream_name":"stdout","time":42.055110559,"data":"prep len(num_cols): 17 \n"}
+,{"stream_name":"stdout","time":42.055114741,"data":"\n"}
+,{"stream_name":"stdout","time":42.055119234,"data":"X      prep shape: (699960, 50)\n"}
+,{"stream_name":"stdout","time":42.055123607,"data":"X_test prep shape: (299984, 50) \n"}
+,{"stream_name":"stdout","time":42.055127972,"data":"\n"}
+,{"stream_name":"stdout","time":42.055136601,"data":"CPU times: user 1.9 s, sys: 247 ms, total: 2.14 s\n"}
+,{"stream_name":"stdout","time":42.055142261,"data":"Wall time: 2.16 s\n"}
+,{"stream_name":"stdout","time":43.434866305,"data":"len(FEATURES): 53 \n"}
+,{"stream_name":"stdout","time":43.434898354,"data":"\n"}
+,{"stream_name":"stdout","time":43.434902933,"data":"################\n"}
+,{"stream_name":"stdout","time":43.43490699,"data":"### Fold 1/5 ...\n"}
+,{"stream_name":"stdout","time":43.434911037,"data":"################\n"}
+,{"stream_name":"stdout","time":49.036943894,"data":"Columns classified as continuous: ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', '_amount_usd_decimal', '_hours_since_last_txn_decimal', '_velocity_score_decimal', '_distance_from_home_km_decimal', '_merchant_category_card_type_txn_count_last_24h_TE', '_merchant_category_customer_age_TE', '_hours_since_last_txnTE']\n"}
+,{"stream_name":"stdout","time":49.036992143,"data":"Columns classified as categorical: ['merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'amount_usd_cat_', 'hours_since_last_txn_cat_', 'txn_count_last_24h_cat_', 'distance_from_home_km_cat_', 'card_age_months_cat_', 'customer_age_cat_', 'account_balance_usd_cat_', 'cvv_retry_count_cat_', 'velocity_score_cat_', 'time_of_day_hour_cat_', 'day_of_week_cat_', 'merchant_risk_score_cat_', 'prior_disputes_cat_', 'amount_usd_decimal_cat_', 'hours_since_last_txn_decimal_cat_', 'velocity_score_decimal_cat_', 'distance_from_home_km_decimal_cat_', 'merchant_risk_score_7_quantile_bin_', 'hours_since_last_txn_500_quantile_bin_', 'hours_since_last_txn_1000_quantile_bin_', 'merchant_category_card_type_txn_count_last_24h_', 'merchant_category_customer_age_']\n"}
+,{"stream_name":"stdout","time":82.702165289,"data":"Epoch 1/2: val 1-auc_ovr = 0.052729\n"}
+,{"stream_name":"stdout","time":108.131436863,"data":"Epoch 2/2: val 1-auc_ovr = 0.050323\n"}
+,{"stream_name":"stdout","time":113.832107173,"data":"\u001b[32m\u001b[1mFold 1 | Score: 0.94968\u001b[0m\n"}
+,{"stream_name":"stdout","time":113.832147435,"data":"\n"}
+,{"stream_name":"stdout","time":114.61882118,"data":"################\n"}
+,{"stream_name":"stdout","time":114.618871151,"data":"### Fold 2/5 ...\n"}
+,{"stream_name":"stdout","time":114.618881839,"data":"################\n"}
+,{"stream_name":"stdout","time":120.133454967,"data":"Columns classified as continuous: ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', '_amount_usd_decimal', '_hours_since_last_txn_decimal', '_velocity_score_decimal', '_distance_from_home_km_decimal', '_merchant_category_card_type_txn_count_last_24h_TE', '_merchant_category_customer_age_TE', '_hours_since_last_txnTE']\n"}
+,{"stream_name":"stdout","time":120.133495249,"data":"Columns classified as categorical: ['merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'amount_usd_cat_', 'hours_since_last_txn_cat_', 'txn_count_last_24h_cat_', 'distance_from_home_km_cat_', 'card_age_months_cat_', 'customer_age_cat_', 'account_balance_usd_cat_', 'cvv_retry_count_cat_', 'velocity_score_cat_', 'time_of_day_hour_cat_', 'day_of_week_cat_', 'merchant_risk_score_cat_', 'prior_disputes_cat_', 'amount_usd_decimal_cat_', 'hours_since_last_txn_decimal_cat_', 'velocity_score_decimal_cat_', 'distance_from_home_km_decimal_cat_', 'merchant_risk_score_7_quantile_bin_', 'hours_since_last_txn_500_quantile_bin_', 'hours_since_last_txn_1000_quantile_bin_', 'merchant_category_card_type_txn_count_last_24h_', 'merchant_category_customer_age_']\n"}
+,{"stream_name":"stdout","time":152.059732543,"data":"Epoch 1/2: val 1-auc_ovr = 0.049404\n"}
+,{"stream_name":"stdout","time":177.307254128,"data":"Epoch 2/2: val 1-auc_ovr = 0.049194\n"}
+,{"stream_name":"stdout","time":183.152588839,"data":"\u001b[32m\u001b[1mFold 2 | Score: 0.95081\u001b[0m\n"}
+,{"stream_name":"stdout","time":183.152625994,"data":"\n"}
+,{"stream_name":"stdout","time":183.938079086,"data":"################\n"}
+,{"stream_name":"stdout","time":183.938127313,"data":"### Fold 3/5 ...\n"}
+,{"stream_name":"stdout","time":183.938137165,"data":"################\n"}
+,{"stream_name":"stdout","time":189.432775356,"data":"Columns classified as continuous: ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', '_amount_usd_decimal', '_hours_since_last_txn_decimal', '_velocity_score_decimal', '_distance_from_home_km_decimal', '_merchant_category_card_type_txn_count_last_24h_TE', '_merchant_category_customer_age_TE', '_hours_since_last_txnTE']\n"}
+,{"stream_name":"stdout","time":189.432821024,"data":"Columns classified as categorical: ['merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'amount_usd_cat_', 'hours_since_last_txn_cat_', 'txn_count_last_24h_cat_', 'distance_from_home_km_cat_', 'card_age_months_cat_', 'customer_age_cat_', 'account_balance_usd_cat_', 'cvv_retry_count_cat_', 'velocity_score_cat_', 'time_of_day_hour_cat_', 'day_of_week_cat_', 'merchant_risk_score_cat_', 'prior_disputes_cat_', 'amount_usd_decimal_cat_', 'hours_since_last_txn_decimal_cat_', 'velocity_score_decimal_cat_', 'distance_from_home_km_decimal_cat_', 'merchant_risk_score_7_quantile_bin_', 'hours_since_last_txn_500_quantile_bin_', 'hours_since_last_txn_1000_quantile_bin_', 'merchant_category_card_type_txn_count_last_24h_', 'merchant_category_customer_age_']\n"}
+,{"stream_name":"stdout","time":221.805753666,"data":"Epoch 1/2: val 1-auc_ovr = 0.044616\n"}
+,{"stream_name":"stdout","time":247.168802101,"data":"Epoch 2/2: val 1-auc_ovr = 0.044757\n"}
+,{"stream_name":"stdout","time":253.029265029,"data":"\u001b[32m\u001b[1mFold 3 | Score: 0.95538\u001b[0m\n"}
+,{"stream_name":"stdout","time":253.029297474,"data":"\n"}
+,{"stream_name":"stdout","time":253.805251414,"data":"################\n"}
+,{"stream_name":"stdout","time":253.805288958,"data":"### Fold 4/5 ...\n"}
+,{"stream_name":"stdout","time":253.805299818,"data":"################\n"}
+,{"stream_name":"stdout","time":259.29045357,"data":"Columns classified as continuous: ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', '_amount_usd_decimal', '_hours_since_last_txn_decimal', '_velocity_score_decimal', '_distance_from_home_km_decimal', '_merchant_category_card_type_txn_count_last_24h_TE', '_merchant_category_customer_age_TE', '_hours_since_last_txnTE']\n"}
+,{"stream_name":"stdout","time":259.2904926,"data":"Columns classified as categorical: ['merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'amount_usd_cat_', 'hours_since_last_txn_cat_', 'txn_count_last_24h_cat_', 'distance_from_home_km_cat_', 'card_age_months_cat_', 'customer_age_cat_', 'account_balance_usd_cat_', 'cvv_retry_count_cat_', 'velocity_score_cat_', 'time_of_day_hour_cat_', 'day_of_week_cat_', 'merchant_risk_score_cat_', 'prior_disputes_cat_', 'amount_usd_decimal_cat_', 'hours_since_last_txn_decimal_cat_', 'velocity_score_decimal_cat_', 'distance_from_home_km_decimal_cat_', 'merchant_risk_score_7_quantile_bin_', 'hours_since_last_txn_500_quantile_bin_', 'hours_since_last_txn_1000_quantile_bin_', 'merchant_category_card_type_txn_count_last_24h_', 'merchant_category_customer_age_']\n"}
+,{"stream_name":"stdout","time":290.592136077,"data":"Epoch 1/2: val 1-auc_ovr = 0.049817\n"}
+,{"stream_name":"stdout","time":315.800472435,"data":"Epoch 2/2: val 1-auc_ovr = 0.050082\n"}
+,{"stream_name":"stdout","time":321.575620533,"data":"\u001b[32m\u001b[1mFold 4 | Score: 0.95018\u001b[0m\n"}
+,{"stream_name":"stdout","time":321.575699983,"data":"\n"}
+,{"stream_name":"stdout","time":322.384475015,"data":"################\n"}
+,{"stream_name":"stdout","time":322.384501146,"data":"### Fold 5/5 ...\n"}
+,{"stream_name":"stdout","time":322.384521185,"data":"################\n"}
+,{"stream_name":"stdout","time":327.8783259,"data":"Columns classified as continuous: ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', '_amount_usd_decimal', '_hours_since_last_txn_decimal', '_velocity_score_decimal', '_distance_from_home_km_decimal', '_merchant_category_card_type_txn_count_last_24h_TE', '_merchant_category_customer_age_TE', '_hours_since_last_txnTE']\n"}
+,{"stream_name":"stdout","time":327.878428046,"data":"Columns classified as categorical: ['merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'amount_usd_cat_', 'hours_since_last_txn_cat_', 'txn_count_last_24h_cat_', 'distance_from_home_km_cat_', 'card_age_months_cat_', 'customer_age_cat_', 'account_balance_usd_cat_', 'cvv_retry_count_cat_', 'velocity_score_cat_', 'time_of_day_hour_cat_', 'day_of_week_cat_', 'merchant_risk_score_cat_', 'prior_disputes_cat_', 'amount_usd_decimal_cat_', 'hours_since_last_txn_decimal_cat_', 'velocity_score_decimal_cat_', 'distance_from_home_km_decimal_cat_', 'merchant_risk_score_7_quantile_bin_', 'hours_since_last_txn_500_quantile_bin_', 'hours_since_last_txn_1000_quantile_bin_', 'merchant_category_card_type_txn_count_last_24h_', 'merchant_category_customer_age_']\n"}
+,{"stream_name":"stdout","time":360.005768113,"data":"Epoch 1/2: val 1-auc_ovr = 0.056497\n"}
+,{"stream_name":"stdout","time":384.92196756,"data":"Epoch 2/2: val 1-auc_ovr = 0.055907\n"}
+,{"stream_name":"stdout","time":390.480967268,"data":"\u001b[32m\u001b[1mFold 5 | Score: 0.94409\u001b[0m\n"}
+,{"stream_name":"stdout","time":390.481012064,"data":"\n"}
+,{"stream_name":"stdout","time":390.481022812,"data":"CPU times: user 5min 52s, sys: 11.4 s, total: 6min 4s\n"}
+,{"stream_name":"stdout","time":390.481028374,"data":"Wall time: 5min 48s\n"}
+,{"stream_name":"stdout","time":390.721660811,"data":"\n"}
+,{"stream_name":"stdout","time":390.721688701,"data":"==========================\n"}
+,{"stream_name":"stdout","time":390.721693976,"data":"Overall OOF Score: \u001b[30m\u001b[1m0.94963\u001b[0m\n"}
+,{"stream_name":"stdout","time":390.721699129,"data":"==========================\n"}
+,{"stream_name":"stderr","time":398.864993193,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":398.865067645,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":398.995182448,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":398.995222714,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":399.763680187,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":399.84482145,"data":"[NbConvertApp] Writing 30157 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":402.425219671,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":402.939234819,"data":"[NbConvertApp] Writing 334495 bytes to __results__.html\n"}
+]

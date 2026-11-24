@@ -1,0 +1,119 @@
+{
+  "experiment": "2026-11-22_davut_wall_stack_blend",
+  "files": [
+    {
+      "path": "data/davut_wall/members.csv",
+      "bytes": 14303,
+      "sha256": "d63805be981aaf1275b4d202ae4cc8e9a583d21e69e47927fd235bb535d6fa59",
+      "role": "data"
+    },
+    {
+      "path": "data/davut_wall/oof_wall_stack.csv",
+      "bytes": 33163150,
+      "sha256": "39dcfb1bc84aa619c78580fd32dd00af76d98688f0c08b96de6c01d5a9e4fb4a",
+      "role": "data"
+    },
+    {
+      "path": "data/davut_wall/s6e11-the-0-9526-wall-who-still-adds-signal.log",
+      "bytes": 8013,
+      "sha256": "fcf46c34c017cb195d99a10a7987252905496ff16d2943ce2735a5dc59d6651c",
+      "role": "other"
+    },
+    {
+      "path": "data/davut_wall/submission.csv",
+      "bytes": 7880392,
+      "sha256": "d65cf94a30167acf42f4b99443edf1e43618629a552a7124a7243e46dd45ab7c",
+      "role": "data"
+    },
+    {
+      "path": "data/davut_wall/test_wall_stack.csv",
+      "bytes": 13660897,
+      "sha256": "0a78c6e02510240b10707b1e3a55777674bd76621efb4115fa7a9419acb1e24c",
+      "role": "data"
+    },
+    {
+      "path": "data/sources/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep.ipynb",
+      "bytes": 38122,
+      "sha256": "076bbdc7cac4a64990bdaa6bf965f1b7032d00249298fbf8e147e43fdf7b4cf4",
+      "role": "other"
+    },
+    {
+      "path": "data/sources/s6e11-the-0-9526-wall-who-still-adds-signal.ipynb",
+      "bytes": 69278,
+      "sha256": "6f8139592d8a6bf8c5e5c23c7b3260d735494dfdcf70bd2754e9094a52d4c19b",
+      "role": "other"
+    },
+    {
+      "path": "data/sources/s6e11-what-worked-what-didn-t-lb-0-9526.ipynb",
+      "bytes": 196274,
+      "sha256": "e1739df2f2f77113fadb01997bead05592127939266bc23767b31c20ec7d2317",
+      "role": "other"
+    },
+    {
+      "path": "logs/run_blend.log",
+      "bytes": 836,
+      "sha256": "25d5db6a0be18a1586d494d013ea4a965ca301d761e73e5c2a338412e8400ffb",
+      "role": "other"
+    },
+    {
+      "path": "logs/upstream_audit.log",
+      "bytes": 82752,
+      "sha256": "0235aa8cd3c11d623706655903415c25ca108886ed084e71f7db1c9fbc62543a",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5997,
+      "sha256": "d082a83cca7cab4401691acde7bc4f48e922376b9a978fa7be5163f840c41494",
+      "role": "doc"
+    },
+    {
+      "path": "results/blend_report.json",
+      "bytes": 4331,
+      "sha256": "0b03459c710fa6f9a4f31b0a563b943d6e00b06ec9375f6d27d6a93dd1ef0c40",
+      "role": "result"
+    },
+    {
+      "path": "results/submission_candidate_primary_davut_wall35_oof_0.952772.csv",
+      "bytes": 7880557,
+      "sha256": "93f1873b029ec73b3fc1f9b2c9810c4aa96c9ef22f5a962d9798588de0b06f8d",
+      "role": "data"
+    },
+    {
+      "path": "results/upstream_audit.json",
+      "bytes": 1573,
+      "sha256": "378707414083ada9b9b09a14f464d1436899e50165583931bf9d8d7f26b1e2a1",
+      "role": "result"
+    },
+    {
+      "path": "scripts/audit_upstream.py",
+      "bytes": 2999,
+      "sha256": "0af89607e301b6c64f8644c04c8ec18e01b82cb57fe6125a74fe9775edc12c69",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_blend.py",
+      "bytes": 11283,
+      "sha256": "7361acef4d2f1bcdd16758588637b44b261a689542ba52cefd3672c002c9923f",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 696,
+      "sha256": "0af400f17a501d7b32508c5c7b16e3c031d4a1dcb6e98dc5518ec16eeeff5464",
+      "role": "doc"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 17,
+    "bytes": 63021453,
+    "by_role": {
+      "script": 2,
+      "data": 5,
+      "result": 2,
+      "doc": 2,
+      "other": 6
+    }
+  }
+}

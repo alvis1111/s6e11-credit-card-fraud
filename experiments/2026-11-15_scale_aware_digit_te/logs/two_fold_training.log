@@ -1,0 +1,104 @@
+START outer0_scale_aware_inner0_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 0, "inner_fold": 0, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 44.648865699768066, "best_iteration": 1871, "inner_auc": 0.950279589185332}
+START outer0_scale_aware_inner1_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 0, "inner_fold": 1, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 48.142008543014526, "best_iteration": 1800, "inner_auc": 0.9528875027571576}
+START outer0_scale_aware_inner2_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 0, "inner_fold": 2, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 41.5726900100708, "best_iteration": 1696, "inner_auc": 0.949211930464305}
+START outer0_scale_aware_inner3_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 0, "inner_fold": 3, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 71.37865781784058, "best_iteration": 3191, "inner_auc": 0.9518421815657293}
+START outer1_scale_aware_inner0_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 1, "inner_fold": 0, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 62.72978472709656, "best_iteration": 2531, "inner_auc": 0.948623547980231}
+START outer1_scale_aware_inner1_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 1, "inner_fold": 1, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 51.02590322494507, "best_iteration": 1967, "inner_auc": 0.9475365939941186}
+START outer1_scale_aware_inner2_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 1, "inner_fold": 2, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 59.08522391319275, "best_iteration": 2762, "inner_auc": 0.9494473119105747}
+START outer1_scale_aware_inner3_seed0 train=419976 inner_val=139992 outer_val=139992
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"variant": "scale_aware", "outer_fold": 1, "inner_fold": 3, "outer_seed": 314159, "repeat_seed": 2026, "te_seed": 0, "te_cv": 5, "te_smooth": 20.0, "raw_feature_count": 60, "base_te_feature_count": 60, "scale_aware_te_feature_count": 9, "feature_count": 129, "seconds": 48.851431369781494, "best_iteration": 2225, "inner_auc": 0.9512996210244992}
+PROGRESS remaining=0 total=8
+{
+  "method": "Paired single-TE-seed replacement; append nine integer-length x leading-digit keys to the existing 60 TE keys",
+  "added_keys": {
+    "length_x_leading1": [
+      "amount_usd",
+      "hours_since_last_txn",
+      "distance_from_home_km",
+      "account_balance_usd",
+      "velocity_score",
+      "merchant_risk_score"
+    ],
+    "length_x_leading2": [
+      "amount_usd",
+      "account_balance_usd",
+      "merchant_risk_score"
+    ],
+    "quantization": "cents=np.rint(100*x); integer=cents//100"
+  },
+  "outer_folds": [
+    0,
+    1
+  ],
+  "folds": [
+    {
+      "outer_fold": 0,
+      "rows": 139992,
+      "control_member_auc": 0.9451932187634534,
+      "candidate_member_auc": 0.9453537317958935,
+      "member_delta": 0.00016051303244013493,
+      "control_stacked_auc": 0.944260162352947,
+      "candidate_stacked_auc": 0.9442811042415062,
+      "delta": 2.0941888559278254e-05
+    },
+    {
+      "outer_fold": 1,
+      "rows": 139992,
+      "control_member_auc": 0.9535730433737839,
+      "candidate_member_auc": 0.9536547094317123,
+      "member_delta": 8.166605792836457e-05,
+      "control_stacked_auc": 0.9526681264040809,
+      "candidate_stacked_auc": 0.9526891868819807,
+      "delta": 2.1060477899736973e-05
+    }
+  ],
+  "pooled": {
+    "rows": 279984,
+    "control_member_auc": 0.9493365819015651,
+    "candidate_member_auc": 0.949452088477812,
+    "member_delta": 0.0001155065762469265,
+    "control_stacked_auc": 0.9484248557425498,
+    "candidate_stacked_auc": 0.9484468902934015,
+    "delta": 2.2034550851701695e-05
+  },
+  "screening_gate": {
+    "minimum_each_outer_delta": 5e-05,
+    "minimum_pooled_delta": 5e-05,
+    "outer_deltas": [
+      2.0941888559278254e-05,
+      2.1060477899736973e-05
+    ],
+    "folds_above_threshold": 0,
+    "passed": false
+  },
+  "control_audit": {
+    "reference_auc": 0.9484248557425498,
+    "saved_conditional_control_predictions_exactly_reproduced": true
+  },
+  "selection_note": "Outer folds 0 and 1 are reused screening folds. This is a screening ablation, not independent confirmation or a production candidate.",
+  "candidate_generated": false,
+  "next_step": "Extend to five folds only if passed; otherwise close this local configuration."
+}

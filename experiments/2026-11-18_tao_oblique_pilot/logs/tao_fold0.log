@@ -1,0 +1,15 @@
+oblique forest: 30 trees, 33s
+{
+  "rows_fit": 559968,
+  "rows_val": 139992,
+  "A_auc": 0.9427507828068309,
+  "B_auc": 0.9426593590448558,
+  "B_minus_A": -9.142376197512903e-05,
+  "primary_auc": 0.9517379241857318,
+  "blend_5_auc": 0.9516528572832054,
+  "blend_5_delta": -8.506690252640947e-05,
+  "blend_10_auc": 0.9515323722601138,
+  "blend_10_delta": -0.00020555192561799718,
+  "screening_hint_met": false,
+  "seconds": 107.6
+}

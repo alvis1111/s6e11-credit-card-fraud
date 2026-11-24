@@ -1,0 +1,70 @@
+{
+  "experiment": "2026-11-02_regularized_stacking",
+  "files": [
+    {
+      "path": "results/metrics.json",
+      "bytes": 8141,
+      "sha256": "a0c39f8d1a37b64d5b333e732f09c56d8f7d2f17eff819e83afb0fd423e6653c",
+      "role": "result"
+    },
+    {
+      "path": "results/oof_C_1e-02.npz",
+      "bytes": 5550807,
+      "sha256": "d17f64ca460c12b3aa04d261101cbc98f76ebcbcd0a1c97917b2897b3848b63e",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_C_1e-03.npz",
+      "bytes": 5546689,
+      "sha256": "779140c5e4e96fa230ee75c7b894415fddf507cfff6975f5fbdfaa7b71f8815a",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_C_1e-04.npz",
+      "bytes": 5533495,
+      "sha256": "bb0dc0ad11509f88096e2861d8c0612c917f57a0e7a01d94614d470a25b742cf",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_C_1e-05.npz",
+      "bytes": 5525897,
+      "sha256": "19c5ba4b045e67466f075987758d58d733728cf6b7c53435e0d0d159ae7588ed",
+      "role": "data"
+    },
+    {
+      "path": "results/predictions.npz",
+      "bytes": 7793687,
+      "sha256": "71da9d78f4904c2b09d38a2d1ae74c3b06228bcce64b7bbf06c194bc587ee721",
+      "role": "data"
+    },
+    {
+      "path": "results/stacking_model.joblib",
+      "bytes": 1000,
+      "sha256": "eead657136d035aed6261afd6e51b4edc96d677dd60fb48eed3db00c77241f9c",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_stacking_oof_0.948941.csv",
+      "bytes": 8647691,
+      "sha256": "c4ab3b37e99f251f7fd3b5668faec295573503161ac58e92b0ded83886089f55",
+      "role": "data"
+    },
+    {
+      "path": "scripts/stack.py",
+      "bytes": 7639,
+      "sha256": "e1c46b3fce8b6e0d2f751b7f74fef07c339608fff46ce1327e76bd37976bc873",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 9,
+    "bytes": 38615046,
+    "by_role": {
+      "script": 1,
+      "data": 7,
+      "result": 1,
+      "doc": 0,
+      "other": 0
+    }
+  }
+}

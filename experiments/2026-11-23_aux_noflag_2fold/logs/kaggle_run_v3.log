@@ -1,0 +1,63 @@
+[{"stream_name":"stdout","time":13.632096097,"data":"resolved data dir: /kaggle/input/competitions/playground-series-s6e11\n"}
+,{"stream_name":"stdout","time":17.401477159,"data":"rows 699960  positives 11689  clean 433210 (frauds 1562)  cats cards [12, 5, 5, 5, 8]\n"}
+,{"stream_name":"stdout","time":17.402872485,"data":"folds [139992, 139992, 139992, 139992, 139992]  device cuda\n"}
+,{"stream_name":"stdout","time":25.289468552,"data":"[control] epoch 00 loss 0.14130 val_auc 0.926806968\n"}
+,{"stream_name":"stdout","time":25.861430673,"data":"[control] epoch 01 loss 0.05241 val_auc 0.936222150\n"}
+,{"stream_name":"stdout","time":26.493942013,"data":"[control] epoch 02 loss 0.04880 val_auc 0.936039682\n"}
+,{"stream_name":"stdout","time":27.068061673,"data":"[control] epoch 03 loss 0.04778 val_auc 0.938714171\n"}
+,{"stream_name":"stdout","time":27.651266218,"data":"[control] epoch 04 loss 0.04727 val_auc 0.938487318\n"}
+,{"stream_name":"stdout","time":28.251509876,"data":"[control] epoch 05 loss 0.04692 val_auc 0.937487813\n"}
+,{"stream_name":"stdout","time":28.844699588,"data":"[control] epoch 06 loss 0.04658 val_auc 0.939212642\n"}
+,{"stream_name":"stdout","time":29.432741806,"data":"[control] epoch 07 loss 0.04640 val_auc 0.937718121\n"}
+,{"stream_name":"stdout","time":30.039995827,"data":"[control] epoch 08 loss 0.04615 val_auc 0.939686895\n"}
+,{"stream_name":"stdout","time":30.644746769,"data":"[control] epoch 09 loss 0.04593 val_auc 0.939824047\n"}
+,{"stream_name":"stdout","time":31.292199225,"data":"[control] epoch 10 loss 0.04579 val_auc 0.939816505\n"}
+,{"stream_name":"stdout","time":31.887325424,"data":"[control] epoch 11 loss 0.04564 val_auc 0.939703367\n"}
+,{"stream_name":"stdout","time":32.117916678,"data":"== fold 0 control: AUC 0.939703367 (8.1s)\n"}
+,{"stream_name":"stdout","time":33.068970553,"data":"[treatment] epoch 00 loss 0.34627 val_auc 0.919642306\n"}
+,{"stream_name":"stdout","time":33.78524789,"data":"[treatment] epoch 01 loss 0.23676 val_auc 0.929770811\n"}
+,{"stream_name":"stdout","time":34.517280878,"data":"[treatment] epoch 02 loss 0.22627 val_auc 0.932223763\n"}
+,{"stream_name":"stdout","time":35.213852577,"data":"[treatment] epoch 03 loss 0.21983 val_auc 0.935433542\n"}
+,{"stream_name":"stdout","time":35.960163079,"data":"[treatment] epoch 04 loss 0.21740 val_auc 0.936476990\n"}
+,{"stream_name":"stdout","time":36.663526031,"data":"[treatment] epoch 05 loss 0.21466 val_auc 0.936454017\n"}
+,{"stream_name":"stdout","time":37.369419162,"data":"[treatment] epoch 06 loss 0.21017 val_auc 0.936437980\n"}
+,{"stream_name":"stdout","time":38.085591438,"data":"[treatment] epoch 07 loss 0.20901 val_auc 0.936169256\n"}
+,{"stream_name":"stdout","time":38.849240715,"data":"[treatment] epoch 08 loss 0.20702 val_auc 0.937321935\n"}
+,{"stream_name":"stdout","time":39.534634652,"data":"[treatment] epoch 09 loss 0.20469 val_auc 0.937850654\n"}
+,{"stream_name":"stdout","time":40.221026873,"data":"[treatment] epoch 10 loss 0.20319 val_auc 0.937824027\n"}
+,{"stream_name":"stdout","time":40.904433138,"data":"[treatment] epoch 11 loss 0.20266 val_auc 0.937790025\n"}
+,{"stream_name":"stdout","time":41.128990845,"data":"== fold 0 treatment: AUC 0.937790025 (8.8s)\n"}
+,{"stream_name":"stdout","time":41.928541221,"data":"[control] epoch 00 loss 0.14150 val_auc 0.927762059\n"}
+,{"stream_name":"stdout","time":42.503203091,"data":"[control] epoch 01 loss 0.05272 val_auc 0.938765975\n"}
+,{"stream_name":"stdout","time":43.080757269,"data":"[control] epoch 02 loss 0.04890 val_auc 0.940792802\n"}
+,{"stream_name":"stdout","time":43.65796641,"data":"[control] epoch 03 loss 0.04808 val_auc 0.942651203\n"}
+,{"stream_name":"stdout","time":44.225847098,"data":"[control] epoch 04 loss 0.04752 val_auc 0.942550917\n"}
+,{"stream_name":"stdout","time":44.786804098,"data":"[control] epoch 05 loss 0.04719 val_auc 0.942758474\n"}
+,{"stream_name":"stdout","time":45.367579739,"data":"[control] epoch 06 loss 0.04685 val_auc 0.942553111\n"}
+,{"stream_name":"stdout","time":45.949728584,"data":"[control] epoch 07 loss 0.04659 val_auc 0.942687160\n"}
+,{"stream_name":"stdout","time":46.512443153,"data":"[control] epoch 08 loss 0.04637 val_auc 0.943266267\n"}
+,{"stream_name":"stdout","time":47.093088298,"data":"[control] epoch 09 loss 0.04631 val_auc 0.943775650\n"}
+,{"stream_name":"stdout","time":47.668408578,"data":"[control] epoch 10 loss 0.04609 val_auc 0.943799728\n"}
+,{"stream_name":"stdout","time":48.236052768,"data":"[control] epoch 11 loss 0.04598 val_auc 0.943830133\n"}
+,{"stream_name":"stdout","time":48.447578327,"data":"== fold 1 control: AUC 0.943830133 (6.9s)\n"}
+,{"stream_name":"stdout","time":49.134910737,"data":"[treatment] epoch 00 loss 0.34547 val_auc 0.924018380\n"}
+,{"stream_name":"stdout","time":49.834385495,"data":"[treatment] epoch 01 loss 0.23593 val_auc 0.933028353\n"}
+,{"stream_name":"stdout","time":50.530910261,"data":"[treatment] epoch 02 loss 0.22405 val_auc 0.936206096\n"}
+,{"stream_name":"stdout","time":51.280403932,"data":"[treatment] epoch 03 loss 0.21851 val_auc 0.939745805\n"}
+,{"stream_name":"stdout","time":51.98375478,"data":"[treatment] epoch 04 loss 0.21654 val_auc 0.938512369\n"}
+,{"stream_name":"stdout","time":52.69455734,"data":"[treatment] epoch 05 loss 0.21330 val_auc 0.940213416\n"}
+,{"stream_name":"stdout","time":53.412539406,"data":"[treatment] epoch 06 loss 0.21109 val_auc 0.939858196\n"}
+,{"stream_name":"stdout","time":54.115756204,"data":"[treatment] epoch 07 loss 0.20814 val_auc 0.940396416\n"}
+,{"stream_name":"stdout","time":54.80620058,"data":"[treatment] epoch 08 loss 0.20577 val_auc 0.940644363\n"}
+,{"stream_name":"stdout","time":55.491764201,"data":"[treatment] epoch 09 loss 0.20503 val_auc 0.941172123\n"}
+,{"stream_name":"stdout","time":56.198454862,"data":"[treatment] epoch 10 loss 0.20260 val_auc 0.941132622\n"}
+,{"stream_name":"stdout","time":56.904450696,"data":"[treatment] epoch 11 loss 0.20191 val_auc 0.941177447\n"}
+,{"stream_name":"stdout","time":57.116791958,"data":"== fold 1 treatment: AUC 0.941177447 (8.5s)\n"}
+,{"stream_name":"stdout","time":57.117582671,"data":"DONE\n"}
+,{"stream_name":"stderr","time":63.177690466,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":63.177729611,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":63.468081899,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":63.468112116,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":64.384047044,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":65.47885987,"data":"[NbConvertApp] Writing 341185 bytes to __results__.html\n"}
+]

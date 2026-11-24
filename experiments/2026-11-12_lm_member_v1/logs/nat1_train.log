@@ -1,0 +1,144 @@
+11-12 10:46:33 start: epochs 8 batch 32 lr 5e-05 K 10/4/10 seed 2026 T 232 V 1446
+11-12 10:48:53 replica: epoch 1/60 done, 2.2 min
+11-12 10:51:04 replica: epoch 2/60 done, 4.4 min
+11-12 10:53:16 replica: epoch 3/60 done, 6.6 min
+11-12 10:55:27 replica: epoch 4/60 done, 8.7 min
+11-12 10:57:38 replica: epoch 5/60 done, 10.9 min
+11-12 10:59:49 replica: epoch 6/60 done, 13.1 min
+11-12 11:02:00 replica: epoch 7/60 done, 15.3 min
+11-12 11:04:11 replica: epoch 8/60 done, 17.5 min
+11-12 11:06:23 replica: epoch 9/60 done, 19.7 min
+11-12 11:08:34 replica: epoch 10/60 done, 21.9 min
+11-12 11:10:46 replica: epoch 11/60 done, 24.1 min
+11-12 11:12:57 replica: epoch 12/60 done, 26.3 min
+11-12 11:15:09 replica: epoch 13/60 done, 28.4 min
+11-12 11:17:20 replica: epoch 14/60 done, 30.6 min
+11-12 11:19:32 replica: epoch 15/60 done, 32.8 min
+11-12 11:21:43 replica: epoch 16/60 done, 35.0 min
+11-12 11:23:54 replica: epoch 17/60 done, 37.2 min
+11-12 11:26:06 replica: epoch 18/60 done, 39.4 min
+11-12 11:28:17 replica: epoch 19/60 done, 41.6 min
+11-12 11:31:55 replica: epoch 20/60 done, 45.2 min
+11-12 11:34:36 replica: epoch 21/60 done, 47.9 min
+11-12 11:36:48 replica: epoch 22/60 done, 50.1 min
+11-12 11:39:00 replica: epoch 23/60 done, 52.3 min
+11-12 11:41:12 replica: epoch 24/60 done, 54.5 min
+11-12 11:43:24 replica: epoch 25/60 done, 56.7 min
+11-12 11:45:36 replica: epoch 26/60 done, 58.9 min
+11-12 11:47:47 replica: epoch 27/60 done, 61.1 min
+11-12 11:49:59 replica: epoch 28/60 done, 63.3 min
+11-12 11:52:10 replica: epoch 29/60 done, 65.5 min
+11-12 11:54:22 replica: epoch 30/60 done, 67.7 min
+11-12 11:56:33 replica: epoch 31/60 done, 69.9 min
+11-12 11:58:45 replica: epoch 32/60 done, 72.0 min
+11-12 12:00:56 replica: epoch 33/60 done, 74.2 min
+11-12 12:03:10 replica: epoch 34/60 done, 76.5 min
+11-12 12:05:22 replica: epoch 35/60 done, 78.7 min
+11-12 12:07:34 replica: epoch 36/60 done, 80.9 min
+11-12 12:09:45 replica: epoch 37/60 done, 83.1 min
+11-12 12:11:57 replica: epoch 38/60 done, 85.2 min
+11-12 12:14:08 replica: epoch 39/60 done, 87.4 min
+11-12 12:16:23 replica: epoch 40/60 done, 89.7 min
+11-12 12:18:35 replica: epoch 41/60 done, 91.9 min
+11-12 12:20:46 replica: epoch 42/60 done, 94.1 min
+11-12 12:22:58 replica: epoch 43/60 done, 96.3 min
+11-12 12:25:11 replica: epoch 44/60 done, 98.5 min
+11-12 12:27:26 replica: epoch 45/60 done, 100.7 min
+11-12 12:29:42 replica: epoch 46/60 done, 103.0 min
+11-12 12:31:54 replica: epoch 47/60 done, 105.2 min
+11-12 12:34:05 replica: epoch 48/60 done, 107.4 min
+11-12 12:36:17 replica: epoch 49/60 done, 109.6 min
+11-12 12:38:28 replica: epoch 50/60 done, 111.8 min
+11-12 12:40:39 replica: epoch 51/60 done, 114.0 min
+11-12 12:42:52 replica: epoch 52/60 done, 116.2 min
+11-12 12:45:03 replica: epoch 53/60 done, 118.4 min
+11-12 12:47:19 replica: epoch 54/60 done, 120.6 min
+11-12 12:49:30 replica: epoch 55/60 done, 122.8 min
+11-12 12:51:42 replica: epoch 56/60 done, 125.0 min
+11-12 12:53:53 replica: epoch 57/60 done, 127.2 min
+11-12 12:56:05 replica: epoch 58/60 done, 129.4 min
+11-12 12:58:16 replica: epoch 59/60 done, 131.6 min
+11-12 13:00:29 replica: epoch 60/60 done, 133.8 min
+11-12 13:00:30 replica ready, 133.9 min
+11-12 13:07:00 fold_0 ep 1/8 step 2000/17499 loss 0.5697 164 rows/s
+11-12 13:13:29 fold_0 ep 1/8 step 4000/17499 loss 0.5673 164 rows/s
+11-12 13:19:59 fold_0 ep 1/8 step 6000/17499 loss 0.5661 164 rows/s
+11-12 13:26:31 fold_0 ep 1/8 step 8000/17499 loss 0.5652 164 rows/s
+11-12 13:33:11 fold_0 ep 1/8 step 10000/17499 loss 0.5648 163 rows/s
+11-12 13:57:26 fold_0 ep 1/8 step 12000/17499 loss 0.5643 112 rows/s
+11-12 14:45:22 fold_0 ep 1/8 step 14000/17499 loss 0.5638 71 rows/s
+11-12 14:51:51 fold_0 ep 1/8 step 16000/17499 loss 0.5637 77 rows/s
+11-12 14:56:44 fold_0: epoch 1/8 done, 116.2 min
+11-12 15:03:13 fold_0 ep 2/8 step 2000/17499 loss 0.5630 85 rows/s
+11-12 15:09:43 fold_0 ep 2/8 step 4000/17499 loss 0.5624 89 rows/s
+11-12 15:16:13 fold_0 ep 2/8 step 6000/17499 loss 0.5623 92 rows/s
+11-12 15:22:43 fold_0 ep 2/8 step 8000/17499 loss 0.5622 96 rows/s
+11-12 15:29:13 fold_0 ep 2/8 step 10000/17499 loss 0.5621 99 rows/s
+11-12 15:35:43 fold_0 ep 2/8 step 12000/17499 loss 0.5619 101 rows/s
+11-12 15:42:13 fold_0 ep 2/8 step 14000/17499 loss 0.5617 104 rows/s
+11-12 15:48:41 fold_0 ep 2/8 step 16000/17499 loss 0.5618 106 rows/s
+11-12 15:53:34 fold_0: epoch 2/8 done, 173.1 min
+11-12 16:00:03 fold_0 ep 3/8 step 2000/17499 loss 0.5612 110 rows/s
+11-12 16:06:33 fold_0 ep 3/8 step 4000/17499 loss 0.5612 112 rows/s
+11-12 16:13:03 fold_0 ep 3/8 step 6000/17499 loss 0.5610 114 rows/s
+11-12 16:19:32 fold_0 ep 3/8 step 8000/17499 loss 0.5611 115 rows/s
+11-12 16:26:02 fold_0 ep 3/8 step 10000/17499 loss 0.5608 117 rows/s
+11-12 16:32:32 fold_0 ep 3/8 step 12000/17499 loss 0.5609 118 rows/s
+11-12 16:39:02 fold_0 ep 3/8 step 14000/17499 loss 0.5607 120 rows/s
+11-12 16:45:32 fold_0 ep 3/8 step 16000/17499 loss 0.5606 121 rows/s
+11-12 16:50:25 fold_0: epoch 3/8 done, 229.9 min
+11-12 16:56:54 fold_0 ep 4/8 step 2000/17499 loss 0.5604 123 rows/s
+11-12 17:03:25 fold_0 ep 4/8 step 4000/17499 loss 0.5601 124 rows/s
+11-12 17:09:54 fold_0 ep 4/8 step 6000/17499 loss 0.5603 125 rows/s
+11-12 17:16:23 fold_0 ep 4/8 step 8000/17499 loss 0.5601 126 rows/s
+11-12 17:22:52 fold_0 ep 4/8 step 10000/17499 loss 0.5601 127 rows/s
+11-12 17:29:22 fold_0 ep 4/8 step 12000/17499 loss 0.5601 128 rows/s
+11-12 17:35:52 fold_0 ep 4/8 step 14000/17499 loss 0.5601 129 rows/s
+11-12 17:42:21 fold_0 ep 4/8 step 16000/17499 loss 0.5598 130 rows/s
+11-12 17:47:15 fold_0: epoch 4/8 done, 286.7 min
+11-12 17:53:44 fold_0 ep 5/8 step 2000/17499 loss 0.5597 131 rows/s
+11-12 18:00:14 fold_0 ep 5/8 step 4000/17499 loss 0.5598 132 rows/s
+11-12 19:08:22 start: epochs 8 batch 32 lr 5e-05 K 10/4/10 seed 2026 T 232 V 1446
+C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-12_lm_member_v1\scripts\lm_member.py:145: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:39.)
+  self.t = torch.from_numpy(g["toks"]).to(dev)
+11-12 19:08:25 replica ready, 0.0 min
+11-12 19:08:26 fold_0: resumed after epoch 4
+11-12 19:14:59 fold_0 ep 5/8 step 2000/17499 loss 0.5597 163 rows/s
+11-12 19:21:32 fold_0 ep 5/8 step 4000/17499 loss 0.5598 163 rows/s
+11-12 19:28:01 fold_0 ep 5/8 step 6000/17499 loss 0.5595 163 rows/s
+11-12 19:34:30 fold_0 ep 5/8 step 8000/17499 loss 0.5597 164 rows/s
+11-12 19:41:00 fold_0 ep 5/8 step 10000/17499 loss 0.5595 164 rows/s
+11-12 19:47:29 fold_0 ep 5/8 step 12000/17499 loss 0.5597 164 rows/s
+11-12 19:53:58 fold_0 ep 5/8 step 14000/17499 loss 0.5593 164 rows/s
+11-12 20:00:28 fold_0 ep 5/8 step 16000/17499 loss 0.5594 164 rows/s
+11-12 20:05:20 fold_0: epoch 5/8 done, 56.9 min
+11-12 20:11:50 fold_0 ep 6/8 step 2000/17499 loss 0.5591 164 rows/s
+11-12 20:18:19 fold_0 ep 6/8 step 4000/17499 loss 0.5590 164 rows/s
+11-12 20:24:50 fold_0 ep 6/8 step 6000/17499 loss 0.5592 164 rows/s
+11-12 20:31:18 fold_0 ep 6/8 step 8000/17499 loss 0.5592 164 rows/s
+11-12 20:37:47 fold_0 ep 6/8 step 10000/17499 loss 0.5593 164 rows/s
+11-12 20:44:16 fold_0 ep 6/8 step 12000/17499 loss 0.5589 164 rows/s
+11-12 20:50:44 fold_0 ep 6/8 step 14000/17499 loss 0.5590 164 rows/s
+11-12 20:57:13 fold_0 ep 6/8 step 16000/17499 loss 0.5590 164 rows/s
+11-12 21:02:08 fold_0: epoch 6/8 done, 113.7 min
+11-12 21:08:42 fold_0 ep 7/8 step 2000/17499 loss 0.5587 164 rows/s
+11-12 21:15:15 fold_0 ep 7/8 step 4000/17499 loss 0.5588 164 rows/s
+11-12 21:21:46 fold_0 ep 7/8 step 6000/17499 loss 0.5585 164 rows/s
+11-12 21:28:24 fold_0 ep 7/8 step 8000/17499 loss 0.5587 164 rows/s
+11-12 21:35:04 fold_0 ep 7/8 step 10000/17499 loss 0.5586 164 rows/s
+11-12 21:41:42 fold_0 ep 7/8 step 12000/17499 loss 0.5590 164 rows/s
+11-12 21:48:19 fold_0 ep 7/8 step 14000/17499 loss 0.5587 163 rows/s
+11-12 21:54:52 fold_0 ep 7/8 step 16000/17499 loss 0.5586 163 rows/s
+11-12 21:59:58 fold_0: epoch 7/8 done, 171.5 min
+11-12 22:07:01 fold_0 ep 8/8 step 2000/17499 loss 0.5584 163 rows/s
+11-12 22:14:09 fold_0 ep 8/8 step 4000/17499 loss 0.5582 162 rows/s
+11-12 22:21:07 fold_0 ep 8/8 step 6000/17499 loss 0.5583 162 rows/s
+11-12 22:27:59 fold_0 ep 8/8 step 8000/17499 loss 0.5584 162 rows/s
+11-12 22:34:34 fold_0 ep 8/8 step 10000/17499 loss 0.5582 162 rows/s
+11-12 22:41:04 fold_0 ep 8/8 step 12000/17499 loss 0.5583 162 rows/s
+11-12 22:47:33 fold_0 ep 8/8 step 14000/17499 loss 0.5584 162 rows/s
+11-12 22:54:04 fold_0 ep 8/8 step 16000/17499 loss 0.5582 162 rows/s
+11-12 22:58:58 fold_0: epoch 8/8 done, 230.5 min
+11-13 00:22:23 fold 0: AUC 0.948783 (one order 0.948629)
+11-13 01:33:28 fold 0: train 230.6 min, score 154.5 min
+11-13 01:33:28 all requested folds finished

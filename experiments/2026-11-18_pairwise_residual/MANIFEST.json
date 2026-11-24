@@ -1,0 +1,76 @@
+{
+  "experiment": "2026-11-18_pairwise_residual",
+  "files": [
+    {
+      "path": "data/pairwise_residual_kaggle_cpu.ipynb",
+      "bytes": 9971,
+      "sha256": "3a194536437d5271577c7f6c1f6e9630dba421adae2494de8e68623421d50583",
+      "role": "other"
+    },
+    {
+      "path": "data/reviewer_midpoint_result.json",
+      "bytes": 1519,
+      "sha256": "5dfec4bd54ecebef615a486ddb16040c0396812db66af72db1b9b788be6f42cb",
+      "role": "doc"
+    },
+    {
+      "path": "logs/reviewer_run.log",
+      "bytes": 418,
+      "sha256": "673158386daef8978c2505b6ba6977d78aaccf5348b89623d52b6ab67a79aaeb",
+      "role": "other"
+    },
+    {
+      "path": "logs/ridge_scale_check.log",
+      "bytes": 2441,
+      "sha256": "3c2ff59d26ad8b7e004bf9b28921cb439c02f86d823827f143187f52111513f5",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3618,
+      "sha256": "bf68705c823d1a675d33778799276f5f03e179a4a4d365a90be5fcffb527fd4a",
+      "role": "doc"
+    },
+    {
+      "path": "results/reviewer_config/oof.npy",
+      "bytes": 5599808,
+      "sha256": "dfd013bbb0a5e30fb55cfcf6e4e55d56d40a2e5c9a08f3f20f2993660c2f67bd",
+      "role": "data"
+    },
+    {
+      "path": "results/reviewer_config/result.json",
+      "bytes": 416,
+      "sha256": "de70d13bc123050c0c3d57a5b0e5ce605710f72046317e7a61bb663a3a92553c",
+      "role": "result"
+    },
+    {
+      "path": "results/ridge_scale_check.json",
+      "bytes": 4111,
+      "sha256": "5f5d425b4c7398630c5d5d04aea23ba48ffa5f03a4832b96e039427e8d58dc9f",
+      "role": "result"
+    },
+    {
+      "path": "scripts/pairwise_residual_reviewer.py",
+      "bytes": 6413,
+      "sha256": "ae7cb51f5145daa84a494aee52407556fdcec4e5e7dac7f021393cff1fc0cc66",
+      "role": "script"
+    },
+    {
+      "path": "scripts/ridge_scale_check.py",
+      "bytes": 4786,
+      "sha256": "66dbdefc2fd68f2f3f7b15387040f8f837322b40ddece5e5e5c2726c534b7e6f",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "bytes": 5633501,
+    "by_role": {
+      "script": 2,
+      "data": 1,
+      "result": 2,
+      "doc": 2,
+      "other": 3
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "variant": "long4",
+  "recipe": "replace",
+  "pilot_delta": 0.0001903234393401121,
+  "protocol_sha256": "ce2ac99072a300977c63e4c81393a28ac774fe3448ec9f25ea34e6f2bc641d97",
+  "confirmation_folds": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "experiment": "2026-11-23_gpt2_dual_prefix_2fold",
+  "files": [
+    {
+      "path": "build_kernel.py",
+      "bytes": 1259,
+      "sha256": "3a62672a40f849688e83c6e96614b29894aa9a551a64ddf297d412cea2227834",
+      "role": "script"
+    },
+    {
+      "path": "code_dataset/dataset-metadata.json",
+      "bytes": 153,
+      "sha256": "44c7c5cc63e4f5642c49e0fa0d0200a63a409023dbb4852ae54ce4fdac9684e8",
+      "role": "doc"
+    },
+    {
+      "path": "code_dataset/lm_dual.py",
+      "bytes": 6275,
+      "sha256": "6704334bb6e6f9a40ade9f9c6af29b96d76bd709fe2f6a458bf189abb36fad00",
+      "role": "script"
+    },
+    {
+      "path": "code_dataset/lm_nat.py",
+      "bytes": 26560,
+      "sha256": "87680086031784337e94823674e464e7932cf12c7e30e515cd00e60e625e5a31",
+      "role": "script"
+    },
+    {
+      "path": "kernel_fold0/kernel-metadata.json",
+      "bytes": 431,
+      "sha256": "b1f358f7dc32ab6eb25a33b7afb1ad1ed3be440f49ccc213fe57872a4512de8d",
+      "role": "doc"
+    },
+    {
+      "path": "kernel_fold0/train.py",
+      "bytes": 32642,
+      "sha256": "7c9fbef4c4d81446495b4db53e85de59566fd62bff6807e54b4cc4926df9b119",
+      "role": "script"
+    },
+    {
+      "path": "kernel_fold1/kernel-metadata.json",
+      "bytes": 431,
+      "sha256": "e7d7125a7a6f25f46b6a9a60fe8ca4eb7049f6a76549b8289544b3535f4a1bf1",
+      "role": "doc"
+    },
+    {
+      "path": "kernel_fold1/train.py",
+      "bytes": 32642,
+      "sha256": "993f7eb2179f85c348462b13827d9748b63fed4c1e52b9de2483dbcecaf329ed",
+      "role": "script"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9854,
+      "sha256": "e827b4f11834948188e63ab4a707fd1d0ecbd55862f6eabfd228b77ae2403b2d",
+      "role": "doc"
+    },
+    {
+      "path": "results/blend_eval.json",
+      "bytes": 550,
+      "sha256": "c3f0d3bbbfd0a4434ffa66ad6224ff096714a610de35c5af35ebcda5f8591489",
+      "role": "result"
+    },
+    {
+      "path": "results/control_oof_0.npy",
+      "bytes": 3359936,
+      "sha256": "60649a74994aa0e69933311a91d3c6c9ea050a4cd15de83e46d3aea389972da6",
+      "role": "data"
+    },
+    {
+      "path": "results/diagnostic.json",
+      "bytes": 713,
+      "sha256": "cb4fc6ccd76c161cf6b929b634af9b0b36291b78e973ebf53723c67165b0075f",
+      "role": "result"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 533,
+      "sha256": "42abbccb0cd46cb9e20be84e803ac1cdc672e365fc6d49f19d14c8b02d369c7e",
+      "role": "result"
+    },
+    {
+      "path": "results/treatment_oof_0.npy",
+      "bytes": 3359936,
+      "sha256": "0119242599b710feebed899a297bc00abeb5c636bc27578c1e4a17afb8685d2a",
+      "role": "data"
+    },
+    {
+      "path": "results_pilot/pilot.log",
+      "bytes": 140,
+      "sha256": "3f82f6030b9de79280e0c478dde5785d1b3099149b7bcc0f5d927d49778b7c3f",
+      "role": "other"
+    },
+    {
+      "path": "results_pilot/summary.json",
+      "bytes": 348,
+      "sha256": "4465977b9f1560359bf36d361e529ea1bed0fd1194f1274288ef0a6c7fff28d2",
+      "role": "doc"
+    },
+    {
+      "path": "runs/fold0_full.log",
+      "bytes": 1484,
+      "sha256": "1f481a00c49a5a5480c74d275179f2fce702d21b58e6b7929bfdd38453d7aed4",
+      "role": "other"
+    },
+    {
+      "path": "runs/fold0_full_paused.log",
+      "bytes": 304,
+      "sha256": "5a1551003ed35aab3636a633ec686dc028bc3a68a07448163c996c7139833e6b",
+      "role": "other"
+    },
+    {
+      "path": "scripts/diagnose_blend.py",
+      "bytes": 3111,
+      "sha256": "a89b5c39125b3ac13d680a56084dc7ced5cf3b7fe2f20ee0219568442bf054b6",
+      "role": "script"
+    },
+    {
+      "path": "scripts/evaluate_blend.py",
+      "bytes": 4229,
+      "sha256": "114aad00cb8f111108901d6abe94c4546e5811165614aa4bf70091f36bd5ac6f",
+      "role": "script"
+    },
+    {
+      "path": "scripts/lm_dual.py",
+      "bytes": 6407,
+      "sha256": "4ecdc814cae6b371d35f0b93f3918ecfbc7ab082eafe32511bad6e5dd536588e",
+      "role": "script"
+    },
+    {
+      "path": "scripts/lm_nat.py",
+      "bytes": 26560,
+      "sha256": "87680086031784337e94823674e464e7932cf12c7e30e515cd00e60e625e5a31",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 22,
+    "bytes": 6874498,
+    "by_role": {
+      "script": 9,
+      "data": 2,
+      "result": 3,
+      "doc": 5,
+      "other": 3
+    }
+  }
+}

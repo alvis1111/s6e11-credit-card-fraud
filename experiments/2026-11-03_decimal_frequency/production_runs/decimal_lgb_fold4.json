@@ -1,0 +1,25 @@
+{
+  "fold": 4,
+  "cv_seed": 42,
+  "feature_count": 60,
+  "best_iteration": 5330,
+  "seconds": 59.25073838233948,
+  "auc": 0.9435786658813038,
+  "params": {
+    "objective": "binary",
+    "metric": "auc",
+    "num_leaves": 4,
+    "max_depth": -1,
+    "learning_rate": 0.025,
+    "min_child_samples": 100,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 1,
+    "feature_fraction": 0.9,
+    "lambda_l1": 0.1,
+    "lambda_l2": 1.0,
+    "max_bin": 2047,
+    "verbosity": -1,
+    "num_threads": 8,
+    "seed": 42
+  }
+}

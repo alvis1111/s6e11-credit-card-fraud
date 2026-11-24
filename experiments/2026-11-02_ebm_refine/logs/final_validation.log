@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\evaluate.py", line 118, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\evaluate.py", line 68, in main
+    recomputed=model.predict_proba(sample_test)[:,1]
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\glassbox\_ebm\_ebm.py", line 3362, in predict_proba
+    ebm_predict_scores(
+    ~~~~~~~~~~~~~~~~~~^
+        *clean_X_and_init_score(
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+        self.term_features_,
+        ^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\glassbox\_ebm\_bin.py", line 225, in ebm_predict_scores
+    for scores, bin_indexes in zip(
+                               ~~~^
+        term_scores,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        ),
+        ^^
+    ):
+    ^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\glassbox\_ebm\_bin.py", line 87, in eval_terms
+    Discretize = Native.get_native_singleton()._unsafe.Discretize
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\utils\_native.py", line 111, in get_native_singleton
+    native._initialize(is_debug=is_debug)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\utils\_native.py", line 1055, in _initialize
+    self._unsafe = ct.cdll.LoadLibrary(Native._get_ebm_lib_path(debug=is_debug))
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\utils\_native.py", line 1048, in _get_ebm_lib_path
+    raise OSError(msg)
+OSError: Could not find libebm shared library.

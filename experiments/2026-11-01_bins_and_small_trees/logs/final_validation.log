@@ -1,0 +1,38 @@
+{
+  "candidate": "xgb_full_lgb4_average",
+  "weight": 0.75,
+  "baseline_auc": 0.9477345919695497,
+  "candidate_auc": 0.9481269120001568,
+  "delta_auc": 0.000392320030607074,
+  "improved_folds": 5,
+  "selection_rule": "Overall AUC improves, positive delta excluding screening fold 0, and at least 4/5 folds improve.",
+  "confirmation_delta": 0.00036507229952076337,
+  "selected": true,
+  "rows": 299984,
+  "minimum": 9.06247854226798e-07,
+  "maximum": 0.9992454061437064,
+  "sha256": "9c9927326ba91d70334ded7a9872317b5c5f85d7c244b73fe4b8b50964c97b90",
+  "public_score": null,
+  "paired_auc": {
+    "delta_auc": 0.00039232003060740706,
+    "standard_error": 6.104466923691069e-05,
+    "interval_95": [
+      0.0002726724789030621,
+      0.000511967582311752
+    ],
+    "two_sided_p": 1.3034406362421506e-10,
+    "note": "Paired sample uncertainty only; does not include model selection or overlapping training-fold dependence."
+  },
+  "paired_auc_excluding_fold0": {
+    "delta_auc": 0.00036507229952076337,
+    "standard_error": 6.736487130703608e-05,
+    "interval_95": [
+      0.00023303715175897264,
+      0.0004971074472825541
+    ],
+    "two_sided_p": 5.982364107225269e-08,
+    "note": "Paired sample uncertainty only; does not include model selection or overlapping training-fold dependence."
+  },
+  "baseline_public_score_recorded": 0.94793,
+  "submission_checks": "299984 rows; exact sample/test ID order; unique IDs; finite values in [0,1]; SHA-256 verified."
+}

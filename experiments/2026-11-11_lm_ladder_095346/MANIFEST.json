@@ -1,0 +1,214 @@
+{
+  "experiment": "2026-11-11_lm_ladder_095346",
+  "files": [
+    {
+      "path": "data/bank/oof_gb_bag10.npy",
+      "bytes": 2799968,
+      "sha256": "3025fdda6369713a48e69e84fc4cae04c1913e8e7576e7e7220bb6ad28d864ba",
+      "role": "data"
+    },
+    {
+      "path": "data/bank/oof_gb_bag5.npy",
+      "bytes": 2799968,
+      "sha256": "4b4bc47571ee389a54a7e70d6ac2d716207c329a1ca619a37e577de1f30aea40",
+      "role": "data"
+    },
+    {
+      "path": "data/bank/oof_gbn_bag5_w512.npy",
+      "bytes": 2799968,
+      "sha256": "e8ef910425641b7be8f3bf8f964b1637e9fa39937a772df56ef0cb660d3776f3",
+      "role": "data"
+    },
+    {
+      "path": "data/bank/test_gb_bag10.npy",
+      "bytes": 1200064,
+      "sha256": "37e563bd18c9c996e205e943ca46b6d38aa7f12082e63677d266842436d8bd4f",
+      "role": "data"
+    },
+    {
+      "path": "data/bank/test_gb_bag5.npy",
+      "bytes": 1200064,
+      "sha256": "7d54e5f17e0707d88fec1a2cccb05885978ae6cc2a595c5f4575c7b7d45a9bb8",
+      "role": "data"
+    },
+    {
+      "path": "data/bank/test_gbn_bag5_w512.npy",
+      "bytes": 1200064,
+      "sha256": "035d6544d7c03108fc42ee296a8660a45825e3b1b19b7cabce1c3f42cac4e7cb",
+      "role": "data"
+    },
+    {
+      "path": "data/lm7/lm7_oof_f0.npy",
+      "bytes": 11199488,
+      "sha256": "2e9860d883dbc55c35de021598f8de47035ed1ad3829d4653dbf2b777fd3d27b",
+      "role": "data"
+    },
+    {
+      "path": "data/lm7/lm7_test_f0.npy",
+      "bytes": 9599616,
+      "sha256": "78af7498ee398b300556a8afc9d661fdfd2b42d8d632e6af9cd412aa3430a369",
+      "role": "data"
+    },
+    {
+      "path": "data/lm7/megalm_test_v_nov08.npy",
+      "bytes": 1200064,
+      "sha256": "578c22082533fde3c02d255902ffc196aba34f56213aadc7f43bd39b69c03a4d",
+      "role": "data"
+    },
+    {
+      "path": "data/lm7/README.md",
+      "bytes": 1019,
+      "sha256": "6272769770af261b74f73f09c3162af26dbe6bc52eca280949db4c1711d53fc9",
+      "role": "doc"
+    },
+    {
+      "path": "data/mega/lm_oof.npy",
+      "bytes": 2799968,
+      "sha256": "181ceac8f3a48fcf9a1702e1222ee13178f0688a28c1aff22c8f881532ea981a",
+      "role": "data"
+    },
+    {
+      "path": "data/mega/lm_test.npy",
+      "bytes": 1200064,
+      "sha256": "3168779be644a530c6bdc4c141cae168bfc2feb01ac21090c917cc978a7687d3",
+      "role": "data"
+    },
+    {
+      "path": "data/strike10/submission_095334.csv",
+      "bytes": 6273977,
+      "sha256": "55f9f3e99445b7b11544d3fe07acad24a3a3994ab79ea939a701f716e2762cc3",
+      "role": "data"
+    },
+    {
+      "path": "data/strike10/submission_095337.csv",
+      "bytes": 6273998,
+      "sha256": "373ad8a7800439d9501e462ac79f7e0dcd1d0b910e5c2d1d244321dbc03f5f1a",
+      "role": "data"
+    },
+    {
+      "path": "data/strike10/submission_095339.csv",
+      "bytes": 6274020,
+      "sha256": "968e04af3424acfb250dd5db30051dc3dc071e45b644ff42c4f93a0ec61f7965",
+      "role": "data"
+    },
+    {
+      "path": "data/strike10/submission_095340.csv",
+      "bytes": 6273985,
+      "sha256": "12b525b84f29e32d6511e9d6105f6dc5eac79ae41b10140eed3353ea57afc159",
+      "role": "data"
+    },
+    {
+      "path": "data/strike9/submission_095330.csv",
+      "bytes": 8592319,
+      "sha256": "f4a7a4f8636c99fabd82945c7d81956c5559c609dcb55cde6d4e03f80b0ea105",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10064,
+      "sha256": "20142af7749a1b67dd04267e899f1251a8221cf8643390aac67bf67c77b48611",
+      "role": "doc"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 3588,
+      "sha256": "3e6a573e74b0b6c18547af219175dd3c3988c0486e9b6867c5dec3e2762a3ebc",
+      "role": "result"
+    },
+    {
+      "path": "results/metrics_095347.json",
+      "bytes": 1627,
+      "sha256": "27bec103333c2e26ba779a6a9845afd896f1141122f4d67127b2ddc0d6062bf3",
+      "role": "result"
+    },
+    {
+      "path": "results/metrics_variant_gb10.json",
+      "bytes": 1873,
+      "sha256": "d88dd799a5c8aaeed6ec8cfeda69fe13ab3cfa7b0cea03a800171358155fd7a6",
+      "role": "result"
+    },
+    {
+      "path": "results/oof_diagnostics.json",
+      "bytes": 1812,
+      "sha256": "ffa41715374141af55d98ac6b1970c06572cfc581fd4ce22a3c604ca4595e193",
+      "role": "result"
+    },
+    {
+      "path": "results/spearman_matrix.csv",
+      "bytes": 535,
+      "sha256": "abac98980d55532b18d782e6d8dc546c2cc16b1914807b10196049881412952a",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_lm_ladder_095346_test_only.csv",
+      "bytes": 7880626,
+      "sha256": "67808899b9368a88494dcbd74262a15bfb22885ba793bb4914eb9fe824dbedc8",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_lm_ladder_gb10_095346_basis_test_only.csv",
+      "bytes": 7880432,
+      "sha256": "2db82a84f0e6fe38c9e97add56bc3ec1c62ab3dd208f59809e2a66646b297239",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_three_ladders_095347_test_only.csv",
+      "bytes": 7880432,
+      "sha256": "ae59376b63430546477c957f1caf1c39670409d346bdcb2936671a18f5082992",
+      "role": "data"
+    },
+    {
+      "path": "scripts/build_variant_gb10.py",
+      "bytes": 6176,
+      "sha256": "7e28152329be33875d9c30ca46d3ad068ba8a5cc80cb24bd8027c48963237c50",
+      "role": "script"
+    },
+    {
+      "path": "scripts/oof_diagnostics.py",
+      "bytes": 4856,
+      "sha256": "dcc36ee8c4f50645e8eb600ca0ef653ea80ae06b7620f58a06131ede839e697b",
+      "role": "script"
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "bytes": 7174,
+      "sha256": "1cb3a2329c925e67b12cf49fcfc405579599553bf913d8c0a3206c2add281072",
+      "role": "script"
+    },
+    {
+      "path": "scripts/reproduce_095347.py",
+      "bytes": 5384,
+      "sha256": "8c47fee166b67d36261bfc21c3d24dada0a10ad8c001b6593d2bc54529e98852",
+      "role": "script"
+    },
+    {
+      "path": "sources/s6e11-compact-lm-ladder-updated.ipynb",
+      "bytes": 7533,
+      "sha256": "3e2bc25402f88cd112b00dbb362338ab9adc2435600f1962bd006fe4b8079519",
+      "role": "other"
+    },
+    {
+      "path": "sources/s6e11-three-ladders-two-steps-lb-0-95347.ipynb",
+      "bytes": 11874,
+      "sha256": "6f86d3772c6f2b29e224c42391d32acd5c16044ca3764aa2097e59cb6f46a571",
+      "role": "other"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 2551,
+      "sha256": "392fe561a59f255fa0defb900f1969ac19caf59a0da1ca22c3634ca68315e959",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 33,
+    "bytes": 95395151,
+    "by_role": {
+      "script": 4,
+      "data": 20,
+      "result": 4,
+      "doc": 3,
+      "other": 2
+    }
+  }
+}

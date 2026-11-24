@@ -1,0 +1,52 @@
+{
+  "experiment": "2026-11-15_public095417_step7_ranklogit10",
+  "files": [
+    {
+      "path": "data/current_095424.csv",
+      "bytes": 8180739,
+      "sha256": "04152fd4352264e811618a9e05bf6fca3c54c82f9e1135e70ce76324fb183c04",
+      "role": "data"
+    },
+    {
+      "path": "data/step7_095417.csv",
+      "bytes": 7880432,
+      "sha256": "d143a60b14b4a8cc1ed963f846f5b0ebe6a28989e92b363d7e7c06595299ac15",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3335,
+      "sha256": "58d41093a7f7f381bc7d98e58ec4d5ca549fa8b1688323165d60d8360bccc8c7",
+      "role": "doc"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 1355,
+      "sha256": "7d8d18455163e84eb49553337a424a34695b4a49e9754ecd9669a6c5f7683154",
+      "role": "result"
+    },
+    {
+      "path": "scripts/run.py",
+      "bytes": 5334,
+      "sha256": "fc9feed9c6606a8a9d42ac6431aba103dd27eee37a5d92927d636e42f782589f",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 1160,
+      "sha256": "876142c64acd288bbbd1f115b1d216bdb644c07fc9e13af29b178183c852b681",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "bytes": 16072355,
+    "by_role": {
+      "script": 1,
+      "data": 2,
+      "result": 1,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

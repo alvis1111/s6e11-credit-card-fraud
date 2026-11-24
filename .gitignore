@@ -1,0 +1,40 @@
+# --- raw Kaggle data (re-downloadable, licensing) ---
+/data/
+
+# --- bundled third-party dependencies (torch / interpret / ...) ---
+**/vendor/
+
+# --- model checkpoints & caches ---
+**/ckpt/
+*.pt
+*.pth
+*.npz
+*.npy
+*.parquet
+
+# --- downloaded public prediction arrays (per-experiment) ---
+**/sources/
+experiments/**/data/
+
+# --- per-experiment intermediate artifacts (model binaries, submissions, predictions) ---
+experiments/**/runs/
+experiments/**/results/
+experiments/**/*submission*.csv
+*.ubj
+*.cbm
+*.pkl
+*.joblib
+
+# --- historical submissions (final_selection/ holds the current two) ---
+/submissions/
+
+# --- local backups ---
+/backups/
+
+# --- Python junk ---
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/

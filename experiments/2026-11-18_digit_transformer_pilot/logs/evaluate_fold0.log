@@ -1,0 +1,33 @@
+{
+  "fold": 0,
+  "rows": 139992,
+  "pos_rate": 0.016693811074918567,
+  "reference": {
+    "auc_fold0": 0.9517379241857318,
+    "recipe": "L(K1)+0.15*(L(v5)-L(v28))",
+    "full_oof_auc": 0.9527175531638284,
+    "k1_full_oof_auc": 0.9526642487071364
+  },
+  "digit_transformer": {
+    "auc_fold0": 0.9437193381586093,
+    "best_inner_auc": 0.9461312158175801
+  },
+  "complementarity": {
+    "spearman": 0.9443612519188321,
+    "pearson": 0.9192073010701246
+  },
+  "fusion": {
+    "weights": {
+      "reference": 0.9,
+      "digit": 0.1
+    },
+    "auc_fold0": 0.9515948062562127,
+    "delta_vs_reference": -0.00014311792951904323
+  },
+  "gates": {
+    "own_auc_ge_0.9450": false,
+    "spearman_lt_0.995": true,
+    "blend_delta_ge_1e-4": false
+  },
+  "passed": false
+}

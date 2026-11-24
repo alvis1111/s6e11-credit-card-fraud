@@ -1,0 +1,57 @@
+2026-11-21T00:40:20Z poll 1: goodpjw2008/s6e11-board-model-realmlp-lb-0-95536 has status "KernelWorkerStatus.RUNNING"
+2026-11-21T00:50:23Z poll 2: goodpjw2008/s6e11-board-model-realmlp-lb-0-95536 has status "KernelWorkerStatus.COMPLETE"
+Downloading submission.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:08, 770kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.50MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:01, 2.39MB/s] 67%|██████▋   | 5.00M/7.52M [00:01<00:00, 4.22MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 7.18MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.85MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission.csv
+Downloading submission_0p95442.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:07, 861kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.59MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:01, 2.42MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.46MB/s] 80%|███████▉  | 6.00M/7.52M [00:01<00:00, 5.69MB/s] 93%|█████████▎| 7.00M/7.52M [00:02<00:00, 4.91MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.56MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_0p95442.csv
+Downloading submission_cv_led.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:07, 876kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.60MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:01, 2.44MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.45MB/s] 80%|███████▉  | 6.00M/7.52M [00:01<00:00, 5.31MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.87MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_cv_led.csv
+Downloading submission_step_b.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:07, 886kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.63MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:01, 2.48MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.50MB/s] 80%|███████▉  | 6.00M/7.52M [00:01<00:00, 5.36MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 7.04MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.88MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_step_b.csv
+Downloading submission_step_c.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:07, 890kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.64MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:01, 2.49MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.45MB/s] 80%|███████▉  | 6.00M/7.52M [00:01<00:00, 5.33MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.91MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_step_c.csv
+Downloading submission_step_d.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:08, 849kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.56MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:02, 2.35MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.28MB/s] 80%|███████▉  | 6.00M/7.52M [00:02<00:00, 5.01MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.71MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_step_d.csv
+Downloading submission_step_e.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s]  0%|          | 0.00/7.52M [00:00<?, ?B/s]
+
+Connection error: ChunkedEncodingError: ("Connection broken: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)", ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+Retrying in 2.2 seconds... (attempt 1/5)
+Retry 1/5: Resuming from 0 bytes (7880434 bytes left)...
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:08, 839kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.53MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:02, 2.35MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.29MB/s] 80%|███████▉  | 6.00M/7.52M [00:02<00:00, 5.10MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.69MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_step_e.csv
+Downloading submission_step_f.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:07, 890kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.62MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:01, 2.48MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.46MB/s] 80%|███████▉  | 6.00M/7.52M [00:01<00:00, 5.25MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.89MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_step_f.csv
+Downloading submission_step_g.csv to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data
+  0%|          | 0.00/7.52M [00:00<?, ?B/s] 13%|█▎        | 1.00M/7.52M [00:01<00:08, 822kB/s] 27%|██▋       | 2.00M/7.52M [00:01<00:03, 1.50MB/s] 40%|███▉      | 3.00M/7.52M [00:01<00:02, 2.26MB/s] 53%|█████▎    | 4.00M/7.52M [00:01<00:01, 3.22MB/s] 67%|██████▋   | 5.00M/7.52M [00:01<00:00, 4.26MB/s] 80%|███████▉  | 6.00M/7.52M [00:02<00:00, 5.26MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 7.29MB/s]100%|██████████| 7.52M/7.52M [00:02<00:00, 3.61MB/s]
+
+Output file downloaded to C:/Users/GEM07/OneDrive/Desktop/s6e11-credit-card-fraud/experiments/2026-11-20_second_slot_095536/data\submission_step_g.csv
+('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-11-21T00:50:55Z downloaded:
+total 69272
+drwxr-xr-x 1 GEM07 197610       0 11月 21 08:50 .
+drwxr-xr-x 1 GEM07 197610       0 11月 21 08:41 ..
+-rw-r--r-- 1 GEM07 197610 7880432 11月 21 00:41 submission.csv
+-rw-r--r-- 1 GEM07 197610 7880288 11月 21 00:41 submission_0p95442.csv
+-rw-r--r-- 1 GEM07 197610 7880432 11月 21 00:41 submission_cv_led.csv
+-rw-r--r-- 1 GEM07 197610 7880432 11月 21 00:41 submission_step_b.csv
+-rw-r--r-- 1 GEM07 197610 7880432 11月 21 00:41 submission_step_c.csv
+-rw-r--r-- 1 GEM07 197610 7880432 11月 21 00:41 submission_step_d.csv
+-rw-r--r-- 1 GEM07 197610 7880434 11月 21 00:41 submission_step_e.csv
+-rw-r--r-- 1 GEM07 197610 7880432 11月 21 00:41 submission_step_f.csv
+-rw-r--r-- 1 GEM07 197610 7880432 11月 21 00:41 submission_step_g.csv

@@ -1,0 +1,4 @@
+# Install torch from https://download.pytorch.org/whl/cpu on this machine.
+torch==2.15.0+cpu
+tabm==0.0.3
+rtdl_num_embeddings==0.0.12

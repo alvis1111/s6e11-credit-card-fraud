@@ -1,0 +1,8 @@
+pool 135 members, 756 MB
+fold 0: logloss 0.951714570 | auc 0.951714570 | delta +0.000000000 | steps 30
+fold 1: logloss 0.952434519 | auc 0.952434519 | delta +0.000000000 | steps 30
+fold 2: logloss 0.957238573 | auc 0.957238573 | delta +0.000000000 | steps 30
+fold 3: logloss 0.952737917 | auc 0.952737917 | delta +0.000000000 | steps 30
+fold 4: logloss 0.948341115 | auc 0.948341115 | delta +0.000000000 | steps 30
+
+pooled logloss 0.952478698 | auc 0.952478698 | delta +0.000000000 | vs part12 -0.000086436 (104.3s)

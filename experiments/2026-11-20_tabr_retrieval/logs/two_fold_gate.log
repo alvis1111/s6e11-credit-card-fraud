@@ -1,0 +1,5 @@
+{"fold": 0, "rows": 139992, "auc_primary": 0.951737921077243, "auc_on": 0.9413430166487392, "auc_off": 0.9412414545507786, "on_minus_off": 0.00010156209796063909, "blend_on": 0.9516759005101448, "blend_on_delta": -6.202056709814219e-05, "blend_off_delta": -6.619526745954563e-05, "spearman_primary_on": 0.9161144310498591, "pass_on_beats_off": true, "pass_blend_up": false}
+{"fold": 1, "rows": 139992, "auc_primary": 0.9527079837779758, "auc_on": 0.9428781626309616, "auc_off": 0.9432609860656197, "on_minus_off": -0.0003828234346581194, "blend_on": 0.952750519542539, "blend_on_delta": 4.253576456314523e-05, "blend_off_delta": 3.957462035553139e-05, "spearman_primary_on": 0.9112937763741167, "pass_on_beats_off": false, "pass_blend_up": true}
+{
+  "passed": false
+}

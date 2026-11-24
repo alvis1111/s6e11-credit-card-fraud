@@ -1,0 +1,76 @@
+{
+  "experiment": "2026-11-14_auc_blender",
+  "files": [
+    {
+      "path": "logs/auc_stack135.txt",
+      "bytes": 524,
+      "sha256": "6b083736ace0dff9545373915f283bb481cc977e89e19377cf57ea7c386bf920",
+      "role": "doc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7494,
+      "sha256": "51fbde2ffe4470950add78a56d3d3a66137f6a034d316e38eb0fee2ae68c7e1e",
+      "role": "doc"
+    },
+    {
+      "path": "results/auc_blender.json",
+      "bytes": 3992,
+      "sha256": "1e386254ea9df64f6ba9ac953d9f978bfe94788f4ecb8708ee31794170cbc8f3",
+      "role": "result"
+    },
+    {
+      "path": "results/auc_blender_sigmoid.json",
+      "bytes": 4009,
+      "sha256": "64f17b76c32009501ca441df570651a1e81b70185a52c50de6b822d128785d0f",
+      "role": "result"
+    },
+    {
+      "path": "results/auc_stack135.json",
+      "bytes": 3022,
+      "sha256": "8706376ebc3966da748340792f9b623d79e5d3c98ceb0785e0f795a6f70601c9",
+      "role": "result"
+    },
+    {
+      "path": "results/auc_stack_oof.npy",
+      "bytes": 11199488,
+      "sha256": "a3895f81924375d383e760195fb33384f5da7669c2effb790f0e72e5d069d91c",
+      "role": "data"
+    },
+    {
+      "path": "results/blender_oof.npy",
+      "bytes": 11199488,
+      "sha256": "d7057268f966e2705becd85e38572e7987b23833398342a005324cb38ae51046",
+      "role": "data"
+    },
+    {
+      "path": "scripts/auc_blender.py",
+      "bytes": 6829,
+      "sha256": "3c0bd9cbc2deae7218f0370ad2c9a3858504a206b643bbe51d32fc6761dbff06",
+      "role": "script"
+    },
+    {
+      "path": "scripts/auc_stack135.py",
+      "bytes": 8977,
+      "sha256": "41f0e9bb6ce5ee014f3ccc4487e46d128da87b3035a6c8fd4bbac56e9078ed2e",
+      "role": "script"
+    },
+    {
+      "path": "scripts/grad_check.py",
+      "bytes": 2836,
+      "sha256": "08a1679e81c87771a196a58598c71b3d1891f20ba557dca8ef49d03d83a226cb",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "bytes": 22436659,
+    "by_role": {
+      "script": 3,
+      "data": 2,
+      "result": 3,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

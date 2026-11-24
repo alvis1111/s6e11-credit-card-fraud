@@ -1,0 +1,27 @@
+{
+  "confirmed_at": "2026-11-15",
+  "confirmed_by": "Kaggle API submissions readback",
+  "current_best": {
+    "ref": 58373011,
+    "file": "submission_candidate_sriram_095422_test_only.csv",
+    "public_score": 0.95422,
+    "sha256": "89a8ac8b963b54465c57c0b34b7cbce58ecb8a93d3f19b9ce254eb889cd6f7c2",
+    "archived_as": "submissions/submission_best_0.95422.csv"
+  },
+  "previous_best": {
+    "ref": 58372715,
+    "file": "submission_candidate_aman_sat_b4_095390_test_only.csv",
+    "public_score": 0.95390,
+    "sha256": "6d73414ff3d3330020bebbe952177fa1bef3baf242b2748d41da8180311a96a1",
+    "archived_as": "submissions/submission_best_0.95390.csv"
+  },
+  "other_scored_candidate": {
+    "ref": 58372725,
+    "file": "submission_candidate_areeb_095388_gpt2026_test5fold_test_only.csv",
+    "public_score": 0.95388,
+    "delta_vs_then_best": 0.0,
+    "sha256": "9eae83311b9e74a3869d147e4f068458809c17eb130190167b1b3627be0dbe12"
+  },
+  "matched_independent_oof": null,
+  "note": "Public-feedback-informed blend; public improvement does not establish private improvement."
+}

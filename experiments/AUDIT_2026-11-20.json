@@ -1,0 +1,87 @@
+{
+  "dirs": 84,
+  "manifested": 84,
+  "files_checked": 3401,
+  "bytes_checked": 11458908958,
+  "index_rows": 84,
+  "duplicate_groups": {
+    "cb5fe7f6454cdfc28969ac7dcc6e72133be9112a45f310c829ca067d06f5a2be": [
+      "submission_best_0.94792.csv",
+      "submission_candidate_oof_0.947699.csv"
+    ],
+    "e3ed4f5d83103c4c00ab80fbe8133a055c1223af62a2acfa16710bd0766198b5": [
+      "submission_best_0.94793.csv",
+      "submission_candidate_oof_0.947735.csv"
+    ],
+    "cbe19a3910462393e73999ab224e5ff00f4081152b8e0b93546b1d131106ef8f": [
+      "submission_best_0.94866.csv",
+      "submission_candidate_oof_0.948475.csv"
+    ],
+    "3e909ebf91b17f79f5572bb5fb4a6032139ee1f9e956eda4900bb6748c618a43": [
+      "submission_best_0.94883.csv",
+      "submission_candidate_repeated_cv_full_ebm40_oof_0.948855.csv"
+    ],
+    "c4ab3b37e99f251f7fd3b5668faec295573503161ac58e92b0ded83886089f55": [
+      "submission_best_0.94885.csv",
+      "submission_candidate_stacking_oof_0.948941.csv"
+    ],
+    "8abef9a215b36ebdf243ce7edcd93549a77f79696cce5df4aaf48d7f41b86ece": [
+      "submission_best_0.94900.csv",
+      "submission_candidate_decimal_stacking_oof_0.949031.csv"
+    ],
+    "ea9e857d79fe40c1bf9de061a214a75ead524c24a6277019fb9fdcedabc14776": [
+      "submission_best_0.94916.csv",
+      "submission_candidate_second_decimal_stacking_oof_0.949098.csv"
+    ],
+    "f91707520502f0437bfc268f92ef73a9569f18598f73e1288849555cae99accb": [
+      "submission_best_0.94989.csv",
+      "submission_candidate_digit_te_stacking_oof_0.949785.csv"
+    ],
+    "bf559215c6f91e3945f1b932576f366ac74e0ce148ef7f0e5dde0de4e5351adf": [
+      "submission_best_0.95128.csv",
+      "submission_candidate_te_logit50.csv"
+    ],
+    "a31626efeed36ee483a74f2fc6a415648cb47dd680e490132e2a28707f213a4f": [
+      "submission_best_0.95166.csv",
+      "submission_candidate_gpt2_logit20_oof_0.951487.csv"
+    ],
+    "8d6486e9a5204ebd95da5f5004c7aedbb435ee182dbe4dfec4f4dc926f8cde9a": [
+      "submission_best_0.95179.csv",
+      "submission_candidate_public_gb_bag5_rank10_oof_0.951646.csv"
+    ],
+    "7910a4d172cf848077c7c08f8eca1bdc7d5d0cb5f64ae818483ea2ea158229ea": [
+      "submission_best_0.95186.csv",
+      "submission_candidate_residual_gbn_bag5_w128_rank10_oof_0.951746.csv"
+    ],
+    "ec61a3c82c6b4c71cf5a1e4c269c8ebae6f55d951f53f7c180a1f6e10a558679": [
+      "submission_best_0.95285.csv",
+      "submission_candidate_part12_wide_lm_ranklogit100_oof_0.952565.csv"
+    ],
+    "e6e3934d84b96c9aaa740d0e9ae826d6012046cd0f5e83690e6a448a9a915b28": [
+      "submission_best_0.95300.csv",
+      "submission_candidate_part12_part9_ranklogit65_35_test_only.csv"
+    ],
+    "ae59376b63430546477c957f1caf1c39670409d346bdcb2936671a18f5082992": [
+      "submission_best_0.95347.csv",
+      "submission_candidate_three_ladders_095347_test_only.csv"
+    ],
+    "b097969454128762dcd4929116d08fc9f00b3a6ebfe65fcbf7979ffaea3d729b": [
+      "submission_best_0.95388.csv",
+      "submission_candidate_areeb_095388_test_only.csv"
+    ],
+    "6d73414ff3d3330020bebbe952177fa1bef3baf242b2748d41da8180311a96a1": [
+      "submission_best_0.95390.csv",
+      "submission_candidate_aman_sat_b4_095390_test_only.csv"
+    ],
+    "89a8ac8b963b54465c57c0b34b7cbce58ecb8a93d3f19b9ce254eb889cd6f7c2": [
+      "submission_best_0.95422.csv",
+      "submission_candidate_sriram_095422_test_only.csv"
+    ],
+    "04152fd4352264e811618a9e05bf6fca3c54c82f9e1135e70ce76324fb183c04": [
+      "submission_best_0.95424.csv",
+      "submission_candidate_sriram095422_own_te095128_ranklogit05_test_only.csv"
+    ]
+  },
+  "excluded_files": 15131,
+  "problems": []
+}

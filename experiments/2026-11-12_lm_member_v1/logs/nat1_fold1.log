@@ -1,0 +1,87 @@
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\huggingface_hub\file_download.py:143: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\GEM07\.cache\huggingface\hub\models--gpt2. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+11-13 11:17:48 start: epochs 8 batch 32 lr 5e-05 K 10/4/10 seed 2026 T 232 V 1446
+C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-12_lm_member_v1\scripts\lm_member.py:145: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:39.)
+  self.t = torch.from_numpy(g["toks"]).to(dev)
+11-13 11:17:52 replica ready, 0.0 min
+11-13 11:24:38 fold_1 ep 1/8 step 2000/17499 loss 0.5701 158 rows/s
+11-13 11:31:11 fold_1 ep 1/8 step 4000/17499 loss 0.5673 160 rows/s
+11-13 11:37:42 fold_1 ep 1/8 step 6000/17499 loss 0.5662 161 rows/s
+11-13 11:44:15 fold_1 ep 1/8 step 8000/17499 loss 0.5653 162 rows/s
+11-13 11:50:48 fold_1 ep 1/8 step 10000/17499 loss 0.5647 162 rows/s
+11-13 11:57:17 fold_1 ep 1/8 step 12000/17499 loss 0.5642 162 rows/s
+11-13 12:03:46 fold_1 ep 1/8 step 14000/17499 loss 0.5640 163 rows/s
+11-13 12:10:15 fold_1 ep 1/8 step 16000/17499 loss 0.5635 163 rows/s
+11-13 12:15:08 fold_1: epoch 1/8 done, 57.3 min
+11-13 12:28:14 fold_1 ep 2/8 step 2000/17499 loss 0.5626 148 rows/s
+11-13 12:34:48 fold_1 ep 2/8 step 4000/17499 loss 0.5627 149 rows/s
+11-13 12:41:17 fold_1 ep 2/8 step 6000/17499 loss 0.5625 150 rows/s
+11-13 12:47:47 fold_1 ep 2/8 step 8000/17499 loss 0.5623 151 rows/s
+11-13 12:54:17 fold_1 ep 2/8 step 10000/17499 loss 0.5620 152 rows/s
+11-13 13:00:47 fold_1 ep 2/8 step 12000/17499 loss 0.5619 153 rows/s
+11-13 13:07:16 fold_1 ep 2/8 step 14000/17499 loss 0.5619 154 rows/s
+11-13 13:13:46 fold_1 ep 2/8 step 16000/17499 loss 0.5617 154 rows/s
+11-13 13:18:39 fold_1: epoch 2/8 done, 120.8 min
+11-13 13:25:09 fold_1 ep 3/8 step 2000/17499 loss 0.5610 155 rows/s
+11-13 13:31:39 fold_1 ep 3/8 step 4000/17499 loss 0.5610 155 rows/s
+11-13 13:38:09 fold_1 ep 3/8 step 6000/17499 loss 0.5612 156 rows/s
+11-13 13:44:39 fold_1 ep 3/8 step 8000/17499 loss 0.5611 156 rows/s
+11-13 13:51:08 fold_1 ep 3/8 step 10000/17499 loss 0.5608 157 rows/s
+11-13 13:57:37 fold_1 ep 3/8 step 12000/17499 loss 0.5609 157 rows/s
+11-13 14:04:06 fold_1 ep 3/8 step 14000/17499 loss 0.5608 157 rows/s
+11-13 14:10:34 fold_1 ep 3/8 step 16000/17499 loss 0.5607 157 rows/s
+11-13 14:15:27 fold_1: epoch 3/8 done, 177.6 min
+11-13 14:21:56 fold_1 ep 4/8 step 2000/17499 loss 0.5604 158 rows/s
+11-13 14:28:26 fold_1 ep 4/8 step 4000/17499 loss 0.5602 158 rows/s
+11-13 14:34:56 fold_1 ep 4/8 step 6000/17499 loss 0.5603 158 rows/s
+11-13 14:41:26 fold_1 ep 4/8 step 8000/17499 loss 0.5601 159 rows/s
+11-13 14:47:55 fold_1 ep 4/8 step 10000/17499 loss 0.5600 159 rows/s
+11-13 14:54:25 fold_1 ep 4/8 step 12000/17499 loss 0.5601 159 rows/s
+11-13 15:00:55 fold_1 ep 4/8 step 14000/17499 loss 0.5603 159 rows/s
+11-13 15:07:25 fold_1 ep 4/8 step 16000/17499 loss 0.5598 159 rows/s
+11-13 15:12:18 fold_1: epoch 4/8 done, 234.4 min
+11-13 15:18:48 fold_1 ep 5/8 step 2000/17499 loss 0.5597 159 rows/s
+11-13 15:25:17 fold_1 ep 5/8 step 4000/17499 loss 0.5596 160 rows/s
+11-13 15:31:47 fold_1 ep 5/8 step 6000/17499 loss 0.5597 160 rows/s
+11-13 15:38:16 fold_1 ep 5/8 step 8000/17499 loss 0.5597 160 rows/s
+11-13 15:44:45 fold_1 ep 5/8 step 10000/17499 loss 0.5595 160 rows/s
+11-13 15:51:14 fold_1 ep 5/8 step 12000/17499 loss 0.5597 160 rows/s
+11-13 15:57:44 fold_1 ep 5/8 step 14000/17499 loss 0.5594 160 rows/s
+11-13 16:04:14 fold_1 ep 5/8 step 16000/17499 loss 0.5594 160 rows/s
+11-13 16:09:07 fold_1: epoch 5/8 done, 291.3 min
+11-13 16:15:37 fold_1 ep 6/8 step 2000/17499 loss 0.5590 160 rows/s
+11-13 16:22:07 fold_1 ep 6/8 step 4000/17499 loss 0.5592 160 rows/s
+11-13 16:28:36 fold_1 ep 6/8 step 6000/17499 loss 0.5592 160 rows/s
+11-13 16:35:06 fold_1 ep 6/8 step 8000/17499 loss 0.5592 161 rows/s
+11-13 16:41:35 fold_1 ep 6/8 step 10000/17499 loss 0.5590 161 rows/s
+11-13 16:48:04 fold_1 ep 6/8 step 12000/17499 loss 0.5592 161 rows/s
+11-13 16:54:33 fold_1 ep 6/8 step 14000/17499 loss 0.5589 161 rows/s
+11-13 17:01:02 fold_1 ep 6/8 step 16000/17499 loss 0.5589 161 rows/s
+11-13 17:05:55 fold_1: epoch 6/8 done, 348.0 min
+11-14 11:59:54 start: epochs 8 batch 32 lr 5e-05 K 10/4/10 seed 2026 T 232 V 1446
+C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-12_lm_member_v1\scripts\lm_member.py:145: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:39.)
+  self.t = torch.from_numpy(g["toks"]).to(dev)
+11-14 11:59:58 replica ready, 0.0 min
+11-14 11:59:58 fold_1: resumed after epoch 6
+11-14 12:06:35 fold_1 ep 7/8 step 2000/17499 loss 0.5587 162 rows/s
+11-14 12:13:47 fold_1 ep 7/8 step 4000/17499 loss 0.5589 155 rows/s
+11-14 12:20:17 fold_1 ep 7/8 step 6000/17499 loss 0.5587 158 rows/s
+11-14 12:26:46 fold_1 ep 7/8 step 8000/17499 loss 0.5587 159 rows/s
+11-14 12:33:16 fold_1 ep 7/8 step 10000/17499 loss 0.5587 160 rows/s
+11-14 12:39:46 fold_1 ep 7/8 step 12000/17499 loss 0.5587 161 rows/s
+11-14 12:46:17 fold_1 ep 7/8 step 14000/17499 loss 0.5586 161 rows/s
+11-14 12:52:46 fold_1 ep 7/8 step 16000/17499 loss 0.5586 162 rows/s
+11-14 12:57:39 fold_1: epoch 7/8 done, 57.7 min
+11-14 13:04:09 fold_1 ep 8/8 step 2000/17499 loss 0.5584 162 rows/s
+11-14 13:10:39 fold_1 ep 8/8 step 4000/17499 loss 0.5584 162 rows/s
+11-14 13:17:09 fold_1 ep 8/8 step 6000/17499 loss 0.5583 162 rows/s
+11-14 13:23:39 fold_1 ep 8/8 step 8000/17499 loss 0.5585 163 rows/s
+11-14 13:30:09 fold_1 ep 8/8 step 10000/17499 loss 0.5582 163 rows/s
+11-14 13:36:39 fold_1 ep 8/8 step 12000/17499 loss 0.5582 163 rows/s
+11-14 13:43:09 fold_1 ep 8/8 step 14000/17499 loss 0.5583 163 rows/s
+11-14 13:49:39 fold_1 ep 8/8 step 16000/17499 loss 0.5580 163 rows/s
+11-14 13:54:32 fold_1: epoch 8/8 done, 114.6 min
+11-14 15:18:06 fold 1: AUC 0.950295 (one order 0.949302)
+11-14 16:29:34 fold 1: train 114.6 min, score 155.0 min
+11-14 16:29:34 all requested folds finished

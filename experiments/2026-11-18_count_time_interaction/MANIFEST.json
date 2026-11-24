@@ -1,0 +1,76 @@
+{
+  "experiment": "2026-11-18_count_time_interaction",
+  "files": [
+    {
+      "path": "data/reviewer/agreement_correction_result.json",
+      "bytes": 811,
+      "sha256": "8ce3bca59cdc4901592389393ee41998bd6ecf57b1d12fc6cc963c686ed81564",
+      "role": "doc"
+    },
+    {
+      "path": "data/reviewer/count_time_audit.json",
+      "bytes": 1551,
+      "sha256": "e87da9d651f5eaa95543f466f2fc6c23e596d423fc6c75cdc3fcb9510528caf4",
+      "role": "doc"
+    },
+    {
+      "path": "data/reviewer/numeric_support_audit.json",
+      "bytes": 2058,
+      "sha256": "5964e59f66dbb3b0eb39e353f7c24f53fa50eb366f34a9667b125513078ddefe",
+      "role": "doc"
+    },
+    {
+      "path": "data/reviewer/realmlp_transfer_v28_cached_result.json",
+      "bytes": 1139,
+      "sha256": "6b7a92efcb95e10c6b998255746d8e0a1b82f9ccc4ae989bfbd5eb2e5aa0a67e",
+      "role": "doc"
+    },
+    {
+      "path": "logs/metrics_run.log",
+      "bytes": 503,
+      "sha256": "560ac31743184960de112fb8c15754fd6b16f0dfffbaf17091d0c88bca167b9a",
+      "role": "other"
+    },
+    {
+      "path": "logs/reviewer_run.log",
+      "bytes": 648,
+      "sha256": "835ff7bdb825cdb1b6860e13e026719892cdb31e3ddca616fb77749264a8a23d",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3809,
+      "sha256": "ded22116cc959968028b2625d5b1ca9cce57e25dd2c293b091d80ea905dc3c7b",
+      "role": "doc"
+    },
+    {
+      "path": "results/count_time_metrics.json",
+      "bytes": 1551,
+      "sha256": "e1bfa78b331d32f67fba546ccae39d799fddb52fa1a7eb42844c64a628b1a41c",
+      "role": "result"
+    },
+    {
+      "path": "scripts/check_count_time_reviewer.py",
+      "bytes": 3540,
+      "sha256": "45a300e25f778ff34c546b64acf4cda30fa4c5c1a4e02a564d2bef81392c9384",
+      "role": "script"
+    },
+    {
+      "path": "scripts/count_time_metrics.py",
+      "bytes": 4598,
+      "sha256": "192e50b1246999385b9a61148e243d393d31f6b1032123d521c0922b36f3b86a",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "bytes": 20208,
+    "by_role": {
+      "script": 2,
+      "data": 0,
+      "result": 1,
+      "doc": 5,
+      "other": 2
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "experiment": "2026-11-14_llr_feature",
+  "files": [
+    {
+      "path": "logs/evaluate_llr.txt",
+      "bytes": 341,
+      "sha256": "071e3fcc3a3e8399d6d730b675e309720f775a44e71722c1f9f18c52e051ef02",
+      "role": "doc"
+    },
+    {
+      "path": "logs/extract_llr.txt",
+      "bytes": 916,
+      "sha256": "645d4c1177345a00a03f791e15f5477ad19e935fb8f1a06bd03bd0a0717af308",
+      "role": "doc"
+    },
+    {
+      "path": "logs/llr_probe.txt",
+      "bytes": 897,
+      "sha256": "eae259c12c977026994dbe2c987f00fb9311fc7739a894869119a260871c14d9",
+      "role": "doc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4886,
+      "sha256": "196db3c6fbdce938db6cc09d2ec08f5ef001c52cadb72b481b3f056cd31c2fe1",
+      "role": "doc"
+    },
+    {
+      "path": "results/evaluate_llr.json",
+      "bytes": 1128,
+      "sha256": "91c2a3a3f57f81701ab0be618c27801988a0e8589ac4cd23cde3d1cbbf9bd73f",
+      "role": "result"
+    },
+    {
+      "path": "results/extract_llr.json",
+      "bytes": 502,
+      "sha256": "b2b922550102439c290f3d07db020043ba472e224010a62165f7ee39420cff46",
+      "role": "result"
+    },
+    {
+      "path": "results/llr_feature.npz",
+      "bytes": 3450153,
+      "sha256": "38c0cdcfd0cdd02ea09364efdcbe07dd33609cf6d19ca80971c10fb33f97e898",
+      "role": "data"
+    },
+    {
+      "path": "results/llr_probe.json",
+      "bytes": 743,
+      "sha256": "a2258c0620b378d41237f08c8cbd082d09d71f2648c8b80e132e1b5086e3eaf2",
+      "role": "result"
+    },
+    {
+      "path": "results/tree_oof.npy",
+      "bytes": 11199488,
+      "sha256": "b51170cf12e03bc6d8b5b0fd1fdd59818041eb261c331aa66301382a12b39ace",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate_llr.py",
+      "bytes": 6157,
+      "sha256": "de009949f7aefeeccd909b9b13f635d2a1b161cd0c8bed290cd6ead8c6654d8e",
+      "role": "script"
+    },
+    {
+      "path": "scripts/extract_llr.py",
+      "bytes": 2996,
+      "sha256": "b235592d3f469ff1bb705393346ad5064b7f3eb3fe0d12cd5df5455d399c6d65",
+      "role": "script"
+    },
+    {
+      "path": "scripts/llr_probe.py",
+      "bytes": 3320,
+      "sha256": "75e2aef3217a945bfcbc1370871a1adb5ae3d14783a27552e91c7735d7fffb5c",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "bytes": 14671527,
+    "by_role": {
+      "script": 3,
+      "data": 2,
+      "result": 3,
+      "doc": 4,
+      "other": 0
+    }
+  }
+}

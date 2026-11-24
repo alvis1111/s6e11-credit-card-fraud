@@ -1,0 +1,52 @@
+{
+  "experiment": "2026-11-15_own_te_public095422_ranklogit05",
+  "files": [
+    {
+      "path": "data/current_095422.csv",
+      "bytes": 7880432,
+      "sha256": "89a8ac8b963b54465c57c0b34b7cbce58ecb8a93d3f19b9ce254eb889cd6f7c2",
+      "role": "data"
+    },
+    {
+      "path": "data/own_te_095128.csv",
+      "bytes": 8765045,
+      "sha256": "bf559215c6f91e3945f1b932576f366ac74e0ce148ef7f0e5dde0de4e5351adf",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2028,
+      "sha256": "1e0c419f776a66f7fd7659311063652a344336b9a746fa5197e80406ac92b2d6",
+      "role": "doc"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 1341,
+      "sha256": "82dc044075734c6f6aee3b0410009dee37196b19b1a7a29ee540922ba6c37ce2",
+      "role": "result"
+    },
+    {
+      "path": "scripts/run.py",
+      "bytes": 4279,
+      "sha256": "147400a5c22246a8371435bec6f341775a93b2560f2b965694f37deba061354e",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 962,
+      "sha256": "34b71786fd2a858637d79742edf44f7ec8cb5cafaf6d23e4d70178fc4167d2ee",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "bytes": 16654087,
+    "by_role": {
+      "script": 1,
+      "data": 2,
+      "result": 1,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

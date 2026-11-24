@@ -1,0 +1,13 @@
+{
+  "id": "elvisgem/s6e11-realmlp-pytorch-seed2027",
+  "title": "S6E11 RealMLP PyTorch seed2027",
+  "code_file": "kernel.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ]
+}

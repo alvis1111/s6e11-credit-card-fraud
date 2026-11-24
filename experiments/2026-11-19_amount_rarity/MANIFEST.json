@@ -1,0 +1,131 @@
+{
+  "experiment": "2026-11-19_amount_rarity",
+  "files": [
+    {
+      "path": "data/kernel_input/dataset-metadata.json",
+      "bytes": 305,
+      "sha256": "cb578d6a7773ad520d2c75b8688f902f424b5e09ccf2fb1db09684193bc145df",
+      "role": "doc"
+    },
+    {
+      "path": "data/kernel_input/folds.npy",
+      "bytes": 700088,
+      "sha256": "1d459900f6c3a001ff971c09d9c607b383bdc732105c54701587189e52eeab45",
+      "role": "data"
+    },
+    {
+      "path": "data/kernel_input/manifest.json",
+      "bytes": 463,
+      "sha256": "a3023527d77e0be6a7387242b55256626fc98398263fb85351ebb40d5f4aeb4f",
+      "role": "doc"
+    },
+    {
+      "path": "data/kernel_input/primary_oof.npy",
+      "bytes": 2799968,
+      "sha256": "d4557a58b56473f4915e05d0fa1416d24a73f4fa2d619d2cccd271eb0d717d0e",
+      "role": "data"
+    },
+    {
+      "path": "kaggle_kernel/amount_rarity.py",
+      "bytes": 1873659,
+      "sha256": "4b39cb84eca47e4c9cafd7909e73a8c8df74f689b6ce4b5a61acbd890cb3381e",
+      "role": "script"
+    },
+    {
+      "path": "kaggle_kernel/kernel-metadata.json",
+      "bytes": 374,
+      "sha256": "8fc6886057984d9a2b2615063583f539dae26b71b47506d88e6c437a5edc3557",
+      "role": "doc"
+    },
+    {
+      "path": "logs/screen_local.log",
+      "bytes": 3494,
+      "sha256": "3c5f37522fe408b84772dfe4cacd2f09b2b19e83cd4c67fd1362a43e8698b7c2",
+      "role": "other"
+    },
+    {
+      "path": "logs/screen_lr.log",
+      "bytes": 1451,
+      "sha256": "405db7dcff78fba341b5a52a5f065a5c5174e4eb909aba197bb691d250b89d5f",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5801,
+      "sha256": "173fd7d22b8afa83a8905ed3f901770edc8a391f08ba215e1cc306928c92edf2",
+      "role": "doc"
+    },
+    {
+      "path": "results/amount_model_diagnostics.json",
+      "bytes": 776,
+      "sha256": "5338eb0e6cccc972c3806b7889ec212462e47d8c96f1ae0c0fb77b57a577e72f",
+      "role": "result"
+    },
+    {
+      "path": "results/screen_local.json",
+      "bytes": 1932,
+      "sha256": "f9ce00a9aeb76ddfc2bfbf5c6c579c88e759deb5a30e02c4c5feba5ad9ddc43d",
+      "role": "result"
+    },
+    {
+      "path": "results/screen_lr.json",
+      "bytes": 1115,
+      "sha256": "f4eb29c7ad9479a252b77bd4062c197290195e66be7f1e107d9e9e1cb56e4e14",
+      "role": "result"
+    },
+    {
+      "path": "scripts/amount_diagnostics.py",
+      "bytes": 2509,
+      "sha256": "e4af7c245d6dea43fcea3fc5668685ba46222db59e81feca1ebc41fd9c4de2cd",
+      "role": "script"
+    },
+    {
+      "path": "scripts/build_kernel.py",
+      "bytes": 1452,
+      "sha256": "89a71913a7d2e68143249e3b3fcfaadef8f165805937077c9a6f1aa13ade3bac",
+      "role": "script"
+    },
+    {
+      "path": "scripts/build_kernel_input.py",
+      "bytes": 2688,
+      "sha256": "ae4bed3875bac915f12405a2d75b21219e977ea3a8dc0a44d532b130d4867236",
+      "role": "script"
+    },
+    {
+      "path": "scripts/kernel_template.py",
+      "bytes": 6401,
+      "sha256": "aff7338201e427ac3634ce4c68645ddcb06a16638a59c28bc28fa8749703bd5d",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_local.py",
+      "bytes": 5847,
+      "sha256": "2a78b367be84c4d11ca1a499f55be382bdde962c119ffea025faae1f424d5376",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_local_lr.py",
+      "bytes": 4982,
+      "sha256": "073817dfcdafdc52274c57f7e84a069b236f7f4bd85e0e3fe2624d81b7780a2a",
+      "role": "script"
+    },
+    {
+      "path": "scripts/upload_dataset.py",
+      "bytes": 1559,
+      "sha256": "23e22da62274a6d429986fd5ac6f175ca87ba5c4df817d81056a85f788da4406",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 19,
+    "bytes": 5414864,
+    "by_role": {
+      "script": 8,
+      "data": 2,
+      "result": 3,
+      "doc": 4,
+      "other": 2
+    }
+  }
+}

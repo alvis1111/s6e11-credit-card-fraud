@@ -1,0 +1,70 @@
+{
+  "experiment": "2026-11-15_tabpfn_digit_inputs",
+  "files": [
+    {
+      "path": "logs/bench.log",
+      "bytes": 8970,
+      "sha256": "301b364858010b319dfff0d1b64aafee007409ee2c8b9a6d0ac83296e0fa83d9",
+      "role": "other"
+    },
+    {
+      "path": "logs/bench2.log",
+      "bytes": 13,
+      "sha256": "e159720191fc1f8452961c5a334816107e3e6bf1e4e14cf64b4915a0abf15ef5",
+      "role": "other"
+    },
+    {
+      "path": "logs/probe.log",
+      "bytes": 3397,
+      "sha256": "a8dcfe8470bbb822b2dda665d96c862a73349b3dde05c50552109a7cdb6892a2",
+      "role": "other"
+    },
+    {
+      "path": "logs/probe_auth.log",
+      "bytes": 3397,
+      "sha256": "9b3c7238449b49ac44dc42dee86f11acae5bca26bba204e8a132bbac6ab3e422",
+      "role": "other"
+    },
+    {
+      "path": "logs/smoke.log",
+      "bytes": 105,
+      "sha256": "2b2347b4dd380a69535cc675897945099e299d1dd2b4002a3d1b5820dc8b3904",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4767,
+      "sha256": "545d60414ddd9aaf1ae3befa1aeee5efc90998a9ac6b3af8484e5e580aacf6c5",
+      "role": "doc"
+    },
+    {
+      "path": "results/throughput_ladder.json",
+      "bytes": 1891,
+      "sha256": "2b9e0ec5324a72882e8c073bb7531fe4e4b3efa53693bd8053b9139d63b08019",
+      "role": "result"
+    },
+    {
+      "path": "scripts/bench.py",
+      "bytes": 2945,
+      "sha256": "0fdfda4238391b68ad08cd04692bb29dfee01f57270a19c7e3f4be4b72276e16",
+      "role": "script"
+    },
+    {
+      "path": "scripts/bench2.py",
+      "bytes": 3790,
+      "sha256": "eb72d3d986e2b417e4979fda31f4aa357966cfad30cf2d57a664fd009f3b74ca",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 9,
+    "bytes": 29275,
+    "by_role": {
+      "script": 2,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 5
+    }
+  }
+}

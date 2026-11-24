@@ -1,0 +1,208 @@
+{
+  "experiment": "2026-11-12_lm_member_v1",
+  "files": [
+    {
+      "path": "ckpt/nat1/fold_0.pt",
+      "bytes": 1036579787,
+      "sha256": "05733661cc0b493918f79b426c044f240cc0cdf8279ad2e3380d65974168920d",
+      "role": "data"
+    },
+    {
+      "path": "ckpt/nat1/fold_1.pt",
+      "bytes": 1036579787,
+      "sha256": "ae1cab2b3197a0c2223b74a94eb2747e8c5399bbdf970222aa7f86d5aa8f1869",
+      "role": "data"
+    },
+    {
+      "path": "ckpt/replica_b0_l0_n1.pt",
+      "bytes": 345518351,
+      "sha256": "18fd1bd5e15937a96ba5530477fca993d1fe43584205f1737ccac7f1fc269a45",
+      "role": "data"
+    },
+    {
+      "path": "data/bank/manifest.csv",
+      "bytes": 13602,
+      "sha256": "d0e988b2cc3ba2890110dba7cf936d0701fef08da8f910d663a7c04cbdd10569",
+      "role": "data"
+    },
+    {
+      "path": "data/lm_member.py",
+      "bytes": 24618,
+      "sha256": "e090cfe92942abf4af45797df50f7ccb92dff7d992eb1e35a144a6543e831a7f",
+      "role": "script"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 804,
+      "sha256": "e63cded25262c9f029731b6edf1427531dbcec58fda6b0696ce490c31cf5e5c0",
+      "role": "doc"
+    },
+    {
+      "path": "logs/nat1_fold1.log",
+      "bytes": 6869,
+      "sha256": "d36d4905b0193bb4f0a44c1f6146a7f08c07e3efab53a7027c7337079eb45758",
+      "role": "other"
+    },
+    {
+      "path": "logs/nat1_fold1_launch.log",
+      "bytes": 288,
+      "sha256": "dd652398fe9df1772b9fe41a901b3ac3cd743daa03286b6a08b8d5e905771b07",
+      "role": "other"
+    },
+    {
+      "path": "logs/nat1_fold1_stop.log",
+      "bytes": 232,
+      "sha256": "58065a2a9079a23e61b1e05a818f4133dcaf8cdf2c5e09a07597cb20f2f70019",
+      "role": "other"
+    },
+    {
+      "path": "logs/nat1_resume.log",
+      "bytes": 171,
+      "sha256": "73b200348aa7e698048f55e1f68b017e7fc9a6183b4cac8e7eef1451b32f896b",
+      "role": "other"
+    },
+    {
+      "path": "logs/nat1_train.log",
+      "bytes": 8893,
+      "sha256": "f7b1f60a21d256f65f6fa704ad4dae36bd9240dfbda37b70aca8ef1e4ba03363",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 14993,
+      "sha256": "2faab6dc073cdf37e1d8113b8bd9412c2f04451c8ee03d5dc7b2b2db6e0bdcda",
+      "role": "doc"
+    },
+    {
+      "path": "results/nat1/diff_diagnostic.json",
+      "bytes": 1788,
+      "sha256": "29e7218a321cc152fff85b2b75d833bb4d2f7fda7452218e0a20e36f0da022e4",
+      "role": "result"
+    },
+    {
+      "path": "results/nat1/oof_0.npy",
+      "bytes": 11199488,
+      "sha256": "30b581a96c74d7d91b450a482a1ef86efc1ecabf1954dbea69486d6a5bc2998e",
+      "role": "data"
+    },
+    {
+      "path": "results/nat1/oof_1.npy",
+      "bytes": 11199488,
+      "sha256": "6893a50b5b1fedc35dec3f8b4cbc0018ac223db53500b72fa8e7d8d94c6d445c",
+      "role": "data"
+    },
+    {
+      "path": "results/nat1/refit_our_lm.json",
+      "bytes": 1089,
+      "sha256": "ff6cb31d74af4fd77ad935b82f91277297a6118c05bb92797077aeda36178e47",
+      "role": "result"
+    },
+    {
+      "path": "results/nat1/run.log",
+      "bytes": 13849,
+      "sha256": "f42a7c4705803e1a15cf351a1bd1533730a5ff1588de572a304873c7e87b2e39",
+      "role": "other"
+    },
+    {
+      "path": "results/nat1/stage1_gate.json",
+      "bytes": 684,
+      "sha256": "f9e672b620cb366d664fa62b896b0bbaff38affbea95f8ab6736ff53987fd890",
+      "role": "result"
+    },
+    {
+      "path": "results/nat1/test_0.npy",
+      "bytes": 9599616,
+      "sha256": "a5ed2eb37229d1abb2136f656ff389c1479d06d88ba6a99607012e62080170d5",
+      "role": "data"
+    },
+    {
+      "path": "results/nat1/test_1.npy",
+      "bytes": 9599616,
+      "sha256": "5d11ce39b30190c5c5023d327f8daf660c6d3682682c4c6952f9cfe962cf4ee7",
+      "role": "data"
+    },
+    {
+      "path": "scripts/cache.npz",
+      "bytes": 294778800,
+      "sha256": "708eb6e66f1816544676f58d0703c9f36395f500cac03ba23f3327a132fa2dcf",
+      "role": "data"
+    },
+    {
+      "path": "scripts/cache_nat.npz",
+      "bytes": 784352552,
+      "sha256": "841346572499de625d61bc08f228465fdc9d720dd8170d67894b9a50a2cfc36f",
+      "role": "data"
+    },
+    {
+      "path": "scripts/diff_diagnostic.py",
+      "bytes": 4408,
+      "sha256": "dcc13e363226f9a8a7332cbc5d828a40dc8f91c130898c5e1625ccf3eeabcab0",
+      "role": "script"
+    },
+    {
+      "path": "scripts/eval_stage1.py",
+      "bytes": 3625,
+      "sha256": "c0de746ad7026a48501803db61f1f8ae3a7a82dc33d276ef592b966a37a6c1a2",
+      "role": "script"
+    },
+    {
+      "path": "scripts/lm_member.py",
+      "bytes": 25255,
+      "sha256": "43e6e4acc6ab85685c661ba3335b2365fe198b0eea048e5683d00f336fe6c884",
+      "role": "script"
+    },
+    {
+      "path": "scripts/refit_our_lm.py",
+      "bytes": 4914,
+      "sha256": "cb8fb05c51a1078c3d5d67b157b1122e6bbf8e599b8f042f911451359bb808cd",
+      "role": "script"
+    },
+    {
+      "path": "scripts/rescore_fold.py",
+      "bytes": 2992,
+      "sha256": "bb7f35478fc747f859fa57806271887bde880435cb1cafef5519eba3e5af988d",
+      "role": "script"
+    },
+    {
+      "path": "scripts/resume_when_free.sh",
+      "bytes": 924,
+      "sha256": "0c82eb4d4c96830555cb97927c1ea2415b4befa5d4bbe3d75c9ea3d55b668dd3",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_fold1_when_free.sh",
+      "bytes": 953,
+      "sha256": "9a102c5183070437359b3166cd178334bae2a3109a7e2f4abc098ddf12a2a8da",
+      "role": "script"
+    },
+    {
+      "path": "scripts/stop_after_epoch.sh",
+      "bytes": 1024,
+      "sha256": "615ff12e55d98071fa10a293e0788b7dd686f3d604c9506e9e71895f92042364",
+      "role": "script"
+    },
+    {
+      "path": "scripts/stop_after_training.sh",
+      "bytes": 1043,
+      "sha256": "51830e30b7daf0eaca88ae1aa5d5feaf241c1e0e2810144af01b4471fc9f1944",
+      "role": "script"
+    },
+    {
+      "path": "scripts/time_probe.py",
+      "bytes": 2254,
+      "sha256": "1663478be003ce4ef74f152d6897f856089be39f33150e5f3cc23b8a5f3c5e9c",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 32,
+    "bytes": 3539542757,
+    "by_role": {
+      "script": 11,
+      "data": 10,
+      "result": 3,
+      "doc": 2,
+      "other": 6
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "experiment": "2026-11-11_golem_screen",
+  "files": [
+    {
+      "path": "data/folds_seed42.npy",
+      "bytes": 700088,
+      "sha256": "1d459900f6c3a001ff971c09d9c607b383bdc732105c54701587189e52eeab45",
+      "role": "data"
+    },
+    {
+      "path": "data/manifest.csv",
+      "bytes": 6556,
+      "sha256": "f2e4ea56eb814c449168c0edbe8d5db9ccfe7138a811e3bd3583a7dd338c8ebe",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_a.npy",
+      "bytes": 2799968,
+      "sha256": "de7fab8b1cf658314b91f22f6fcd5136bc303f71785a2037454f9bcd6c75e19e",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_b.npy",
+      "bytes": 2799968,
+      "sha256": "aa6f2fd42e7f03a322a03dedeb495c057c63b095e7e82cc01dacb7bed08638a7",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_c.npy",
+      "bytes": 2799968,
+      "sha256": "1a5fc88ce207ab4423a7bdd8ee83b81017290e6858c6659657625646f5d5ca2a",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_d.npy",
+      "bytes": 2799968,
+      "sha256": "d2147d8a4b6c9a55dca7f16396872b0ac142dc3a17620be08574d687e03392fc",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_e.npy",
+      "bytes": 2799968,
+      "sha256": "0fe6d2b075979327800d0854c162f3282333c792774d39e6a550cecf0c9dbe4e",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_f.npy",
+      "bytes": 2799968,
+      "sha256": "2d650b0aa4894e128da2d1bf647f3257e50580904142375e46d70ee44a136b5a",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_g.npy",
+      "bytes": 2799968,
+      "sha256": "5c8a43c0e47daad424c3d3b3ecd692ef307d9d9a9605f15607a50f9fb5a11385",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_h.npy",
+      "bytes": 2799968,
+      "sha256": "80eec17b596e2c9357a0c2ce0d114c5d2ced137046b64208f364dbbb3d72ac26",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_i.npy",
+      "bytes": 2799968,
+      "sha256": "23f92697bd71a00a4d736073ab69ea10e1f18fa1475a3702eac843b77b7e3781",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_wide.parquet",
+      "bytes": 33386613,
+      "sha256": "d5f3f12a731c335c9a9e8a223a0c4104ce80a0a84c86a8b3aa9d48379eb1325e",
+      "role": "data"
+    },
+    {
+      "path": "data/rank_correlation.csv",
+      "bytes": 723,
+      "sha256": "ae97f68a6a18f5406ffa967e6078a31f4c6599f0cbaac181521c5c218be9b387",
+      "role": "data"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 3877,
+      "sha256": "b14ac30c379751cb36c9d575c495158c698b978f5a62e295835df9e2b3aea987",
+      "role": "doc"
+    },
+    {
+      "path": "data/test_a.npy",
+      "bytes": 1200064,
+      "sha256": "03d7ba778f58d710ec15cf2a31ad6a2f07be7e2940f12ed1edad1aeadb597866",
+      "role": "data"
+    },
+    {
+      "path": "data/test_b.npy",
+      "bytes": 1200064,
+      "sha256": "5860f60f10753e6535676e6fec43d3aa3ab54a957f7806e10484af2786444886",
+      "role": "data"
+    },
+    {
+      "path": "data/test_c.npy",
+      "bytes": 1200064,
+      "sha256": "3245f25d655b6c6e5c02e42a1e5db205b8405faff233f6f24fe4a28b86bc5e51",
+      "role": "data"
+    },
+    {
+      "path": "data/test_d.npy",
+      "bytes": 1200064,
+      "sha256": "72725484fd4a68765e0f25b65f1d3668bbd17382f88c032a7aaab97f0e3b7348",
+      "role": "data"
+    },
+    {
+      "path": "data/test_e.npy",
+      "bytes": 1200064,
+      "sha256": "2ea74021c2012fb83a035bbbc681c0038eb29741c6db3350da5aa357037da3b3",
+      "role": "data"
+    },
+    {
+      "path": "data/test_f.npy",
+      "bytes": 1200064,
+      "sha256": "000386876522645c7ebaba3b7d9373a004646b61d2aceea3a436753e110c6522",
+      "role": "data"
+    },
+    {
+      "path": "data/test_g.npy",
+      "bytes": 1200064,
+      "sha256": "37536f27871d21e2b1260947912915de17f89b35ec855d848224f7327e761ff6",
+      "role": "data"
+    },
+    {
+      "path": "data/test_h.npy",
+      "bytes": 1200064,
+      "sha256": "ec3cd79071bd551dfaa15dede1a7a0794f47b1eb28856cf0081442b98a71e323",
+      "role": "data"
+    },
+    {
+      "path": "data/test_i.npy",
+      "bytes": 1200064,
+      "sha256": "5bd740576122d5aaf2cd5a34f9a7fef5fdf7a526ff387ec0460e83d418490c80",
+      "role": "data"
+    },
+    {
+      "path": "data/test_wide.parquet",
+      "bytes": 17380648,
+      "sha256": "407aed2d679a77994dc791dc3358d55ad36f30943d60c78f7ad1bbd2b94557a6",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2896,
+      "sha256": "15b67f23c0c3434bd8e47f608dace87edf04a791020ffca5f7891ab326340d15",
+      "role": "doc"
+    },
+    {
+      "path": "results/golem_screen.json",
+      "bytes": 8764,
+      "sha256": "91976070086d2c53cdb2b0db0153d3645d326bfe14c8b83f55e8e72fd2339c23",
+      "role": "result"
+    },
+    {
+      "path": "scripts/screen_golem.py",
+      "bytes": 4374,
+      "sha256": "c35fd412e5521e185ba2475928d946f44253640bb9ddd918ec136d54c164ec7d",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 27,
+    "bytes": 87494827,
+    "by_role": {
+      "script": 1,
+      "data": 23,
+      "result": 1,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{"context": 10000, "seconds": 69.2, "peak_gb": 7.92, "auc": 0.9226758731935346, "status": "ok"}
+Traceback (most recent call last):
+  File "C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-15_tabpfn_digit_inputs\scripts\bench.py", line 59, in main
+    p = clf.predict_proba(Xte)[:, 1]
+        ~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\classifier.py", line 1704, in predict_proba
+    return self._predict_proba(X)
+           ~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 85, in inner
+    return func(*args, **kwds)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\classifier.py", line 1718, in _predict_proba
+    self._raw_predict(X, return_logits=False).float().detach().cpu().numpy()
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\classifier.py", line 1630, in _raw_predict
+    return self.forward(
+           ~~~~~~~~~~~~^
+        X,
+        ^^
+    ...<2 lines>...
+        return_raw_logits=return_raw_logits,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\classifier.py", line 1991, in forward
+    for output, config in tqdm(
+                          ~~~~^
+        self.executor_.iter_outputs(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        disable=not self.show_progress_bar,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tqdm\std.py", line 1176, in __iter__
+    for obj in iterable:
+               ^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\inference.py", line 978, in iter_outputs
+    for output, ensemble_member in zip(
+                                   ~~~^
+        _yield_in_member_order(groups, timed_outputs, len(members)),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        members,
+        ^^^^^^^^
+        strict=True,
+        ^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\inference.py", line 272, in _yield_in_member_order
+    for group_index, member_outputs in enumerate(group_outputs):
+                                       ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\inference.py", line 72, in __next__
+    value = next(self._inner)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\parallel_execute.py", line 86, in parallel_execute
+    yield from _execute_in_current_thread(devices[0], functions)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\parallel_execute.py", line 97, in _execute_in_current_thread
+    yield function(device=device)
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\inference.py", line 1005, in _call_model
+    return _call_model_on_members(
+        self.model_caches,
+    ...<8 lines>...
+        task_type=task_type,
+    )
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\inference.py", line 1599, in _call_model_on_members
+    output = model(
+        X,
+    ...<4 lines>...
+        **kwargs,
+    )
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\tabpfn_v3_5.py", line 2433, in forward
+    x_BRiD, _ = block(
+                ~~~~~^
+        x_BRiD,
+        ^^^^^^^
+        num_train,
+        ^^^^^^^^^^
+        performance_options.save_peak_memory_factor,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\tabpfn_v3_5.py", line 1656, in forward
+    x_BRE = chunked_evaluate_maybe_inplace(
+        _attn_fn,
+    ...<4 lines>...
+        single_eval_pos=single_eval_pos,
+    )
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\shared\chunked_evaluate.py", line 70, in chunked_evaluate_maybe_inplace
+    x_chunk.add_(f(x_chunk, *args, **kwargs))
+                 ~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\tabpfn_v3_5.py", line 1650, in _attn_fn
+    out, _ = self.icl_attention(
+             ~~~~~~~~~~~~~~~~~~^
+        self.layernorm(x),
+        ^^^^^^^^^^^^^^^^^^
+        single_eval_pos=single_eval_pos,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\tabpfn_v3_5.py", line 1365, in forward
+    out_test = _batched_scaled_dot_product_attention(
+        q[:, N:],
+    ...<2 lines>...
+        softmax_scaling_layer=self.softmax_scaling_layer,
+    )
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\tabpfn_v3_5.py", line 1096, in _batched_scaled_dot_product_attention
+    return scaled_dot_product_attention(
+        q_BSHD,
+    ...<3 lines>...
+        quantized_kv=quantized_kv,
+    )
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\shared\scaled_dot_product_attention.py", line 73, in scaled_dot_product_attention
+    return _torch_sdpa(q_BSHD, k_BSJD, v_BSJD, _backends_override)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\architectures\shared\scaled_dot_product_attention.py", line 187, in _torch_sdpa
+    torch.nn.functional.scaled_dot_product_attention(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        q_BHSD[i * sub_batch : (i + 1) * sub_batch].contiguous(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **enable_gqa,
+        ^^^^^^^^^^^^^
+    )
+    ^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-15_tabpfn_digit_inputs\scripts\bench.py", line 76, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\GEM07\OneDrive\Desktop\s6e11-credit-card-fraud\experiments\2026-11-15_tabpfn_digit_inputs\scripts\bench.py", line 68, in main
+    torch.cuda.empty_cache()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\cuda\memory.py", line 224, in empty_cache
+    torch._C._cuda_emptyCache()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

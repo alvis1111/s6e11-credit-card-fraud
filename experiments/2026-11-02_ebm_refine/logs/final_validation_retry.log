@@ -1,0 +1,115 @@
+{
+  "selection": {
+    "variant": "long4",
+    "recipe": "replace",
+    "pilot_delta": 0.0001903234393401121,
+    "protocol_sha256": "ce2ac99072a300977c63e4c81393a28ac774fe3448ec9f25ea34e6f2bc641d97",
+    "confirmation_folds": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "models": [
+    {
+      "name": "baseline",
+      "auc": 0.9484752041616781,
+      "fold_0": 0.9470603511687692,
+      "fold_1": 0.9500243342045912,
+      "fold_2": 0.9529608850685413,
+      "fold_3": 0.9483630328743683,
+      "fold_4": 0.9440888029809756
+    },
+    {
+      "name": "refined_ebm",
+      "auc": 0.948495907438889,
+      "fold_0": 0.9473019522381639,
+      "fold_1": 0.9499162415658814,
+      "fold_2": 0.9530287272748651,
+      "fold_3": 0.9481548081965914,
+      "fold_4": 0.9442320160950026
+    },
+    {
+      "name": "candidate",
+      "auc": 0.9486079597224228,
+      "fold_0": 0.9472506746081093,
+      "fold_1": 0.950102082106333,
+      "fold_2": 0.953069449998877,
+      "fold_3": 0.9485442841073757,
+      "fold_4": 0.9442018608961216
+    }
+  ],
+  "delta_auc": 0.00013275556074476835,
+  "confirmation_delta": 0.00011931267200815387,
+  "fold_deltas": {
+    "0": 0.0001903234393401121,
+    "1": 7.774790174175372e-05,
+    "2": 0.00010856493033573056,
+    "3": 0.00018125123300738455,
+    "4": 0.000113057915145931
+  },
+  "improved_folds": 5,
+  "selected": true,
+  "public_score": null,
+  "current_public_best": 0.94866,
+  "baseline_public_score": 0.94866,
+  "paired_auc": {
+    "delta_auc": 0.00013275556074487938,
+    "standard_error": 2.5989535607121295e-05,
+    "interval_95": [
+      8.181607095492164e-05,
+      0.0001836950505348371
+    ],
+    "two_sided_p": 3.2551952139456343e-07,
+    "note": "Paired sample uncertainty only; does not include model selection or overlapping training-fold dependence."
+  },
+  "paired_auc_excluding_screening_fold": {
+    "delta_auc": 0.00011931267200804285,
+    "standard_error": 2.8526098911516162e-05,
+    "interval_95": [
+      6.340151814147117e-05,
+      0.00017522382587461453
+    ],
+    "two_sided_p": 2.8822038327494715e-05,
+    "note": "Paired sample uncertainty only; does not include model selection or overlapping training-fold dependence."
+  },
+  "saved_model_checks": [
+    {
+      "fold": 0,
+      "rows": 1000,
+      "max_abs_error": 0.0,
+      "model_sha256": "78090e11c192c8874091860487c72ca91d3d51676b43f6b2e8a176487c068cce"
+    },
+    {
+      "fold": 1,
+      "rows": 1000,
+      "max_abs_error": 0.0,
+      "model_sha256": "2fe2c7b991914093618abb47f02cdf48ed86f7a94055fc883b25eb7f86f8d615"
+    },
+    {
+      "fold": 2,
+      "rows": 1000,
+      "max_abs_error": 0.0,
+      "model_sha256": "66f8808c323008396b47daa8828c81f84e87eecf97af1e3a289ac02ec5709b19"
+    },
+    {
+      "fold": 3,
+      "rows": 1000,
+      "max_abs_error": 0.0,
+      "model_sha256": "a19c991cd1da6cc133b82db824a4391b808504289d743b05d71f4a9568ebf62d"
+    },
+    {
+      "fold": 4,
+      "rows": 1000,
+      "max_abs_error": 0.0,
+      "model_sha256": "02d540ffbaf59fbad9c0196c9f9bc91bb3d9aa0a633fbf89ce5ba3cc53ac5bb4"
+    }
+  ],
+  "submission": {
+    "rows": 299984,
+    "sha256": "fd111fe5aa0c02fa87ad0ebacdb916c6262074026ec8a5b49d05340f1d0a238a",
+    "min": 1.5577137842016208e-07,
+    "max": 0.9994642226383
+  }
+}

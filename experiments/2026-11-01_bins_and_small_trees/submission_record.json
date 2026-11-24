@@ -1,0 +1,13 @@
+{
+  "status": "candidate_not_submitted",
+  "public_score": null,
+  "baseline_public_score_recorded": 0.94793,
+  "baseline_oof_auc": 0.9477345919695497,
+  "candidate_oof_auc": 0.9481269120001568,
+  "delta_auc": 0.000392320030607074,
+  "improved_folds": 5,
+  "sha256": "9c9927326ba91d70334ded7a9872317b5c5f85d7c244b73fe4b8b50964c97b90",
+  "experiment_started_date": "2026-11-01",
+  "prepared_for_archival_date": "2026-11-02",
+  "timezone": "Asia/Shanghai"
+}

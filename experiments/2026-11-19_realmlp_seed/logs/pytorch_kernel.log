@@ -1,0 +1,90 @@
+[{"stream_name":"stderr","time":8.073540604,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.073600426,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.073607184,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.073612204,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.692822628,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.692848589,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.692859317,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.692862253,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":20.05833425,"data":"PyTorch  version: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":22.903376249,"data":"Train shape: (699960, 26)\n"}
+,{"stream_name":"stdout","time":22.903418986,"data":"Test shape : (299984, 25)\n"}
+,{"stream_name":"stdout","time":23.104935863,"data":"X      init shape: (699960, 24)\n"}
+,{"stream_name":"stdout","time":23.104985404,"data":"X_test init shape: (299984, 24) \n"}
+,{"stream_name":"stdout","time":23.104992968,"data":"\n"}
+,{"stream_name":"stdout","time":23.262225564,"data":"init len(cat_cols): 11\n"}
+,{"stream_name":"stdout","time":23.262265308,"data":"init len(num_cols): 13 \n"}
+,{"stream_name":"stdout","time":23.262268901,"data":"\n"}
+,{"stream_name":"stdout","time":26.068018475,"data":"len(new_cat_cols): 24\n"}
+,{"stream_name":"stdout","time":26.068059238,"data":"len(new_num_cols): 3 \n"}
+,{"stream_name":"stdout","time":26.068063582,"data":"\n"}
+,{"stream_name":"stdout","time":26.068083196,"data":"prep len(cat_cols): 35\n"}
+,{"stream_name":"stdout","time":26.068087113,"data":"prep len(num_cols): 16 \n"}
+,{"stream_name":"stdout","time":26.068090787,"data":"\n"}
+,{"stream_name":"stdout","time":26.068094202,"data":"X      prep shape: (699960, 51)\n"}
+,{"stream_name":"stdout","time":26.068097984,"data":"X_test prep shape: (299984, 51) \n"}
+,{"stream_name":"stdout","time":26.06810176,"data":"\n"}
+,{"stream_name":"stdout","time":26.068104966,"data":"CPU times: user 2.6 s, sys: 504 ms, total: 3.1 s\n"}
+,{"stream_name":"stdout","time":26.068108388,"data":"Wall time: 3.14 s\n"}
+,{"stream_name":"stdout","time":27.290937609,"data":"len(FEATURES): 52 \n"}
+,{"stream_name":"stdout","time":27.290986436,"data":"\n"}
+,{"stream_name":"stdout","time":27.290991494,"data":"################\n"}
+,{"stream_name":"stdout","time":27.290995159,"data":"### Fold 1/5 ...\n"}
+,{"stream_name":"stdout","time":27.290998549,"data":"################\n"}
+,{"stream_name":"stdout","time":86.857735307,"data":"  epoch 1/2  score = 0.94743  best = 0.94743  ls = 0.0200  drop = 0.0081 ✓\n"}
+,{"stream_name":"stdout","time":138.11853677,"data":"  epoch 2/2  score = 0.94969  best = 0.94969  ls = 0.0000  drop = 0.0011 ✓\n"}
+,{"stream_name":"stdout","time":138.118580957,"data":"  → best score: 0.94969  (epoch 2)\n"}
+,{"stream_name":"stdout","time":139.323997065,"data":"\n"}
+,{"stream_name":"stdout","time":139.324044752,"data":"Fold 1 | Score: 0.94969\n"}
+,{"stream_name":"stdout","time":139.324052865,"data":"\n"}
+,{"stream_name":"stdout","time":140.088696027,"data":"################\n"}
+,{"stream_name":"stdout","time":140.088758921,"data":"### Fold 2/5 ...\n"}
+,{"stream_name":"stdout","time":140.08876642,"data":"################\n"}
+,{"stream_name":"stdout","time":192.440830711,"data":"  epoch 1/2  score = 0.94914  best = 0.94914  ls = 0.0200  drop = 0.0081 ✓\n"}
+,{"stream_name":"stdout","time":243.265517705,"data":"  epoch 2/2  score = 0.95096  best = 0.95096  ls = 0.0000  drop = 0.0011 ✓\n"}
+,{"stream_name":"stdout","time":243.265550523,"data":"  → best score: 0.95096  (epoch 2)\n"}
+,{"stream_name":"stdout","time":244.462366494,"data":"\n"}
+,{"stream_name":"stdout","time":244.462415824,"data":"Fold 2 | Score: 0.95096\n"}
+,{"stream_name":"stdout","time":244.46242281,"data":"\n"}
+,{"stream_name":"stdout","time":245.177811905,"data":"################\n"}
+,{"stream_name":"stdout","time":245.177850795,"data":"### Fold 3/5 ...\n"}
+,{"stream_name":"stdout","time":245.177860693,"data":"################\n"}
+,{"stream_name":"stdout","time":297.156462251,"data":"  epoch 1/2  score = 0.95325  best = 0.95325  ls = 0.0200  drop = 0.0081 ✓\n"}
+,{"stream_name":"stdout","time":347.323330546,"data":"  epoch 2/2  score = 0.95523  best = 0.95523  ls = 0.0000  drop = 0.0011 ✓\n"}
+,{"stream_name":"stdout","time":347.323380559,"data":"  → best score: 0.95523  (epoch 2)\n"}
+,{"stream_name":"stdout","time":348.520434407,"data":"\n"}
+,{"stream_name":"stdout","time":348.520472776,"data":"Fold 3 | Score: 0.95523\n"}
+,{"stream_name":"stdout","time":348.520478553,"data":"\n"}
+,{"stream_name":"stdout","time":349.218347065,"data":"################\n"}
+,{"stream_name":"stdout","time":349.218381559,"data":"### Fold 4/5 ...\n"}
+,{"stream_name":"stdout","time":349.218391439,"data":"################\n"}
+,{"stream_name":"stdout","time":400.893548247,"data":"  epoch 1/2  score = 0.94854  best = 0.94854  ls = 0.0200  drop = 0.0081 ✓\n"}
+,{"stream_name":"stdout","time":451.270292948,"data":"  epoch 2/2  score = 0.95029  best = 0.95029  ls = 0.0000  drop = 0.0011 ✓\n"}
+,{"stream_name":"stdout","time":451.270354124,"data":"  → best score: 0.95029  (epoch 2)\n"}
+,{"stream_name":"stdout","time":452.498062555,"data":"\n"}
+,{"stream_name":"stdout","time":452.498104125,"data":"Fold 4 | Score: 0.95029\n"}
+,{"stream_name":"stdout","time":452.498109956,"data":"\n"}
+,{"stream_name":"stdout","time":453.205272674,"data":"################\n"}
+,{"stream_name":"stdout","time":453.205311996,"data":"### Fold 5/5 ...\n"}
+,{"stream_name":"stdout","time":453.205320615,"data":"################\n"}
+,{"stream_name":"stdout","time":505.089515571,"data":"  epoch 1/2  score = 0.94286  best = 0.94286  ls = 0.0200  drop = 0.0081 ✓\n"}
+,{"stream_name":"stdout","time":555.214348682,"data":"  epoch 2/2  score = 0.94464  best = 0.94464  ls = 0.0000  drop = 0.0011 ✓\n"}
+,{"stream_name":"stdout","time":555.214391077,"data":"  → best score: 0.94464  (epoch 2)\n"}
+,{"stream_name":"stdout","time":556.376775684,"data":"\n"}
+,{"stream_name":"stdout","time":556.376811205,"data":"Fold 5 | Score: 0.94464\n"}
+,{"stream_name":"stdout","time":556.376817454,"data":"\n"}
+,{"stream_name":"stdout","time":556.376821798,"data":"==========================\n"}
+,{"stream_name":"stdout","time":556.376826737,"data":"Overall OOF Score: \u001b[1m0.95004\u001b[0m\n"}
+,{"stream_name":"stdout","time":556.376831423,"data":"========================== \n"}
+,{"stream_name":"stdout","time":556.376835702,"data":"\n"}
+,{"stream_name":"stdout","time":556.37683976,"data":"CPU times: user 8min 43s, sys: 3.34 s, total: 8min 46s\n"}
+,{"stream_name":"stdout","time":556.376843955,"data":"Wall time: 8min 50s\n"}
+,{"stream_name":"stderr","time":564.713108806,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":564.713136478,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":564.882670942,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":564.88270065,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":565.722869529,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":565.801790129,"data":"[NbConvertApp] Writing 59297 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":568.318093514,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":568.958040389,"data":"[NbConvertApp] Writing 456984 bytes to __results__.html\n"}
+]

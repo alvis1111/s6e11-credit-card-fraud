@@ -1,0 +1,22 @@
+{
+  "confirmed_at": "2026-11-15T15:21:00+08:00",
+  "confirmed_by": "user submission report",
+  "kaggle_ref": null,
+  "current_best": {
+    "file": "submission_candidate_sriram095422_own_te095128_ranklogit05_test_only.csv",
+    "public_score": 0.95424,
+    "delta_vs_previous": 0.00002,
+    "sha256": "04152fd4352264e811618a9e05bf6fca3c54c82f9e1135e70ce76324fb183c04",
+    "archived_as": "submissions/submission_best_0.95424.csv"
+  },
+  "previous_best": {
+    "ref": 58373011,
+    "file": "submission_candidate_sriram_095422_test_only.csv",
+    "public_score": 0.95422,
+    "sha256": "89a8ac8b963b54465c57c0b34b7cbce58ecb8a93d3f19b9ce254eb889cd6f7c2",
+    "archived_as": "submissions/submission_best_0.95422.csv"
+  },
+  "matched_independent_oof": null,
+  "decision": "Accept the single pre-registered 5% probe as the new public best; do not sweep additional weights.",
+  "note": "Small public-leaderboard improvement; private-leaderboard direction is unknown."
+}

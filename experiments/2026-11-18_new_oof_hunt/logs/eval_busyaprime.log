@@ -1,0 +1,12 @@
+top 10 members by nested two-vector delta:
+  tabm                               own 0.937314 rho +0.8773 delta +0.000028033 4/5
+  slr_c003                           own 0.948528 rho +0.9690 delta +0.000014793 4/5
+  lgb_rawdig                         own 0.948354 rho +0.9688 delta +0.000001014 4/5
+  glm_ohk_g2_c001                    own 0.950051 rho +0.9818 delta -0.000000107 3/5
+  glm_ohk_g2_c0005                   own 0.950255 rho +0.9828 delta -0.000000763 2/5
+  glm_ohk_g2x_c0005                  own 0.950188 rho +0.9823 delta -0.000001228 2/5
+  rmlp_dl                            own 0.948565 rho +0.9592 delta -0.000001884 2/5
+  glm_ohk_c001                       own 0.950016 rho +0.9811 delta -0.000002017 3/5
+  glm_ohk_g2_c0005_s100              own 0.950301 rho +0.9815 delta -0.000002355 1/5
+  glm_ohk_g2_c0005_m2                own 0.950269 rho +0.9827 delta -0.000002486 2/5
+JOINT {"all52": {"pooled_delta": -0.0001043403395988074, "pooled_auc": 0.952525703731383, "base_pooled_auc": 0.9526642487071364, "folds_better": 1, "passed": false}, "diverse": {"pooled_delta": 2.249137222394282e-05, "pooled_auc": 0.9526565505763054, "folds_better": 4, "passed": false}}

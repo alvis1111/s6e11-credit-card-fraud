@@ -1,0 +1,65 @@
+{
+  "experiment": "2026-11-23_gpt2_hidden_feats_2fold",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4746,
+      "sha256": "c090708d7e4e691e7e073b39c83d066e7b35b39771c435d0b35396f35e8f96ca",
+      "role": "doc"
+    },
+    {
+      "path": "results/hidden_pca_f0.npy",
+      "bytes": 44797568,
+      "sha256": "9de796c303ea0add32d5396c9329e5d50dd3795beb0ff2f367010202bf971c6a",
+      "role": "data"
+    },
+    {
+      "path": "results/hidden_pca_f1.npy",
+      "bytes": 44797568,
+      "sha256": "a9ffc9ab3074ae5a87351699b5a6f1d2be11b66bc443020d526e34045ca3db23",
+      "role": "data"
+    },
+    {
+      "path": "results/screen.json",
+      "bytes": 3694,
+      "sha256": "ca1fcadbb4a51720c50e5303a0a8121f1b3f2f32ff075704d81208abc94c80ef",
+      "role": "result"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 4823,
+      "sha256": "ab5acd98e1055363aca5a9be7ca84454614f9d59e7661801e7093d7d85080dd7",
+      "role": "result"
+    },
+    {
+      "path": "runs/extract_hidden.log",
+      "bytes": 3755,
+      "sha256": "c58526b382df9b096832b91c70e91ebe84e0257da85428e4fc65c3b5c8c627d2",
+      "role": "other"
+    },
+    {
+      "path": "scripts/extract_hidden.py",
+      "bytes": 3427,
+      "sha256": "5f6833eb15d23c65d952e7dcc7dde915baa3558308627ff55f9e981b9eee7087",
+      "role": "script"
+    },
+    {
+      "path": "scripts/screen.py",
+      "bytes": 6416,
+      "sha256": "cbd3e48f964d5856afc93c7c1ff1353f2336aee711f62cca3d6d6ddf333265af",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 8,
+    "bytes": 89621997,
+    "by_role": {
+      "script": 2,
+      "data": 2,
+      "result": 2,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

@@ -1,0 +1,24 @@
+START long4 1 {"interactions": 10, "max_interaction_bins": 64, "learning_rate": 0.02, "early_stopping_rounds": 100, "min_samples_leaf": 20, "reg_lambda": 1.0, "n_jobs": 4, "random_state": 42, "max_bins": 1024, "outer_bags": 4, "max_rounds": 8000}
+Traceback (most recent call last):
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 326, in main
+    registry[rtype][name] -= 1
+    ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\GEM07\\Documents\\Codex\\2026-11-01\\https-www-kaggle-com-competitions-playground\\work\\ebm_refine\\tmp\\joblib\\joblib_memmapping_folder_52108_695c198f62274f1490819c47b640f2fa_0d9a34c235054f71affdfc951dbc47f5\\52108-1653186038480-140a6aa9fc8a464eb1ae126734598786.pkl'
+Traceback (most recent call last):
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 326, in main
+    registry[rtype][name] -= 1
+    ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\GEM07\\Documents\\Codex\\2026-11-01\\https-www-kaggle-com-competitions-playground\\work\\ebm_refine\\tmp\\joblib\\joblib_memmapping_folder_52108_695c198f62274f1490819c47b640f2fa_0d9a34c235054f71affdfc951dbc47f5\\52108-1653186038480-6e6d827116d44e61bc23aab160c0a6e1.pkl'
+RESULT {"variant": "long4", "fold": 1, "seconds": 386.2292618751526, "auc": 0.9499162415658814, "baseline_auc": 0.9500243342045912, "replacement_auc": 0.950102082106333, "half_replacement_auc": 0.9500703142801237, "best_iteration": [[139483, 159792, 192000, 152224], [2656, 2987, 1992, 2183]], "model_sha256": "2fe2c7b991914093618abb47f02cdf48ed86f7a94055fc883b25eb7f86f8d615"}
+START long4 3 {"interactions": 10, "max_interaction_bins": 64, "learning_rate": 0.02, "early_stopping_rounds": 100, "min_samples_leaf": 20, "reg_lambda": 1.0, "n_jobs": 4, "random_state": 42, "max_bins": 1024, "outer_bags": 4, "max_rounds": 8000}
+Traceback (most recent call last):
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 326, in main
+    registry[rtype][name] -= 1
+    ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\GEM07\\Documents\\Codex\\2026-11-01\\https-www-kaggle-com-competitions-playground\\work\\ebm_refine\\tmp\\joblib\\joblib_memmapping_folder_52108_695c198f62274f1490819c47b640f2fa_b7c7eeb641df4178bb5c6c625eb9de8c\\52108-1653186038480-2631ff6c83a74d8ca0e4b3a4e1222b0a.pkl'
+Traceback (most recent call last):
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 326, in main
+    registry[rtype][name] -= 1
+    ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\GEM07\\Documents\\Codex\\2026-11-01\\https-www-kaggle-com-competitions-playground\\work\\ebm_refine\\tmp\\joblib\\joblib_memmapping_folder_52108_695c198f62274f1490819c47b640f2fa_b7c7eeb641df4178bb5c6c625eb9de8c\\52108-1653186038480-922f94ad151549a4a0e7d3447982184c.pkl'
+RESULT {"variant": "long4", "fold": 3, "seconds": 324.8176131248474, "auc": 0.9481548081965914, "baseline_auc": 0.9483630328743683, "replacement_auc": 0.9485442841073757, "half_replacement_auc": 0.94846471850431, "best_iteration": [[155306, 168847, 179325, 192000], [4872, 2846, 5045, 3338]], "model_sha256": "a19c991cd1da6cc133b82db824a4391b808504289d743b05d71f4a9568ebf62d"}

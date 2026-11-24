@@ -1,0 +1,203 @@
+{
+  "experiment": "2026-11-20_tabr_retrieval",
+  "files": [
+    {
+      "path": "data/kernel_out/pred_f0_off.npz",
+      "bytes": 696653,
+      "sha256": "b5c028e52119ca3b700d791b87bc9816bc6d4ba476436c4bddcc4036b4597221",
+      "role": "data"
+    },
+    {
+      "path": "data/kernel_out/pred_f0_on.npz",
+      "bytes": 697742,
+      "sha256": "73e5613571595a6d4256cab3b0a028204b1f89f7b9aff0cbb3e4c4026dd6455c",
+      "role": "data"
+    },
+    {
+      "path": "data/kernel_out/pred_f1_off.npz",
+      "bytes": 696886,
+      "sha256": "ab830e35048a9e0fddc722c36822bd1268831640df52f444ac10f9332247f4f4",
+      "role": "data"
+    },
+    {
+      "path": "data/kernel_out/pred_f1_on.npz",
+      "bytes": 695358,
+      "sha256": "e94298e2068b95c53b994d45d83661e8c8eea86c218aafe50e7e3f963ba1936e",
+      "role": "data"
+    },
+    {
+      "path": "data/kernel_out/results.json",
+      "bytes": 735,
+      "sha256": "37ed3487abf1f2056f77bf31c10a4e07a19a830d0e65531ce4d9ef7b6606ef52",
+      "role": "doc"
+    },
+    {
+      "path": "kaggle_kernel/kernel-metadata.json",
+      "bytes": 322,
+      "sha256": "f31ddbb6d3f7f76ff23a5ce81e0209fdecd3da2e0f2c53db8daa8239b2f26645",
+      "role": "doc"
+    },
+    {
+      "path": "kaggle_kernel/tabr_screen.py",
+      "bytes": 10431,
+      "sha256": "ab8fd6e6988081d178e4de1d10ea848a7797c4e0ee5185b387ef6b7087fbb780",
+      "role": "script"
+    },
+    {
+      "path": "logs/kernel.log",
+      "bytes": 5009,
+      "sha256": "4eaa822a080cfc316ea815c260e219603d9ee98c1fff9e0e21cddb9b4bb9a0bf",
+      "role": "other"
+    },
+    {
+      "path": "logs/kernel_run.log",
+      "bytes": 8975,
+      "sha256": "fbe00a41bb79a22f3760e79924643a11f5cd7587e92d43cb2b461f0a711e15dd",
+      "role": "other"
+    },
+    {
+      "path": "logs/two_fold_gate.log",
+      "bytes": 773,
+      "sha256": "164977bf8b8388d0941a62289c3b03508982d58c217d5a57f016a9515d6b5370",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4535,
+      "sha256": "5daaf048f627e1e904fa6e58af3675dc237e7e198f675f8ddb6029acba4995bf",
+      "role": "doc"
+    },
+    {
+      "path": "results/two_fold_gate.json",
+      "bytes": 1010,
+      "sha256": "a77e55a94445f6a6aec383deb4cd8835bc6cb1d62e7d3140fa111fe2f462e7d7",
+      "role": "result"
+    },
+    {
+      "path": "scripts/tabr_screen.py",
+      "bytes": 10042,
+      "sha256": "26e38b7027055e92259bf518c0651c15f7f0c025d2c6333849067dbc64ac275c",
+      "role": "script"
+    },
+    {
+      "path": "scripts/tabr_screen_v2.py",
+      "bytes": 10431,
+      "sha256": "ab8fd6e6988081d178e4de1d10ea848a7797c4e0ee5185b387ef6b7087fbb780",
+      "role": "script"
+    },
+    {
+      "path": "scripts/two_fold_gate.py",
+      "bytes": 2723,
+      "sha256": "5fd04d897230ac170f496e2fc1b556f8830fa035fd42bc5eb2ded1421be6ca57",
+      "role": "script"
+    },
+    {
+      "path": "smoke/150k_v1/pred_f0_off.npz",
+      "bytes": 146057,
+      "sha256": "984a5aa8e1d71af84ea73e1f8d32d5ea6d231da0c0fe49e19e0e2c5b99fe162e",
+      "role": "data"
+    },
+    {
+      "path": "smoke/150k_v1/pred_f0_on.npz",
+      "bytes": 147152,
+      "sha256": "58500ba2b5474c5518046b0c2ae68bef75faeb03355018fadc385d2286b0e11b",
+      "role": "data"
+    },
+    {
+      "path": "smoke/150k_v1/results.json",
+      "bytes": 466,
+      "sha256": "64674badf1b6cd166d4588e926a091aa464cc347221f7c80366802e920a760bf",
+      "role": "doc"
+    },
+    {
+      "path": "smoke/150k_v1.log",
+      "bytes": 1174,
+      "sha256": "03fd035c5e5c18811f953d44cbbe1d4da6c0487ce36a2483bcb017c026afaa05",
+      "role": "other"
+    },
+    {
+      "path": "smoke/150k_v2/pred_f0_off.npz",
+      "bytes": 146057,
+      "sha256": "984a5aa8e1d71af84ea73e1f8d32d5ea6d231da0c0fe49e19e0e2c5b99fe162e",
+      "role": "data"
+    },
+    {
+      "path": "smoke/150k_v2/pred_f0_on.npz",
+      "bytes": 146280,
+      "sha256": "f479bfe04ca99a09ad8def531940ea2de9a2306ff24d7c9933187d37daac77aa",
+      "role": "data"
+    },
+    {
+      "path": "smoke/150k_v2/results.json",
+      "bytes": 496,
+      "sha256": "ff373f00d87004d55fae210f27ac9153e1e5aaf88a51810c576d97ee205f1b95",
+      "role": "doc"
+    },
+    {
+      "path": "smoke/30k/pred_f0_off.npz",
+      "bytes": 27419,
+      "sha256": "856a2fb79a8566c97e60d9ff0ab8d359223e8ecea893ad34648f0d79f8a9545d",
+      "role": "data"
+    },
+    {
+      "path": "smoke/30k/pred_f0_on.npz",
+      "bytes": 27781,
+      "sha256": "d5f8543b2c8e4dcb4b36ba1294b1697fc007b5692f3a6a9b8b4916fcc7b6f297",
+      "role": "data"
+    },
+    {
+      "path": "smoke/30k/results.json",
+      "bytes": 462,
+      "sha256": "0c4a3b3c62026a5ac6c2a9be015773bf8d913186c30ebae470f6501ad50dc744",
+      "role": "doc"
+    },
+    {
+      "path": "smoke/leak_excl/pred_f0_on.npz",
+      "bytes": 147543,
+      "sha256": "f032bd2ae0464e8011d53d8f94964e968ff2cd102fdf40e80fef8edcc5d68f54",
+      "role": "data"
+    },
+    {
+      "path": "smoke/leak_excl/results.json",
+      "bytes": 329,
+      "sha256": "e597b0fdc760e03d3bdb200be7bb771d342d3bf4d1af22e28baa1e2957784bb5",
+      "role": "doc"
+    },
+    {
+      "path": "smoke/leak_excl.log",
+      "bytes": 596,
+      "sha256": "7953765edabea5a3401b90c5c63984c3280337df557e0c915f78e6d36a0ad4c4",
+      "role": "other"
+    },
+    {
+      "path": "smoke/leak_no_excl/pred_f0_on.npz",
+      "bytes": 147334,
+      "sha256": "dd36a80af68211ca256bc837c47cd83a4e5bb9ec907e72f5be842a2b8b14fbfd",
+      "role": "data"
+    },
+    {
+      "path": "smoke/leak_no_excl/results.json",
+      "bytes": 330,
+      "sha256": "201f31f63e4b773bd19aea395b7332816339d7e4d3121b6a7d6e387ec2e9667c",
+      "role": "doc"
+    },
+    {
+      "path": "smoke/leak_no_excl.log",
+      "bytes": 596,
+      "sha256": "a1b0f7071d1c960a5b3f168175c6dcf4d7dd6287fa313dc39270111c87aa6d10",
+      "role": "other"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 31,
+    "bytes": 3781697,
+    "by_role": {
+      "script": 4,
+      "data": 12,
+      "result": 1,
+      "doc": 8,
+      "other": 6
+    }
+  }
+}

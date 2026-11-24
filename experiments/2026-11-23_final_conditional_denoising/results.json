@@ -1,0 +1,135 @@
+{
+  "primary_ref": 58705235,
+  "primary_global_auc": 0.9527723622444482,
+  "rows": 699960,
+  "folds": [
+    {
+      "fold": 0,
+      "calibration_fold": 1,
+      "n_fit": 419976,
+      "n_fraud_fit": 7014,
+      "n_val": 139992,
+      "primary": 0.9518069202015349,
+      "denoiser": {
+        "weight": 0.0,
+        "member_auc": 0.8150253962751944,
+        "blend_auc": 0.9518069202015349,
+        "delta": 0.0
+      },
+      "placebo": {
+        "weight": 0.005,
+        "member_auc": 0.35823250211878477,
+        "blend_auc": 0.9517764632289798,
+        "delta": -3.0456972555104045e-05
+      }
+    },
+    {
+      "fold": 1,
+      "calibration_fold": 2,
+      "n_fit": 419976,
+      "n_fraud_fit": 7013,
+      "n_val": 139992,
+      "primary": 0.9527594340469789,
+      "denoiser": {
+        "weight": 0.005,
+        "member_auc": 0.8309987844332133,
+        "blend_auc": 0.9527529431443037,
+        "delta": -6.490902675237997e-06
+      },
+      "placebo": {
+        "weight": 0.0,
+        "member_auc": 0.3613309155647844,
+        "blend_auc": 0.9527594340469789,
+        "delta": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "calibration_fold": 3,
+      "n_fit": 419976,
+      "n_fraud_fit": 7013,
+      "n_val": 139992,
+      "primary": 0.9577303189461165,
+      "denoiser": {
+        "weight": 0.0,
+        "member_auc": 0.821228832464153,
+        "blend_auc": 0.9577303189461165,
+        "delta": 0.0
+      },
+      "placebo": {
+        "weight": 0.0,
+        "member_auc": 0.32516575447474877,
+        "blend_auc": 0.9577303189461165,
+        "delta": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "calibration_fold": 4,
+      "n_fit": 419976,
+      "n_fraud_fit": 7013,
+      "n_val": 139992,
+      "primary": 0.9528412523568127,
+      "denoiser": {
+        "weight": 0.0,
+        "member_auc": 0.8436750621557529,
+        "blend_auc": 0.9528412523568127,
+        "delta": 0.0
+      },
+      "placebo": {
+        "weight": 0.0,
+        "member_auc": 0.3112717085272614,
+        "blend_auc": 0.9528412523568127,
+        "delta": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "calibration_fold": 0,
+      "n_fit": 419976,
+      "n_fraud_fit": 7014,
+      "n_val": 139992,
+      "primary": 0.9487094339245559,
+      "denoiser": {
+        "weight": 0.0,
+        "member_auc": 0.8092437566433877,
+        "blend_auc": 0.9487094339245559,
+        "delta": 0.0
+      },
+      "placebo": {
+        "weight": 0.0,
+        "member_auc": 0.34236451659093986,
+        "blend_auc": 0.9487094339245559,
+        "delta": 0.0
+      }
+    }
+  ],
+  "auc": {
+    "primary": 0.9527695526187346,
+    "denoiser": 0.952768254329026,
+    "placebo": 0.9527634632733224
+  },
+  "delta": -1.2982897086288858e-06,
+  "wins": 0,
+  "passed": false,
+  "placebo_delta": -6.089345412241265e-06,
+  "gate": "pooled within-fold rank AUC gain >= 0.00005, >=4/5 improving folds and above matched shuffled-label arm",
+  "protocol": "3 fit folds, 1 disjoint preblend calibration fold, 1 held out; rotated over 5; cached existing OOF baseline. CPU, one seed, no test scores used in selection.",
+  "steps_per_arm": 1200,
+  "noise_variances": [
+    0.15,
+    0.5,
+    0.85
+  ],
+  "weight_grid": [
+    0.0,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "implementation": "conditional Gaussian denoising of numeric rank-normal scores and standardized one-hot categories; column-balanced squared loss, not a full multinomial diffusion model",
+  "limitation": "Previously reused development folds. An estimate of incremental ranking value, not an observed private leaderboard score.",
+  "seconds": 137.4
+}

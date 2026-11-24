@@ -1,0 +1,22 @@
+{
+  "experiment": "2026-11-15_categorical_key_leak_probe",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1917,
+      "sha256": "efef37d41206a08993c65358368d58755f436420249b0415e6929e8611cc20b4",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 1917,
+    "by_role": {
+      "script": 0,
+      "data": 0,
+      "result": 0,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

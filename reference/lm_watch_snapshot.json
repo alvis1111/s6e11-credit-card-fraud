@@ -1,0 +1,104 @@
+{
+  "datasets": {
+    "goodpjw2008/s6e11-compact-lm-seed7": {
+      "README.md": {
+        "size": 1661,
+        "created": "2026-11-12 08:04:23.899000"
+      },
+      "lm7_oof_5fold.npy": {
+        "size": 5599808,
+        "created": "2026-11-12 08:04:24.305000"
+      },
+      "lm7_oof_f0.npy": {
+        "size": 11199488,
+        "created": "2026-11-12 08:04:24.064000"
+      },
+      "lm7_test_5fold.npy": {
+        "size": 2400000,
+        "created": "2026-11-12 08:04:23.930000"
+      },
+      "lm7_test_f0.npy": {
+        "size": 9599616,
+        "created": "2026-11-12 08:04:24.113000"
+      },
+      "megalm_oof_sha181c.npy": {
+        "size": 2799968,
+        "created": "2026-11-12 08:04:23.937000"
+      },
+      "megalm_test_sha3168.npy": {
+        "size": 1200064,
+        "created": "2026-11-12 08:04:23.902000"
+      },
+      "megalm_test_v_nov08.npy": {
+        "size": 1200064,
+        "created": "2026-11-12 08:04:23.902000"
+      }
+    },
+    "goodpjw2008/s6e11-target-first-gpt2-seed-2026": {
+      "README.md": {
+        "size": 1559,
+        "created": "2026-11-14 18:23:24.526000"
+      },
+      "gpt2_s2026_oof_5fold.npy": {
+        "size": 5599808,
+        "created": "2026-11-14 18:23:24.620000"
+      },
+      "gpt2_s2026_test_5fold.npy": {
+        "size": 2400000,
+        "created": "2026-11-14 18:23:24.583000"
+      },
+      "gpt2_s2026_test_f0.npy": {
+        "size": 2400000,
+        "created": "2026-11-14 18:23:24.615000"
+      }
+    },
+    "megayak/s6e11-target-first-lm": {
+      "README.md": {
+        "size": 804,
+        "created": "2026-11-23 04:31:07.811000"
+      },
+      "lm_member.py": {
+        "size": 24618,
+        "created": "2026-11-23 04:31:07.588000"
+      },
+      "lm_oof.npy": {
+        "size": 2799968,
+        "created": "2026-11-23 04:31:07.669000"
+      },
+      "lm_oof_medium_fold0.npy": {
+        "size": 2799968,
+        "created": "2026-11-23 04:31:07.734000"
+      },
+      "lm_test.npy": {
+        "size": 1200064,
+        "created": "2026-11-23 04:31:07.677000"
+      },
+      "lm_test_fold0.npy": {
+        "size": 1200064,
+        "created": "2026-11-23 04:31:07.733000"
+      },
+      "lm_test_medium_fold0.npy": {
+        "size": 1200064,
+        "created": "2026-11-23 04:31:07.654000"
+      }
+    }
+  },
+  "last_updated": {
+    "megayak/s6e11-target-first-lm": "2026-11-23 04:31:05.980000",
+    "goodpjw2008/s6e11-compact-lm-seed7": "2026-11-12 08:04:21.997000"
+  },
+  "kernels": {
+    "goodpjw2008/s6e11-board-model-realmlp-lb-0-95569": {
+      "title": "S6E11 | Board Model + RealMLP | LB 0.95569",
+      "lastRun": "2026-11-24 03:06:07.297000"
+    },
+    "goodpjw2008/s6e11-lm-ladder-ladder-meets-stack-lb-0-95432": {
+      "title": "S6E11 LM Ladder | Ladder Meets Stack | LB 0.95432",
+      "lastRun": "2026-11-17 06:40:30.427000"
+    },
+    "goodpjw2008/s6e11-part-12-wide-stack-2nd-lm-lb-0-95298": {
+      "title": "S6E11 Part 12 | Wide Stack + 2nd LM | LB 0.95298",
+      "lastRun": "2026-11-08 00:06:34.660000"
+    }
+  }
+}

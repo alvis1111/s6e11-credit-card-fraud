@@ -1,0 +1,88 @@
+{
+  "experiment": "2026-11-06_public_residual_blend",
+  "files": [
+    {
+      "path": "data/public/gb_bag5_full.npy",
+      "bytes": 1200064,
+      "sha256": "7d54e5f17e0707d88fec1a2cccb05885978ae6cc2a595c5f4575c7b7d45a9bb8",
+      "role": "data"
+    },
+    {
+      "path": "data/public/gb_bag5_oof.npy",
+      "bytes": 2799968,
+      "sha256": "4b4bc47571ee389a54a7e70d6ac2d716207c329a1ca619a37e577de1f30aea40",
+      "role": "data"
+    },
+    {
+      "path": "data/public/gbn_bag5_w128_full.npy",
+      "bytes": 2400000,
+      "sha256": "790c03ab3e2108ef62a8511f46aba3747f2d22fe0352a31fae965cdbb42429a4",
+      "role": "data"
+    },
+    {
+      "path": "data/public/gbn_bag5_w128_oof.npy",
+      "bytes": 5599808,
+      "sha256": "c6c4e3a17df3dec93ac42fc73e409529c6e52f13087e128471e75d6f1a5bcdac",
+      "role": "data"
+    },
+    {
+      "path": "data/public/gbn_bag5_w512_full.npy",
+      "bytes": 2400000,
+      "sha256": "7537ae6d98c0ee866868feaaf244340fe3c71dd333550781eec547fce5c805f4",
+      "role": "data"
+    },
+    {
+      "path": "data/public/gbn_bag5_w512_oof.npy",
+      "bytes": 5599808,
+      "sha256": "f2cb9a4121f635f19c892fce9230848bfd9e599ee87a7fce0f9db2ba42dbb123",
+      "role": "data"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3050,
+      "sha256": "fabf2d6b631c8bc85fc359a9ae212e46f41f91a74a704e11d60d10c23409c87d",
+      "role": "doc"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 12963,
+      "sha256": "dc9adacd8095eef69b842a622b172c5146486b2c5ef3f8d1030445ebf2f777af",
+      "role": "result"
+    },
+    {
+      "path": "results/predictions.npz",
+      "bytes": 25545843,
+      "sha256": "403139bf96271feca6687dbdb6da4f3dc40908eabb0a662688673dd85571d0c6",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_public_gb_bag5_rank10_oof_0.951646.csv",
+      "bytes": 8180478,
+      "sha256": "8d6486e9a5204ebd95da5f5004c7aedbb435ee182dbe4dfec4f4dc926f8cde9a",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 9201,
+      "sha256": "b6a3956ada61f7fffd5f6029b3b082e3e953630feacc4c1b8e91c98daef83128",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 505,
+      "sha256": "ee8b49d8631932aa50d484e8838ce2a27a1ba08cc8c09ad8edbb403fe35481fc",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "bytes": 53751688,
+    "by_role": {
+      "script": 1,
+      "data": 8,
+      "result": 1,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

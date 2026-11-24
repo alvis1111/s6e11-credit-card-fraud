@@ -1,0 +1,148 @@
+{
+  "experiment": "2026-11-15_deep_eda_artifacts_review",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5611,
+      "sha256": "ae63ff80ecdb90220344362e5652d96c3eef59ea80f133bec4bbb05ab0d9f0fc",
+      "role": "doc"
+    },
+    {
+      "path": "results/balance_echo_audit.json",
+      "bytes": 2924,
+      "sha256": "4a6b796cf852df37bfe1dd3627f7657077bd66d7a32463e3643ea9363033522a",
+      "role": "result"
+    },
+    {
+      "path": "results/balance_echo_controls.csv",
+      "bytes": 599,
+      "sha256": "071514218d6eb232c45ee8a877e777bac9079c7aa0d837c4a6c57c6a715964f2",
+      "role": "data"
+    },
+    {
+      "path": "results/balance_echo_halves.csv",
+      "bytes": 297,
+      "sha256": "dcae8534a117a23359d0f68874cf8c261dbb6429159424880f558a119b532e01",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_single_control.npz",
+      "bytes": 2334869,
+      "sha256": "711f7e261d980c06032a24123257d60a5aa749ee19f8de06c2cf9826404f68c1",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_transaction_profiles_stacked.npz",
+      "bytes": 2334714,
+      "sha256": "42157f4cac0ebc16d0bb6ed6b923f595a27571cf5d3c60d79268043b39c916f5",
+      "role": "data"
+    },
+    {
+      "path": "results/profile_feature_spec.json",
+      "bytes": 850,
+      "sha256": "17e0d1bb45776b6fee201df7b9ec74c056b86bab2ffaff2f1d4a68ec9da085a7",
+      "role": "result"
+    },
+    {
+      "path": "results/transaction_profiles_screening.json",
+      "bytes": 1208,
+      "sha256": "2c93cbe6b31f32f83ce3dc996a5fed92e3f184867251be5c85aee422470cac1c",
+      "role": "result"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner0_seed0.json",
+      "bytes": 1511,
+      "sha256": "c6aad6b86d6f998eed6e160b8045dfc0099fd587ad816d9149b8ccc56babfdec",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner0_seed0.npz",
+      "bytes": 2552192,
+      "sha256": "36ced886db7171f56b0404fc692e1311744964a8d597ee8df5907049bd0dfbaf",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner1_seed0.json",
+      "bytes": 1510,
+      "sha256": "40fa8566ab98b61b7c499cd2cb560a4b77b7a480e3454d51fe6f5667d4f9862b",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner1_seed0.npz",
+      "bytes": 2552681,
+      "sha256": "02df16ad5a8f5686f82efa886edd055a7373024f830ed14cb462d2bfbb5607f3",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner2_seed0.json",
+      "bytes": 1512,
+      "sha256": "8792094d73a60c9db540e91a886f8438d3e97476ca555cd6c73aff7e7cb9b123",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner2_seed0.npz",
+      "bytes": 2552179,
+      "sha256": "2e5f9eb3623ebec49024b789cd77b0ea187f4e0935428df444b9ab63b799beaf",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner3_seed0.json",
+      "bytes": 1509,
+      "sha256": "7b57032c6a2b69316d5ada20570a4cf5e363c3ba53f99f07fef3dfd1bd6f4120",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_transaction_profiles_inner3_seed0.npz",
+      "bytes": 2554112,
+      "sha256": "8932753cb53a42ff03806ad6b6c8a2706fa102d6919390351586efe281a08981",
+      "role": "data"
+    },
+    {
+      "path": "scripts/audit_balance_echo.py",
+      "bytes": 4210,
+      "sha256": "de18f2a53f07f06f4cd1ef88433205231767fb7b5a88e7b1a61b866fa8ae0db8",
+      "role": "script"
+    },
+    {
+      "path": "scripts/evaluate_transaction_profiles.py",
+      "bytes": 9177,
+      "sha256": "c818319e059b4433ca526148105ebcd09d8de2d51423c872f6a6d3f9ed2b96a1",
+      "role": "script"
+    },
+    {
+      "path": "scripts/extract_notebook.py",
+      "bytes": 842,
+      "sha256": "fe6297fb836fae72b1622d136bd39b10e7a92c2cb3eeb4c186166db1e8d94a9a",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_transaction_profiles.py",
+      "bytes": 8172,
+      "sha256": "8e0fd5fb7ace398edd330df81866291ced20db02ab7d20ca6d25e664f1563c1c",
+      "role": "script"
+    },
+    {
+      "path": "source/notebook_extracted.txt",
+      "bytes": 208104,
+      "sha256": "19c805774fb49d6f8c3a08fef63c339a2cbac02f6c0dd8af3a06f6e379a6c394",
+      "role": "doc"
+    },
+    {
+      "path": "source/s6e11-deep-eda-artifacts-xgb-oof-0-950285.ipynb",
+      "bytes": 250969,
+      "sha256": "5677adcbd8ce99a2c66827d007d66640dcb69ff77e394b7ab16b0f566755368b",
+      "role": "other"
+    }
+  ],
+  "totals": {
+    "files": 22,
+    "bytes": 15379752,
+    "by_role": {
+      "script": 4,
+      "data": 8,
+      "result": 3,
+      "doc": 6,
+      "other": 1
+    }
+  }
+}

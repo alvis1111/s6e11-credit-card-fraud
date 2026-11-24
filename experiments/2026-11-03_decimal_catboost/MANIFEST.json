@@ -1,0 +1,148 @@
+{
+  "experiment": "2026-11-03_decimal_catboost",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1555,
+      "sha256": "6ceac7c2b6cfd08ed6b1e37f73809e2f33008341132ef75a4dc3816a207016af",
+      "role": "doc"
+    },
+    {
+      "path": "results/decimal_cat_stacking_increment.json",
+      "bytes": 1010,
+      "sha256": "12611c7e82dfff182266c7bc0d05bc2324dab3b5155636d77656bd55ba2341db",
+      "role": "result"
+    },
+    {
+      "path": "results/outer0_decimal_cat_stacked.npz",
+      "bytes": 2334829,
+      "sha256": "3f0e5766a9cda6f39a30b37235ffe9af62e1731463bf314e1a256301bc6f5cb2",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_decimal_cat_stacked.npz",
+      "bytes": 2335219,
+      "sha256": "2f6dd6f8fc2b3b2d1010a9d69ec53f57b50febdb4e0064bd890a2eece2e2c2dd",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner0.json",
+      "bytes": 765,
+      "sha256": "02c63c46f69509a62553a25ab1c9ee6d00b224577d5eafd20cb6784d4f449f65",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner0.npz",
+      "bytes": 2553145,
+      "sha256": "e3e6990c42e55652b07a549a66509797a1711f65b26e8192c3c8bfc2a3182328",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner1.json",
+      "bytes": 765,
+      "sha256": "5c8c59f28c9c18efb226154b1d1955dbe63b41fd300731cdd91e2e5b123a6d94",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner1.npz",
+      "bytes": 2552899,
+      "sha256": "a114bf0486096a3c6d0083e48a5c633ec804fc425b77ab2ea990145d805aa615",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner2.json",
+      "bytes": 765,
+      "sha256": "bec28b74b34de7b8a5e23a87badf6b1fee100e383fbb7c8dde0d70a84c85c09e",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner2.npz",
+      "bytes": 2552411,
+      "sha256": "44e5f299e280fe97f7ab91d7f3f9ced4df91df1bb829a4f74d1bb51fab0d23cb",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner3.json",
+      "bytes": 765,
+      "sha256": "e0c1135ebcfce40ab7d2aeb15e4204372f1cd93e407f1042279a220f401f84b3",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_cat_inner3.npz",
+      "bytes": 2553320,
+      "sha256": "0acbd6b15e4349eaf5f718a551bd60a0589f7eda1a137894ef5ffb61418320ec",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner0.json",
+      "bytes": 765,
+      "sha256": "1b997d4fb7dbc07ac7b31acab6412c69b1833edde8a5243da5df2aa9bd1666bc",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner0.npz",
+      "bytes": 2554220,
+      "sha256": "3b1605f8a773b3242e3d26405c19afdea5e885b2648e9efa787e3c72200f895d",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner1.json",
+      "bytes": 765,
+      "sha256": "47bf1d7263ee8ca4d0fa37e79bd9a6bb89ffd88d1bea7baad102b3f92b3df92d",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner1.npz",
+      "bytes": 2553760,
+      "sha256": "8e436d3681f630fa634dae2d4ac56c1f5570dab7d7773de101db78fbca3e31b6",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner2.json",
+      "bytes": 766,
+      "sha256": "662d29e7f9f0bdfabcf53cceb79b3512f0d655e57cf1a327f2ce74318e20b2f4",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner2.npz",
+      "bytes": 2553199,
+      "sha256": "240b8f7140134ecc66a5b4888f1aedb659724e9b60aae83721d659050a349f56",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner3.json",
+      "bytes": 764,
+      "sha256": "25e334ed689e1922ef929048393d208bd3c7da9a67f1480b7bbc16eb67647995",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_cat_inner3.npz",
+      "bytes": 2553465,
+      "sha256": "69f28cc505bbc93d9b518ddb4c5f84796ead3f7afc92b5f19dbf77ff6469face",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate_stacking.py",
+      "bytes": 7067,
+      "sha256": "3157cd4ca772ac7f79ff8ea4508ea2febc263a5a1245a433003d9b60cb786be0",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_catboost.py",
+      "bytes": 4332,
+      "sha256": "c866d1d157b6ace00fc2ef1f7bf36af6f48c64f108635108e0a97de2fb240484",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 22,
+    "bytes": 25116551,
+    "by_role": {
+      "script": 2,
+      "data": 10,
+      "result": 1,
+      "doc": 9,
+      "other": 0
+    }
+  }
+}

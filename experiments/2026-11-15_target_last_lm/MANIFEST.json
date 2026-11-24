@@ -1,0 +1,106 @@
+{
+  "experiment": "2026-11-15_target_last_lm",
+  "files": [
+    {
+      "path": "ckpt/target_last_fold0_ep1.pt",
+      "bytes": 345526683,
+      "sha256": "6903d2e915a6c06281409619532d733030591d8e777f414928d7d17d48b937f1",
+      "role": "data"
+    },
+    {
+      "path": "ckpt/target_last_fold0_ep2.pt",
+      "bytes": 345526683,
+      "sha256": "b6352c455c83ce0476a563dc6602dc540dd15a12513b400b57fb7ffa07ed94a9",
+      "role": "data"
+    },
+    {
+      "path": "ckpt/target_last_fold1_ep1.pt",
+      "bytes": 345526683,
+      "sha256": "d25ab1a7e1d20340fc74a8faee23e4fa6ff07a5afce94dcd6bf8fb088511a1de",
+      "role": "data"
+    },
+    {
+      "path": "ckpt/target_last_fold1_ep2.pt",
+      "bytes": 345526683,
+      "sha256": "aef0f8b33321fb435121de10a59a0cdccefef9a4dea823cfc1539831bdb39b1e",
+      "role": "data"
+    },
+    {
+      "path": "logs/train.log",
+      "bytes": 2061,
+      "sha256": "f963d120867f0bd381a9047cc9a5830bbf0328ee7c6c4b5f47c612194c941f81",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4945,
+      "sha256": "cd479d119cad18f7f82e4c8c1b8454c8bc9707acdb5d004153aa0dbc3f239b53",
+      "role": "doc"
+    },
+    {
+      "path": "results/check.json",
+      "bytes": 214,
+      "sha256": "7649c0c95c63a7099137e8c2551aea7876ebcd38fefc8a3906d864ac54e667a1",
+      "role": "result"
+    },
+    {
+      "path": "results/oof_fold0.npy",
+      "bytes": 560096,
+      "sha256": "e27c41302397e29ce4e4c4ffdcced31a28b81236a583d81889eef4fcb25399e6",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_fold1.npy",
+      "bytes": 560096,
+      "sha256": "5bf64ddf20f329b5b65c23a686913f2266a4ee98ed658e74c0ae7d24eeeef48d",
+      "role": "data"
+    },
+    {
+      "path": "results/target_last_two_folds.npz",
+      "bytes": 2181614,
+      "sha256": "d853c15cd114f535973ec28e74fc97830d76f5e6cac5a26ddd84e67e9c98a96e",
+      "role": "data"
+    },
+    {
+      "path": "results/test_fold0.npy",
+      "bytes": 1200064,
+      "sha256": "eb5f124d872a6b4cafe4b20b4b01f2b24e1b73c0d61386f1e353d42703f7745c",
+      "role": "data"
+    },
+    {
+      "path": "results/test_fold1.npy",
+      "bytes": 1200064,
+      "sha256": "fbc72621f754cc4b9793a6877e0a32f40978f17cf70511fbfe0fc00ea12487bf",
+      "role": "data"
+    },
+    {
+      "path": "results/two_fold_gate.json",
+      "bytes": 702,
+      "sha256": "a500e954aa6020766e15962b70713490021be0ae782d51cbefb668211b5fcbbc",
+      "role": "result"
+    },
+    {
+      "path": "scripts/evaluate_two_folds.py",
+      "bytes": 3387,
+      "sha256": "8adaae259f6b1be8141e4747b878502b44e864d844ee25057e53a606cad6fae8",
+      "role": "script"
+    },
+    {
+      "path": "scripts/target_last.py",
+      "bytes": 12027,
+      "sha256": "764efeeff878ecc461825ffdd1caff8ede89eebd6da515fd351c2fea407f7470",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 15,
+    "bytes": 1387832002,
+    "by_role": {
+      "script": 2,
+      "data": 9,
+      "result": 2,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

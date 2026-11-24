@@ -1,0 +1,131 @@
+{
+  "experiment": "2026-11-18_digit_transformer_pilot",
+  "files": [
+    {
+      "path": "data/digit_tokens.json",
+      "bytes": 2477,
+      "sha256": "cb2a667856a7db64eb0a91ab24806271779c28b34076792b2261654657c72628",
+      "role": "doc"
+    },
+    {
+      "path": "data/inputs.json",
+      "bytes": 1864,
+      "sha256": "742f5fe40495d2a096851c92e69f0b1959e3407f06ab0f49ca2175b87a792f36",
+      "role": "doc"
+    },
+    {
+      "path": "data/test_tokens.npz",
+      "bytes": 8937788,
+      "sha256": "2472c32c5b46dcc2bf68d72439a1d1c610010432da0374da5b6427c91c73f84e",
+      "role": "data"
+    },
+    {
+      "path": "data/train_tokens.npz",
+      "bytes": 20881986,
+      "sha256": "d555f07541b0c40b8388543a9f7b493253d27856f1da749f78ec5c05a67a1cfd",
+      "role": "data"
+    },
+    {
+      "path": "logs/evaluate_fold0.log",
+      "bytes": 799,
+      "sha256": "9a9919215e0d08511f4e923d8a62bc996a9ee508171488e7d5fe53b4639e115e",
+      "role": "other"
+    },
+    {
+      "path": "logs/fold0.log",
+      "bytes": 2193,
+      "sha256": "e8118c8e987449df9aabba0605d1ff4c84b23913a51ab7549cdac8063ef71807",
+      "role": "other"
+    },
+    {
+      "path": "logs/probe.log",
+      "bytes": 874,
+      "sha256": "4bedd8f8f40f9dec83ee9b6cd3600f0dff8b053007ec4e2f260a4cff2e66a065",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8045,
+      "sha256": "b27eac3f954b2c3e9aa42e3cc6470c2115380f76def75765cc3361b03faffb30",
+      "role": "doc"
+    },
+    {
+      "path": "results/fold0_bootstrap.json",
+      "bytes": 255,
+      "sha256": "bcf385d550ea94f9c77f6d3d08d183a7bb424642dc0dea76cc8e2a579e463a68",
+      "role": "result"
+    },
+    {
+      "path": "results/fold0_eval.json",
+      "bytes": 797,
+      "sha256": "e4773692ffad0b44eafeef0af6f1a5f9eb6ac618cb99a3b848199caefaf88ed9",
+      "role": "result"
+    },
+    {
+      "path": "results/fold0_model.pt",
+      "bytes": 964209,
+      "sha256": "9447b9036152b7f38b333f18d9083da046cebe9e48f747939e0e94af0d9565fe",
+      "role": "data"
+    },
+    {
+      "path": "results/fold0_oof.npz",
+      "bytes": 639921,
+      "sha256": "9a6c8309da37d588d9c0bbc5c42f85cc6b470004ee3ca04c9e930935b6700680",
+      "role": "data"
+    },
+    {
+      "path": "results/fold0_summary.json",
+      "bytes": 2225,
+      "sha256": "b1b631aeba4f13636721b9374829a2571d98b783a7ddb8b27002bd629b8b9d81",
+      "role": "result"
+    },
+    {
+      "path": "results/fold0_weight_diagnostic.json",
+      "bytes": 1447,
+      "sha256": "27b6984df4cf2962c0a74732b470be34c76101d82998b64080cf9fb400dc41d2",
+      "role": "result"
+    },
+    {
+      "path": "scripts/bootstrap_fold0.py",
+      "bytes": 2489,
+      "sha256": "74768ac946bfa9f63960a6845c9d19da12d5576d37c8948450f11046c5777d96",
+      "role": "script"
+    },
+    {
+      "path": "scripts/evaluate_fold0.py",
+      "bytes": 3701,
+      "sha256": "fa15ff3416fb3a8775ac1d669a18d8222f29719656dbd594ee6706177a06edbf",
+      "role": "script"
+    },
+    {
+      "path": "scripts/prepare_digits.py",
+      "bytes": 3992,
+      "sha256": "23eb6b4352cd27de4bf8783586c455e9fa3258dcefc27ae91079f863d6ddac55",
+      "role": "script"
+    },
+    {
+      "path": "scripts/train_fold0.py",
+      "bytes": 10355,
+      "sha256": "2926219554a75bade6f171f5e41aa8046222a485cebbe5e381475d3eb184325e",
+      "role": "script"
+    },
+    {
+      "path": "scripts/weight_diagnostic.py",
+      "bytes": 2362,
+      "sha256": "056d7224d26b430a97d831d6da46fcc625867199cfb28939ca0983d18e03ada3",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 19,
+    "bytes": 31467779,
+    "by_role": {
+      "script": 5,
+      "data": 4,
+      "result": 4,
+      "doc": 3,
+      "other": 3
+    }
+  }
+}

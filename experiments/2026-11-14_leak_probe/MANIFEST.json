@@ -1,0 +1,34 @@
+{
+  "experiment": "2026-11-14_leak_probe",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3462,
+      "sha256": "21145d286d893034ce0395e7e27d470d8270f42ef5eb5cf6c54186fb7e49cf78",
+      "role": "doc"
+    },
+    {
+      "path": "results/leak_probe.json",
+      "bytes": 2612,
+      "sha256": "aa5e717e609b3511a4cdb4d0af0b02a90344d516a0d282faccb5214e73f55e94",
+      "role": "result"
+    },
+    {
+      "path": "scripts/leak_probe.py",
+      "bytes": 6688,
+      "sha256": "1381bc91a80d613e8e737b76160c9abed5d84928704057bdde530ed602a873ca",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "bytes": 12762,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

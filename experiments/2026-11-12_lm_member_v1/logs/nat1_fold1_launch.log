@@ -1,0 +1,6 @@
+[2026-11-13 11:17:07] waiting for an idle GPU
+[2026-11-13 11:17:09] GPU idle (0 MiB); starting fold 1
+[2026-11-13 17:06:10] fold 1 exited rc=127
+[2026-11-14 11:59:21] waiting for an idle GPU
+[2026-11-14 11:59:21] GPU idle (0 MiB); starting fold 1
+[2026-11-14 16:29:36] fold 1 exited rc=0

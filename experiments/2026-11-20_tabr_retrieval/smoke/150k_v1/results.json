@@ -1,0 +1,28 @@
+{
+  "device": "cuda",
+  "n": 150000,
+  "params": {
+    "epochs": 3,
+    "lr": 0.001,
+    "batch": 1024,
+    "k": 32,
+    "seed": 2026,
+    "self_exclude": true
+  },
+  "runs": [
+    {
+      "fold": 0,
+      "variant": "off",
+      "auc": 0.928360738395936,
+      "rows": 30000,
+      "seconds": 19.9
+    },
+    {
+      "fold": 0,
+      "variant": "on",
+      "auc": 0.9321898378962363,
+      "rows": 30000,
+      "seconds": 10.2
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "experiment": "2026-11-04_realmlp_short",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2200,
+      "sha256": "5645d04ac4dfb59a9b1bf7947914cd00e20dbd73d9ecb9ff5d76a6ca66ce4218",
+      "role": "doc"
+    },
+    {
+      "path": "results/blend_screening.json",
+      "bytes": 2179,
+      "sha256": "41ad27260f38a05b28b9414bd82c666fc234795f729f185f73fda712618983c7",
+      "role": "result"
+    },
+    {
+      "path": "results/realmlp_outer0.json",
+      "bytes": 1742,
+      "sha256": "f6dded833796f324c11daff9093c2506f54b895a9e5a80ddaaadfb37e4f5ec36",
+      "role": "result"
+    },
+    {
+      "path": "results/realmlp_outer1.json",
+      "bytes": 1742,
+      "sha256": "37b993e26eaba7e4da47d82c8f58fc2a4ad09c8ec7fe638fb70e28682f90e60e",
+      "role": "result"
+    },
+    {
+      "path": "runs/realmlp_outer0.npz",
+      "bytes": 1467551,
+      "sha256": "c79b031c398899f21eb1fa0f630f7b7084f2d643fc2f3e429dfd1c366b4f7fe2",
+      "role": "data"
+    },
+    {
+      "path": "runs/realmlp_outer1.npz",
+      "bytes": 1467026,
+      "sha256": "eaa87aa75cdb542b1323d8b2fe5a5f17e9a1f31ae2f50309b34102a14757933c",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate_blend.py",
+      "bytes": 4144,
+      "sha256": "5353679f125d848c78250643253959e8f7ca8aa96ef5d986dca770e90206c876",
+      "role": "script"
+    },
+    {
+      "path": "scripts/features.py",
+      "bytes": 3459,
+      "sha256": "7c37882e8e7a9bd5ebc11fe08108777d8e11d689f47b26950e887719b403810d",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_outer.py",
+      "bytes": 6064,
+      "sha256": "0f43b10d2ca830c82e74ae115d28db89e0429c469eeb9872e7cb425315cd9562",
+      "role": "script"
+    },
+    {
+      "path": "sources/config.py.txt",
+      "bytes": 4453,
+      "sha256": "6dee011f65e2e0dd686390ff485b91ef9162a15a28c530f81d5cd816010fc540",
+      "role": "doc"
+    },
+    {
+      "path": "sources/features.py.txt",
+      "bytes": 10826,
+      "sha256": "26bff9058a8fabc62a8ec3c4ca904ef998b12b127dca94a88d8c6cd188c4e3b5",
+      "role": "doc"
+    },
+    {
+      "path": "sources/features_blob.json",
+      "bytes": 15257,
+      "sha256": "e1031bcb937eb003c88206354c8465d04fa91ad673b5628538b99d3bc9a99a70",
+      "role": "doc"
+    },
+    {
+      "path": "sources/requirements.txt",
+      "bytes": 72,
+      "sha256": "1637996f3ad4eeba0902fde7343d0e6de86709b0e09e4f38a6cc0b46c160dd5e",
+      "role": "doc"
+    },
+    {
+      "path": "sources/runner.py.txt",
+      "bytes": 9060,
+      "sha256": "55300c0857f8bba7dac56b214891300c032cb0c5c9174f01dc0a6df1474e180c",
+      "role": "doc"
+    },
+    {
+      "path": "sources/tree.json",
+      "bytes": 4535,
+      "sha256": "2aefdcd45af71b71112b742aba44abf10a04deb1ef88e2d9658f4c260450d921",
+      "role": "doc"
+    },
+    {
+      "path": "vendor/pytabkit/__about__.py",
+      "bytes": 120,
+      "sha256": "e85645d7d9c95a14e6bca6fa151091f63de0db1642e53d77ae019871e994e5fc",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/__init__.py",
+      "bytes": 49,
+      "sha256": "2aad25f6efd7f8f5e9e628443e970b221624dee17c032f60f53a90a5e1d7e7a8",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/alg_wrappers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/alg_wrappers/general.py",
+      "bytes": 3701,
+      "sha256": "f95d6952271ff4bbdf0f679de41e32065d2095fd62670bcd7cc1079e2e8c4b2a",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/alg_wrappers/interface_wrappers.py",
+      "bytes": 30352,
+      "sha256": "a2104d91cd232a8847f00e1a328e5a14c0ac2a4491bc2fb38aacb1ef7982816e",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/common.py",
+      "bytes": 468,
+      "sha256": "38fc3bc4959687ba5170d9b77a23a2bb4a331928c51cc66ba6006af16648dd9c",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/get_uci.py",
+      "bytes": 143346,
+      "sha256": "6062623faf482c99c61823912e0555da977e8b776b9ebdbc7147cb23417a3874",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/import_talent_benchmark.py",
+      "bytes": 6209,
+      "sha256": "bf990a2c3efd1d63b0c45769ac99dfe1da822b78a2aece4f7cccf005390a9dc9",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/import_tasks.py",
+      "bytes": 16946,
+      "sha256": "8da71825973aff7d16e8833be78a86f4fe0fdbd4c5fc390d75fe3c9cf4e4b583",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/paths.py",
+      "bytes": 5391,
+      "sha256": "95fa65e9572680d40ae4f90881aebee4329562a228703a97ea9324dc69edce88",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/tasks.py",
+      "bytes": 12090,
+      "sha256": "8be176c5924c20feea10cd5bedcf7ffac6467ba32f445ef560ebf800d8ad5d51",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/data/uci_file_ops.py",
+      "bytes": 30747,
+      "sha256": "73d18b7919a0e5c8bc9822669bb2ba702ee70bdd00781b2bb84eb7f9ec4ddd2d",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/eval/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/eval/analysis.py",
+      "bytes": 14221,
+      "sha256": "ab73edf7cbc6641c5af060b03f707a7e6e5a0c4c77a06f53a0caef0f09beb1e4",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/eval/colors.py",
+      "bytes": 1546,
+      "sha256": "fb5de02c8d01991f75f9378b8efbdbe9f616264b02a0eecc9739f5ed156a4584",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/eval/evaluation.py",
+      "bytes": 32782,
+      "sha256": "ae9ca6311f93b0971099272aa4b61c64ace1426b10bdf38174b0c9e0465e23fa",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/eval/plotting.py",
+      "bytes": 70654,
+      "sha256": "19818ce4424ae8cfbc0bcb7d0c5573751f5d953bcb3a9621c41c396c539c82c1",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/eval/runtimes.py",
+      "bytes": 2224,
+      "sha256": "3229311567ba09fb053e9d19fbcaa38cf653fb0576a05155e5b2c29f26d4f926",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/eval/tables.py",
+      "bytes": 24989,
+      "sha256": "a8cc20ec73227eaf9bc03cce842766c91c0121ef8fdc6cc263453d96b09a1d32",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/run/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/run/results.py",
+      "bytes": 5873,
+      "sha256": "926125db0fb22449b8c71917938a478d5a4386554376590f5003655860dd9879",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/run/task_execution.py",
+      "bytes": 17562,
+      "sha256": "c4e70a8b5fb9b7a59b8d1ad47550bcb06d5fefd1dcdeecb11a15592031ac2340",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/scheduling/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/scheduling/execution.py",
+      "bytes": 11079,
+      "sha256": "49a410343147f997e31d5dccdf53fed239a4c34183433fb5af989bc2b3334068",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/scheduling/jobs.py",
+      "bytes": 5020,
+      "sha256": "5a63ffa9b8eb0dfd08a414fbb909520fc2eff031dbcdf94f4046b7e46fc0699a",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/scheduling/resource_manager.py",
+      "bytes": 3210,
+      "sha256": "3dabad27af23925a7b29f4b3ae22dc490b496ce563040402a720f1ac0ba0b19b",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/scheduling/resources.py",
+      "bytes": 9296,
+      "sha256": "8fc11ab1b621c3e1d47d32bb900cece785646126e2deadc68c78f9ef3b13c344",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/bench/scheduling/schedulers.py",
+      "bytes": 25305,
+      "sha256": "5b2011e4871b167483b549110e7c0124878b03de11e73c17e443261e32ab90a0",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/alg_interfaces.py",
+      "bytes": 28484,
+      "sha256": "75fc316ea51a29c401b2e56af40e437cf5d25e44070b4f5c23c51a85aec36570",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/autogluon_model_interfaces.py",
+      "bytes": 8019,
+      "sha256": "d8aa9350f17908099bdb6836455955c2eac8c453491dba7ff51283d4b2f09b23",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/base.py",
+      "bytes": 5462,
+      "sha256": "d579a9376c5df1124151002e9b31e4e8f4b72b6e059ad88b0b191ca8cefa0eb9",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/calibration.py",
+      "bytes": 6367,
+      "sha256": "7f0d4d959360f418ca0c553f189842563b7629fa2b862abd28f4c290b3862b26",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/catboost_interfaces.py",
+      "bytes": 40973,
+      "sha256": "92c184b1ee85419d7b6174ab83995545c1a17f0ded203db32e7068b7db242e3c",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/ensemble_interfaces.py",
+      "bytes": 16187,
+      "sha256": "a24a85b8198db3b1fde511c152b198e072389aeb0b02602d2fcadee870c2fe32",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/lightgbm_interfaces.py",
+      "bytes": 39464,
+      "sha256": "218f2e27d7a1bc6b3a68434f5668348600495d130b899fd712f1393b33c55677",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/nn_interfaces.py",
+      "bytes": 59875,
+      "sha256": "4a61cfc268cb5a2b1b9dd058cb1d36558a85564142a8d1b828efab064c8313a9",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/other_interfaces.py",
+      "bytes": 69487,
+      "sha256": "68435bd4e1b1c49ae42941b306eb91693ad7b12c09677717169cb8d272b238dc",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/resource_computation.py",
+      "bytes": 16343,
+      "sha256": "9d903f14aa26de87a866d6a8b4a94d0e560268add7a5c79305038341b69d76e9",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/resource_params.py",
+      "bytes": 29301,
+      "sha256": "5319ca0936baeb71cdf0d1ff9f097bf89ada9f07fdeb2b8cb902202003481022",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/rtdl_interfaces.py",
+      "bytes": 29942,
+      "sha256": "7f4c59e5cb8189001e5635f7cc45bb62d16f75461fd84a639e046ac3622ca8aa",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/sub_split_interfaces.py",
+      "bytes": 19208,
+      "sha256": "ba842b0add6327184c0ab3f48db91d1acba8fcc679efee76a48be1b68db41fd3",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/tabm_interface.py",
+      "bytes": 23189,
+      "sha256": "87ef750909b5d603f3e610895c8f36bb1bf7e370317cd45625650092ed8c6622",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/tabr_interface.py",
+      "bytes": 23872,
+      "sha256": "6907b740e3220284457326e115670cd616beb708b3368f6d622670e3d868b4e0",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/xgboost_interfaces.py",
+      "bytes": 36025,
+      "sha256": "2b6234ec0b45931822fae6b33c63675567e3640f60a97d3c82e9a075353394fb",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/alg_interfaces/xrfm_interfaces.py",
+      "bytes": 25769,
+      "sha256": "b4cc9c1051281561e3185918409a0ac85ad9c4ae205f59c87dffdd4b7431d471",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/data/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/data/conversion.py",
+      "bytes": 5574,
+      "sha256": "c9fa3ae7537779db419e7b16db43c8021ff97a44428e36a6a449b274a9372048",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/data/data.py",
+      "bytes": 9984,
+      "sha256": "fd51928eb7df3f883fbe70d5d1907c8fa86563bbd6c2babbbfd8527ebd6e8e18",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/data/nested_dict.py",
+      "bytes": 2384,
+      "sha256": "0a08b06913b307ca81fe2fdd87da3de29a26833671a86fe481d414b13c6e379a",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/data/splits.py",
+      "bytes": 6126,
+      "sha256": "2afd21f0e8bfc53f74d7806cfd98d24998baac68e2ff01dfd5c34d7535ef6976",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/hyper_opt/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/hyper_opt/coord_opt.py",
+      "bytes": 12881,
+      "sha256": "d0cf59cd5313082a2f096ea31c87f948fbd6ee6c52642b1bdc7082400ade3d4e",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/hyper_opt/hyper_optimizers.py",
+      "bytes": 9637,
+      "sha256": "b5e07f2b6780e3cecc96a9c07b42e859bd07fd5fcc392a0c375e3dd1fe2a9e0f",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/activations.py",
+      "bytes": 4357,
+      "sha256": "e5b0f797dd055068856dc90b5072c281fc3beaab025c08a072b933a23d135cfd",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/base.py",
+      "bytes": 44144,
+      "sha256": "930311ee369f30643cda37a5a2ac73cd606ed0dc6ecf5a7ff7c04d2b67a4135d",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/categorical.py",
+      "bytes": 22693,
+      "sha256": "b2978ad033fa23db8c76933579f81cef07f90d241e6e28c46b5bf038f8326301",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/models.py",
+      "bytes": 15968,
+      "sha256": "73fae0a13d019d677c7e40dc96f4c594019ddecf4894fb53109da6eb4e7e29d0",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/nn.py",
+      "bytes": 48672,
+      "sha256": "ed3e78bb87a0efa8d18de8bf5a22de41b4748ab0fdef8d57c618e51c77cba6f9",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/pipeline.py",
+      "bytes": 12576,
+      "sha256": "0e5d905d43c8410270a87215bcad18c367efdaa0d3266eb2abdce1d90e88d866",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/rtdl_num_embeddings.py",
+      "bytes": 28432,
+      "sha256": "7e79f27670930f644a5feb307b52e2652259fdd7abd062ab73ecfb1c38ece328",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/rtdl_resnet.py",
+      "bytes": 41592,
+      "sha256": "01f7e2fcb7df550e3cf897c82c4977e8448423e3cd94d3eac15568c1e97457b1",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/tabm.py",
+      "bytes": 21909,
+      "sha256": "b2928cf379d9fb9a3ef4581b5895d8afb4c9f39ab48814b2f3803a0985e8be6e",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/tabr.py",
+      "bytes": 25644,
+      "sha256": "0922f3b2b1b728556364d06978be921b4e2b7312ced87e8af2ec07a8d11c02eb",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/tabr_context_freeze.py",
+      "bytes": 27891,
+      "sha256": "14a72fff6e32924899d9d0c2c8815cb8094958f83b4bbcec80068564295de5fd",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/nn_models/tabr_lib.py",
+      "bytes": 33311,
+      "sha256": "f0fa3a8953279103a547f13bda7b76fa98b94f0298beec2790be22bec0bfaee0",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/optim/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/optim/adopt.py",
+      "bytes": 18446,
+      "sha256": "77b2c5e962621fb6dddc18637cad23529d9c45b19f7e7bc443fa0568f64f72c4",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/optim/optimizers.py",
+      "bytes": 7834,
+      "sha256": "5d7b7dedd36e615d4e5901304e1283b26158fbafe554b20e2c0e15be11335328",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/optim/scheduling_adam.py",
+      "bytes": 6250,
+      "sha256": "402045898c567d9a0547273997f937b36deb71b458c36305317c645a64cf6716",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/sklearn/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/sklearn/default_params.py",
+      "bytes": 14995,
+      "sha256": "2ef2e46ac5909121e506c0cefbbbb7f711cc83e89676515605d8d7105b43a8bf",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/sklearn/sklearn_base.py",
+      "bytes": 25371,
+      "sha256": "4450207f94676ed6861caf8139e078d9a0eefc6db14fd28c9c1b56384d94754f",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/sklearn/sklearn_interfaces.py",
+      "bytes": 139895,
+      "sha256": "0ed8fc37e505739a4751d91fa43fc36d5e661cb0d6e3e206122e6b165f39b6a7",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/torch_utils.py",
+      "bytes": 7322,
+      "sha256": "9e90f59c472e4c5642a9ad1c7055e347b9b8b5ceea5257a63421377c2e980426",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/auc_mu.py",
+      "bytes": 5287,
+      "sha256": "9fa6139e38b1fbcb6f1b34baa1ce356365d6f697d32094d07c66aa81c88ff0c5",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/coord.py",
+      "bytes": 3937,
+      "sha256": "69c9446fa737b36ecd2890116921a59a16842de27cb5abaff197616ff89e25d7",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/lightning_callbacks.py",
+      "bytes": 8851,
+      "sha256": "29b04100fcb3df9c8f999e2a26cd0475ca458e4b9e5ad34575c9db6f59f91fbf",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/lightning_modules.py",
+      "bytes": 16199,
+      "sha256": "8e91bb61f3ea4e92326f978f14edaf6205fb060add9558dfab6a805446e80048",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/logging.py",
+      "bytes": 624,
+      "sha256": "b9f56319fac0da7b73d4c7b97accf2237781c85993f2fb6d2e5a217136333a50",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/metrics.py",
+      "bytes": 27846,
+      "sha256": "f8cb7f8ee89d7722b754dcae5fdc3310a4a3f13e641f45b80274baf4807f33f0",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/nn_creator.py",
+      "bytes": 12780,
+      "sha256": "1916809520f7dc475e304de06c88aa6ec94b4721154f1b7c8cca5e4f280e1d7e",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/training/scheduling.py",
+      "bytes": 19523,
+      "sha256": "610483b913945c8ac7e2613b48edd2ef135198da9d826628ebed8d84ff54867e",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit/models/utils.py",
+      "bytes": 18095,
+      "sha256": "df67584aac1f4db99a1ac1176c2b2a8c86cd6cf07e50c3510d198ab2cf3889a3",
+      "role": "script"
+    },
+    {
+      "path": "vendor/pytabkit-1.7.3.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "role": "other"
+    },
+    {
+      "path": "vendor/pytabkit-1.7.3.dist-info/licenses/LICENSE.txt",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "role": "doc"
+    },
+    {
+      "path": "vendor/pytabkit-1.7.3.dist-info/METADATA",
+      "bytes": 21917,
+      "sha256": "175dc7f0d16d18b50687bb3908fd7adbcfcd4b1bf4c11da04a252913948842c4",
+      "role": "other"
+    },
+    {
+      "path": "vendor/pytabkit-1.7.3.dist-info/RECORD",
+      "bytes": 14996,
+      "sha256": "11f9527015038942839020ee1ca56d4c0051712632ff789bdb94a05e6a79f1d0",
+      "role": "other"
+    },
+    {
+      "path": "vendor/pytabkit-1.7.3.dist-info/REQUESTED",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "other"
+    },
+    {
+      "path": "vendor/pytabkit-1.7.3.dist-info/WHEEL",
+      "bytes": 87,
+      "sha256": "58b82a17209f9bf2804afe161f2632d0fde933f9bb2792fd936b2474a2e2ac2f",
+      "role": "other"
+    }
+  ],
+  "totals": {
+    "files": 110,
+    "bytes": 4706849,
+    "by_role": {
+      "script": 92,
+      "data": 2,
+      "result": 3,
+      "doc": 8,
+      "other": 5
+    }
+  }
+}

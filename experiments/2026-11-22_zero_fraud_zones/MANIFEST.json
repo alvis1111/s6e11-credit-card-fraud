@@ -1,0 +1,41 @@
+{
+  "experiment": "2026-11-22_zero_fraud_zones",
+  "files": [
+    {
+      "path": "logs/zones.log",
+      "bytes": 2249,
+      "sha256": "2039e7b68a14afec73f77bdd4e73dfe8664e7e32b7ed8387351824861e53fd8f",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3706,
+      "sha256": "ce4a935b7a3e274dec93eefa841b99ac7453eee7feee2e5bae5ab4e184ca7aa4",
+      "role": "doc"
+    },
+    {
+      "path": "results/zones.json",
+      "bytes": 7013,
+      "sha256": "b8fc33d512efd138fc4687f88558d3bfb62c1f1781db5d6e203572fdee41990f",
+      "role": "result"
+    },
+    {
+      "path": "scripts/zones_crossfit.py",
+      "bytes": 4887,
+      "sha256": "cb1ae8b10fdcbb066e6d3de6bbf417d8b4f41eeac7bbc6032d3d26a8dc36ae76",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 4,
+    "bytes": 17855,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

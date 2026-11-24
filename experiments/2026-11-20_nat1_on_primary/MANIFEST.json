@@ -1,0 +1,41 @@
+{
+  "experiment": "2026-11-20_nat1_on_primary",
+  "files": [
+    {
+      "path": "logs/gate_two_fold.log",
+      "bytes": 919,
+      "sha256": "e7b9e649bb01e83d9795db77f2e68723229384aae45fa81f1dee1ca79adf70f3",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2784,
+      "sha256": "9c6bfc06ca2f74d994ad21e4ed300141c34f3c9c46e636d10cb994bf1ebfa5ee",
+      "role": "doc"
+    },
+    {
+      "path": "results/gate_two_fold.json",
+      "bytes": 917,
+      "sha256": "16edc02b1d409686fa834e71b11a753c8db45df4f675835a4faabff95d293f26",
+      "role": "result"
+    },
+    {
+      "path": "scripts/gate_two_fold.py",
+      "bytes": 3209,
+      "sha256": "e78e6766270a3fe1b96fb646108d9c3b6961cc293a4b65a7ecd389a7ffdb486a",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 4,
+    "bytes": 7829,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

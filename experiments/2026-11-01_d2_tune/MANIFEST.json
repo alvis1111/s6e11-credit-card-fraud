@@ -1,0 +1,40 @@
+{
+  "experiment": "2026-11-01_d2_tune",
+  "files": [
+    {
+      "path": "runs/mcw100_fold0.npz",
+      "bytes": 1680406,
+      "sha256": "41c6e0132242a2516db7f9b92c0c4416f7037f834c1225eb13abd1cc1724c469",
+      "role": "data"
+    },
+    {
+      "path": "runs/mcw50_fold0.npz",
+      "bytes": 1680406,
+      "sha256": "99c1380735aab5c9411fbd4aac3ff292e730290a10de022b07da1e159cfe2458",
+      "role": "data"
+    },
+    {
+      "path": "runs/mcw5_fold0.npz",
+      "bytes": 1680406,
+      "sha256": "2e97c3aa76d42903322284c3da6f8253d2df5d69838cdcf665c79b43a67d11d3",
+      "role": "data"
+    },
+    {
+      "path": "scripts/pilot.py",
+      "bytes": 2914,
+      "sha256": "ca5472012fdf7f7c8a233c2fceebcfc445f106e2f710cceb3c43a7b2abe1421d",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "bytes": 5044132,
+    "by_role": {
+      "script": 1,
+      "data": 3,
+      "result": 0,
+      "doc": 0,
+      "other": 0
+    }
+  }
+}

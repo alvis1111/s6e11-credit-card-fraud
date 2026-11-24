@@ -1,0 +1,41 @@
+prefix tokens 6, label tokens [348, 262], T 232
+trainable params 14.2 M
+fold 0 ep 1/2 step 1000/8749 loss 0.0518 397 rows/s
+fold 0 ep 1/2 step 2000/8749 loss 0.0507 398 rows/s
+fold 0 ep 1/2 step 3000/8749 loss 0.0491 398 rows/s
+fold 0 ep 1/2 step 4000/8749 loss 0.0545 399 rows/s
+fold 0 ep 1/2 step 5000/8749 loss 0.0519 399 rows/s
+fold 0 ep 1/2 step 6000/8749 loss 0.0511 399 rows/s
+fold 0 ep 1/2 step 7000/8749 loss 0.0494 399 rows/s
+fold 0 ep 1/2 step 8000/8749 loss 0.0539 399 rows/s
+fold 0 ep 1: held-out AUC 0.936025 (27.3 min)
+fold 0 ep 2/2 step 1000/8749 loss 0.0898 347 rows/s
+fold 0 ep 2/2 step 2000/8749 loss 0.0490 351 rows/s
+fold 0 ep 2/2 step 3000/8749 loss 0.0489 355 rows/s
+fold 0 ep 2/2 step 4000/8749 loss 0.0502 358 rows/s
+fold 0 ep 2/2 step 5000/8749 loss 0.0484 360 rows/s
+fold 0 ep 2/2 step 6000/8749 loss 0.0488 363 rows/s
+fold 0 ep 2/2 step 7000/8749 loss 0.0482 365 rows/s
+fold 0 ep 2/2 step 8000/8749 loss 0.0488 366 rows/s
+fold 0 ep 2: held-out AUC 0.936630 (55.2 min)
+fold 0: held-out AUC 0.936630
+fold 1 ep 1/2 step 1000/8749 loss 0.0485 397 rows/s
+fold 1 ep 1/2 step 2000/8749 loss 0.0519 397 rows/s
+fold 1 ep 1/2 step 3000/8749 loss 0.0521 396 rows/s
+fold 1 ep 1/2 step 4000/8749 loss 0.0489 396 rows/s
+fold 1 ep 1/2 step 5000/8749 loss 0.0492 396 rows/s
+fold 1 ep 1/2 step 6000/8749 loss 0.0485 396 rows/s
+fold 1 ep 1/2 step 7000/8749 loss 0.0474 396 rows/s
+fold 1 ep 1/2 step 8000/8749 loss 0.0494 396 rows/s
+fold 1 ep 1: held-out AUC 0.944836 (27.5 min)
+fold 1 ep 2/2 step 1000/8749 loss 0.0864 345 rows/s
+fold 1 ep 2/2 step 2000/8749 loss 0.0481 349 rows/s
+fold 1 ep 2/2 step 3000/8749 loss 0.0476 352 rows/s
+fold 1 ep 2/2 step 4000/8749 loss 0.0473 356 rows/s
+fold 1 ep 2/2 step 5000/8749 loss 0.0495 358 rows/s
+fold 1 ep 2/2 step 6000/8749 loss 0.0487 361 rows/s
+fold 1 ep 2/2 step 7000/8749 loss 0.0481 363 rows/s
+fold 1 ep 2/2 step 8000/8749 loss 0.0492 365 rows/s
+fold 1 ep 2: held-out AUC 0.945484 (54.9 min)
+fold 1: held-out AUC 0.945484
+saved two-fold OOF and test predictions

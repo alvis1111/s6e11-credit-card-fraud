@@ -1,0 +1,41 @@
+{
+  "experiment": "2026-11-20_moe_gate",
+  "files": [
+    {
+      "path": "logs/gate.log",
+      "bytes": 649,
+      "sha256": "e3e522168b59a519506e5ab30ba6169507f89fe332f5fc70f917cddf0a25b11a",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2474,
+      "sha256": "1d24c19e34f0fa4850dd555b2bc0009b6bcc1f7a2d88d2eb02cc3fb8547809a2",
+      "role": "doc"
+    },
+    {
+      "path": "results/gate.json",
+      "bytes": 1072,
+      "sha256": "dff8abb5d7d796bf1d827b419e21916f84f7890ba254aff5e868d767ba95ee46",
+      "role": "result"
+    },
+    {
+      "path": "scripts/gate.py",
+      "bytes": 6667,
+      "sha256": "86e611857a1336f50dc39c01c115386f6686354a7e581b7c1ecb1f9766db2e70",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 4,
+    "bytes": 10862,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

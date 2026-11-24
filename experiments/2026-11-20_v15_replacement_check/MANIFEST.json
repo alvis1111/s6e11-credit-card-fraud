@@ -1,0 +1,41 @@
+{
+  "experiment": "2026-11-20_v15_replacement_check",
+  "files": [
+    {
+      "path": "logs/check.log",
+      "bytes": 512,
+      "sha256": "a8c8d4335fec026b42d10906740c5ade87cc5a5a5cbfcc5eec144a201f82780c",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1795,
+      "sha256": "f14b39f8457beedb4363f1200efcc214e38d6341c2603d2a0f7fa67d71a87202",
+      "role": "doc"
+    },
+    {
+      "path": "results/v15_swap.json",
+      "bytes": 510,
+      "sha256": "59f155a2d39aabeb33c15e5a8a989820e664ea9144ff71cc8dd975eeae1797f5",
+      "role": "result"
+    },
+    {
+      "path": "scripts/check_v15_swap.py",
+      "bytes": 2698,
+      "sha256": "200e0b4d861cbc36fff3251db42e1f8df9e92a36075688915ae55dfb251193fb",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 4,
+    "bytes": 5515,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

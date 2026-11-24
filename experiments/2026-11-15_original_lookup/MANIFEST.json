@@ -1,0 +1,160 @@
+{
+  "experiment": "2026-11-15_original_lookup",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2386,
+      "sha256": "e1ad0bf5135f88b2de65d19e43ab7a81a2a8eaa87c7b9dae08862a4421fce6d3",
+      "role": "doc"
+    },
+    {
+      "path": "results/original_lookup_screening.json",
+      "bytes": 1764,
+      "sha256": "5dccc24fd851a2b6b239f3b9394a8f4b59a9381f09136be2fa470a55700b4fcc",
+      "role": "result"
+    },
+    {
+      "path": "results/outer0_original_lookup_stacked.npz",
+      "bytes": 2336653,
+      "sha256": "fd7b633a9084a55412c5ce5d29d887bfd91b59bb95b13c678c540d5bfb62bd5f",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_single_control.npz",
+      "bytes": 2334869,
+      "sha256": "711f7e261d980c06032a24123257d60a5aa749ee19f8de06c2cf9826404f68c1",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_original_lookup_stacked.npz",
+      "bytes": 2336082,
+      "sha256": "c3319cd1e680bda5bbb7f47baae4534330b3f6f6a56301bd6b016e0ee659f6ba",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_single_control.npz",
+      "bytes": 2334691,
+      "sha256": "21e0741bbd3954ed26e2ff69b83d91a4dba11129214afb59a2700f12d4662c5d",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner0_seed0.json",
+      "bytes": 1021,
+      "sha256": "855b4303b302c060bd12a430f6b32214bb4458cfbf1a09298e55c6ff42fd7c8f",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner0_seed0.npz",
+      "bytes": 2556182,
+      "sha256": "2f2d9891852c049cf74d43826238f2b5da400bc22f8ed0ff8f3bb896da3b4186",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner1_seed0.json",
+      "bytes": 1021,
+      "sha256": "e0694e4874e9726a486fa15887e33fdbeb1933d080efb4af8be76ab99d7ef8b5",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner1_seed0.npz",
+      "bytes": 2557203,
+      "sha256": "fa2c75e5cdc79c74cd1d28c433aa070fdbe102027e97b68254339712bcdf7925",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner2_seed0.json",
+      "bytes": 1021,
+      "sha256": "7f31a71aa046cd2a7a11e1f6e5b7ed268fdd58a868fd7d42e8b93a17dffa3768",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner2_seed0.npz",
+      "bytes": 2557137,
+      "sha256": "449a8c45332363b4d22da9931f569c0494364a4d635f1a06087e6f6362159088",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner3_seed0.json",
+      "bytes": 1019,
+      "sha256": "4eb30004b18b1e5fe7397d9c4f3d7da908e19ae0551936bf3c7079e0ef33d930",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_original_lookup_inner3_seed0.npz",
+      "bytes": 2557997,
+      "sha256": "0339f645299e205f1d12050d164a2ee4c64e1356f37cc22d0901c51c4f629ed0",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner0_seed0.json",
+      "bytes": 1021,
+      "sha256": "846f668d7ce7bd4d0a4ac517dd86b4db999cccb9eefa37d847bb419389ed0056",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner0_seed0.npz",
+      "bytes": 2556872,
+      "sha256": "c69b95cccda1a06d533e86fa1bf143aab42e96ab2082591f2d60c3d6714d13ef",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner1_seed0.json",
+      "bytes": 1020,
+      "sha256": "9f2b934c90959673a03fe0cda2fab91fdcc5d64790a09fb6ee29ebc9b84f81a1",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner1_seed0.npz",
+      "bytes": 2557582,
+      "sha256": "08cf13bb49d156e031e3c7ea3466f24827e988870096cae274f9c17894f66aef",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner2_seed0.json",
+      "bytes": 1020,
+      "sha256": "e4e3eef11370f618fa8da0af835e871cfbc6cab0bd793eacfd2141496f2a008c",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner2_seed0.npz",
+      "bytes": 2554387,
+      "sha256": "dbb6b4ff4179dd5d48b02c38f3d025676762f940e4d0cc57ed58e3e5a1ccae1a",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner3_seed0.json",
+      "bytes": 1022,
+      "sha256": "4fc4a57cb82cb37c9904077e79ca44e59f9a1a597daf3cd628bec54da665b21b",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_original_lookup_inner3_seed0.npz",
+      "bytes": 2556045,
+      "sha256": "c590f1abc7484afcc39421ecc9a0e09bfc2fa0757cc42e35e97574dc2690893e",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 9826,
+      "sha256": "6221914b69e4d062fe4a7e992e47c7d796e559153fddb5ec5424a19c5be2ebfe",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_original_lookup.py",
+      "bytes": 7958,
+      "sha256": "c90281116015e7fd65ec774362c1a500aa2f00f84d2d386cfa5536e253386f6d",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 24,
+    "bytes": 29825799,
+    "by_role": {
+      "script": 2,
+      "data": 12,
+      "result": 1,
+      "doc": 9,
+      "other": 0
+    }
+  }
+}

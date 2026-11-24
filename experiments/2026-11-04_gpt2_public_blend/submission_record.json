@@ -1,0 +1,12 @@
+{
+  "reported_at": "2026-11-04",
+  "public_score": 0.95166,
+  "previous_public_score": 0.95128,
+  "public_delta": 0.00038,
+  "source": "user report; submission id not provided",
+  "candidate": "submissions/submission_candidate_gpt2_logit20_oof_0.951487.csv",
+  "archived_best": "submissions/submission_best_0.95166.csv",
+  "oof_auc": 0.9514866205150575,
+  "sha256": "a31626efeed36ee483a74f2fc6a415648cb47dd680e490132e2a28707f213a4f",
+  "rows": 299984
+}

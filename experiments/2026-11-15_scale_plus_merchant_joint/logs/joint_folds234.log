@@ -1,0 +1,40 @@
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 2, "inner": 0, "seconds": 81.5, "best_iteration": 1983, "inner_auc": 0.948979065836035, "outer_auc": 0.9483770928717858, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 2, "inner": 1, "seconds": 88.4, "best_iteration": 2102, "inner_auc": 0.9482761778229178, "outer_auc": 0.9481347699814873, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 2, "inner": 2, "seconds": 102.5, "best_iteration": 2406, "inner_auc": 0.9535734069140486, "outer_auc": 0.9482779520236969, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 2, "inner": 3, "seconds": 90.9, "best_iteration": 2180, "inner_auc": 0.9480147550864036, "outer_auc": 0.9486147083817335, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 3, "inner": 0, "seconds": 85.1, "best_iteration": 2000, "inner_auc": 0.9509492166662803, "outer_auc": 0.9519981061602949, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 3, "inner": 1, "seconds": 107.5, "best_iteration": 2828, "inner_auc": 0.9480862420169199, "outer_auc": 0.952339930331765, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 3, "inner": 2, "seconds": 78.4, "best_iteration": 1719, "inner_auc": 0.946762520447897, "outer_auc": 0.952192979278093, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 3, "inner": 3, "seconds": 85.1, "best_iteration": 1978, "inner_auc": 0.9490320650343578, "outer_auc": 0.9517087964675768, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 4, "inner": 0, "seconds": 90.6, "best_iteration": 2083, "inner_auc": 0.9469979296066251, "outer_auc": 0.9498081240697176, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 4, "inner": 1, "seconds": 87.5, "best_iteration": 2058, "inner_auc": 0.9497737866042013, "outer_auc": 0.9502555924206788, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 4, "inner": 2, "seconds": 85.4, "best_iteration": 1993, "inner_auc": 0.9498432445450349, "outer_auc": 0.9502622511111686, "features": 165, "keys": 105}
+C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_target_encoder.py:341: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+RESULT {"outer": 4, "inner": 3, "seconds": 66.0, "best_iteration": 1249, "inner_auc": 0.9513700919065832, "outer_auc": 0.9498454630728042, "features": 165, "keys": 105}
+FOLD {"outer": 2, "control_auc": 0.94941029605439, "joint_auc": 0.9493255072788033, "delta": -8.478877558670828e-05}
+FOLD {"outer": 3, "control_auc": 0.9528551134945985, "joint_auc": 0.95298826555412, "delta": 0.00013315205952146858}
+FOLD {"outer": 4, "control_auc": 0.9511635544284964, "joint_auc": 0.9509226297699853, "delta": -0.00024092465851111022}
+POOLED {"control_auc": 0.9511305596107387, "joint_auc": 0.9510604308638894, "delta": -7.012874684930726e-05, "folds_better": 1, "passed_gate": false}

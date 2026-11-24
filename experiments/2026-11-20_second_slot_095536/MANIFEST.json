@@ -1,0 +1,101 @@
+{
+  "experiment": "2026-11-20_second_slot_095536",
+  "files": [
+    {
+      "path": "data/submission.csv",
+      "bytes": 7880432,
+      "sha256": "d73c42075ddde3c0f0746482cc42f955cfde9d25d2ec7f6771fc1c43fd5fd2f9",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_0p95442.csv",
+      "bytes": 7880288,
+      "sha256": "1d387b2d27e10395c97a55bc1511ebe2f47aed9bc1e5a6a221810c5ae6adfed3",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_cv_led.csv",
+      "bytes": 7880432,
+      "sha256": "494a9bd01c9c52bf73e4d2347701db0c8ca52d6aa013d1a99bce5269aeeb127a",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_step_b.csv",
+      "bytes": 7880432,
+      "sha256": "5ffed52a3f77768d8b0c9f45843f4388a49e546deaa871d5b4328244fc2ea7a6",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_step_c.csv",
+      "bytes": 7880432,
+      "sha256": "2e984f68ae14a770b7b05fcbe76b2153561c7ca461cf31b1c9dbc33c82b81b34",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_step_d.csv",
+      "bytes": 7880432,
+      "sha256": "f2892c5caa69ce7c4b4e59899dc03e3205a98bed53540b7402a382d96f596c1f",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_step_e.csv",
+      "bytes": 7880434,
+      "sha256": "f42c7c50720d82ccf651ce5f205e8c9d462a53e7e0e45aa569bec0d138817235",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_step_f.csv",
+      "bytes": 7880432,
+      "sha256": "504f06e9b25e989fb0ceca4ed34d04ddbc975eb4b987420009025dcc99fe4413",
+      "role": "data"
+    },
+    {
+      "path": "data/submission_step_g.csv",
+      "bytes": 7880432,
+      "sha256": "2a71803da5c79bb478b5a27d38ba0aaa386b8e4a725d44974acd6a2e0d4e0d7d",
+      "role": "data"
+    },
+    {
+      "path": "logs/watch.log",
+      "bytes": 8403,
+      "sha256": "379ce8291d87abe61f01e243865e4972fd244748e2df40440b24bfdcced93b4a",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3397,
+      "sha256": "5a5d9f5b9006b72d59dba502d862c86367f058d456321394477fabca8d18ceda",
+      "role": "doc"
+    },
+    {
+      "path": "results/verify.json",
+      "bytes": 370,
+      "sha256": "f39ffa7832f1a9d570ff29284918e9470812c998c055f22dae626625a6e125c1",
+      "role": "result"
+    },
+    {
+      "path": "scripts/verify.py",
+      "bytes": 2068,
+      "sha256": "4924c6f42fc704e38e01d585427dc82eb61e52cc38ed285e4eb3e52bf4b2d4bf",
+      "role": "script"
+    },
+    {
+      "path": "scripts/watch_and_fetch.sh",
+      "bytes": 1053,
+      "sha256": "ecdccd01723af82c3da2fd9799a013d39d0af30a067611552da08d63a6379b1e",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 14,
+    "bytes": 70939037,
+    "by_role": {
+      "script": 2,
+      "data": 9,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

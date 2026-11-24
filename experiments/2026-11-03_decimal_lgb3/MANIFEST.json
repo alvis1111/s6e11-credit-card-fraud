@@ -1,0 +1,148 @@
+{
+  "experiment": "2026-11-03_decimal_lgb3",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1470,
+      "sha256": "5b79aac6607791434fc5a46ea600e239e87456537be4310a00464fbc497d466d",
+      "role": "doc"
+    },
+    {
+      "path": "results/decimal_lgb3_stacking_increment.json",
+      "bytes": 1015,
+      "sha256": "4f4d8987bf7e5cae56393b8f2a5f10ca701cbb6e82d18c42a1d27a02fa27a60d",
+      "role": "result"
+    },
+    {
+      "path": "results/outer0_decimal_lgb3_stacked.npz",
+      "bytes": 2335605,
+      "sha256": "47d514ee6c48d1eb5a18536132d269a321dec1b31b10b5a599cdc21487cc47f3",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_decimal_lgb3_stacked.npz",
+      "bytes": 2335873,
+      "sha256": "f3e84e6c12c4e2390044f3f6ec78c83d76235de31354577b4c762f9d5270b7d8",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner0.json",
+      "bytes": 597,
+      "sha256": "d42370de7b8912ce208db741f337577a3982d3eccf71750cde6e1cb7365b8f22",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner0.npz",
+      "bytes": 2555239,
+      "sha256": "8e03b684d9e46b3c818d7cdc6d0abe5fb05dd51bc88baa2dca9f35847d092367",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner1.json",
+      "bytes": 596,
+      "sha256": "931142c03baec5e92761ad543386815d1d146d111a6466f3b466d257b9958e4a",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner1.npz",
+      "bytes": 2554964,
+      "sha256": "fc31538e729fe59ab6fee3a95549e6906477ed6cda5258457ffbfc788dee626c",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner2.json",
+      "bytes": 596,
+      "sha256": "b725f28fded8729b2ff555e9b88b5d531c9b2be120f528fbcdceb7ced138fedc",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner2.npz",
+      "bytes": 2555078,
+      "sha256": "8eda0069eba0303656c78000f25caf51593e7fe7d9dfd7b8dfa6b9b4ab572674",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner3.json",
+      "bytes": 596,
+      "sha256": "c08aed0b43c7aec79aaeb2cd814ce263ad47499d33976fe759e70cd86ca55614",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer0_decimal_lgb3_inner3.npz",
+      "bytes": 2556146,
+      "sha256": "ea99c99bc0fe8bde3956dcffa19df8ee68f2156ea237ba771a7fd40e69a07fb9",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner0.json",
+      "bytes": 595,
+      "sha256": "6ce9a622f4d7bc79a483801c68a01e1f2d63272f79486b2b4319740698d8da3a",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner0.npz",
+      "bytes": 2555840,
+      "sha256": "9f2674dba251ebddf73316cfa52ae7df4022f2fc6e1c8a5cc8a9ffdca1c3c85e",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner1.json",
+      "bytes": 596,
+      "sha256": "5a52a90925686a224a0073479951b8f15249d981712a4e8f3f9274b8ec65823f",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner1.npz",
+      "bytes": 2556474,
+      "sha256": "26a7a531b3d0b6c50d44dcd7933cd1be2eb61f7eb3d4922fa39da70cf2a58d9c",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner2.json",
+      "bytes": 595,
+      "sha256": "fdbebb651910c6285504fbbdff3b30f5ae5d7c3298ae9e43e2e58651f421787a",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner2.npz",
+      "bytes": 2554891,
+      "sha256": "361251e849b9e9126982c74dc8056d7fc424c1223dd1e1e988c605ba39d21072",
+      "role": "data"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner3.json",
+      "bytes": 595,
+      "sha256": "275b398c046fc0e229d238f0cd4d0e0bbd6d6f4f64f6ccff5ce0f466424772a6",
+      "role": "doc"
+    },
+    {
+      "path": "runs/outer1_decimal_lgb3_inner3.npz",
+      "bytes": 2554876,
+      "sha256": "4a66ef3aa80986a346fde7720a5fb82f281a314e2246a59001f6d48eb85cc57f",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate_stacking.py",
+      "bytes": 6595,
+      "sha256": "7123e18b46e4010efb841cf73156aef5c9cffbab77db3a6fb328db38c923ca53",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_lgb3.py",
+      "bytes": 4398,
+      "sha256": "38d48d4221855eae3bf2f8ab05870a49da38cd3b48e4281cb77fab4a3589e4d5",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 22,
+    "bytes": 25133230,
+    "by_role": {
+      "script": 2,
+      "data": 10,
+      "result": 1,
+      "doc": 9,
+      "other": 0
+    }
+  }
+}

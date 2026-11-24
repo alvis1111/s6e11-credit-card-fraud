@@ -1,0 +1,52 @@
+{
+  "public_score": 0.95347,
+  "previous_public_best": 0.95300,
+  "public_delta": 0.00047,
+  "source": "Kaggle API read-back, not user report",
+  "submission_ref": 58241082,
+  "submitted_at": "2026-11-11 14:33:37 UTC",
+  "reported_at": "2026-11-11 22:40 Asia/Shanghai",
+  "candidate": "submissions/submission_candidate_three_ladders_095347_test_only.csv",
+  "archived_best": "submissions/submission_best_0.95347.csv",
+  "previous_best_retained": "submissions/submission_best_0.95300.csv",
+  "candidate_sha256": "ae59376b63430546477c957f1caf1c39670409d346bdcb2936671a18f5082992",
+  "author_out_sha256": "ae59376b63430546477c957f1caf1c39670409d346bdcb2936671a18f5082992",
+  "byte_identical_to_public_reference": true,
+  "oof": null,
+  "root_submission_updated": true,
+  "all_submissions": [
+    {
+      "ref": 58241082,
+      "file": "submissions/submission_candidate_three_ladders_095347_test_only.csv",
+      "public_score": 0.95347,
+      "sha256": "ae59376b63430546477c957f1caf1c39670409d346bdcb2936671a18f5082992",
+      "submitted_by": "agent",
+      "note": "byte-identical to the author's published OUT_SHA; score matches the author's reported 0.95347 exactly"
+    },
+    {
+      "ref": 58241202,
+      "file": "submission.csv",
+      "public_score": 0.95347,
+      "sha256": "ae59376b63430546477c957f1caf1c39670409d346bdcb2936671a18f5082992",
+      "submitted_by": "user",
+      "note": "same bytes re-submitted, same score: the public board is deterministic for identical files here"
+    },
+    {
+      "ref": 58241233,
+      "file": "submissions/submission_candidate_lm_ladder_095346_test_only.csv",
+      "public_score": 0.95346,
+      "sha256": "67808899b9368a88494dcbd74262a15bfb22885ba793bb4914eb9fe824dbedc8",
+      "submitted_by": "user",
+      "note": "original 0.95346 recipe reproduces the author's reported 0.95346 exactly"
+    },
+    {
+      "ref": 58241251,
+      "file": "submissions/submission_candidate_lm_ladder_gb10_095346_basis_test_only.csv",
+      "public_score": 0.95347,
+      "sha256": "2db82a84f0e6fe38c9e97add56bc3ec1c62ab3dd208f59809e2a66646b297239",
+      "submitted_by": "user",
+      "note": "only change is the OOF-supported LM leg (+0.001425 at component level, 5/5 folds) at 0.12 weight; public gain below board resolution, ties at 0.95347"
+    }
+  ],
+  "notes": "All three public implementations reproduced their authors' exact scores. The OOF-backed gb10 variant is indistinguishable from the public recipes on the public board, so the choice among the three 0.95347 files cannot be made by public score."
+}

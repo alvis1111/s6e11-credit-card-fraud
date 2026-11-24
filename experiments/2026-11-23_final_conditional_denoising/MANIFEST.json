@@ -1,0 +1,35 @@
+{
+  "experiment": "2026-11-23_final_conditional_denoising",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2389,
+      "sha256": "15331124cda6889e8bc3481de8097160309d569c13772b60ed9691f019a47181",
+      "role": "doc"
+    },
+    {
+      "path": "results.json",
+      "bytes": 3720,
+      "sha256": "28c7fdbde0719c064d5be92a478911142af202cc88a951fa8efb71d80f61c9ae",
+      "role": "doc"
+    },
+    {
+      "path": "run.py",
+      "bytes": 9929,
+      "sha256": "5d1423d8cf00a139bedb70f806997b4cb1edd66e2fd037826fcd0f0bbfa8a113",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 3,
+    "bytes": 16038,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 0,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "experiment": "2026-11-17_char_fragment_lr",
+  "files": [
+    {
+      "path": "logs/optimizer_check.log",
+      "bytes": 3263,
+      "sha256": "70728f7a9cb27759d0090c9cac9bbf861286f2f0e617a9bdb1e34446c9a0c8d3",
+      "role": "other"
+    },
+    {
+      "path": "logs/run.log",
+      "bytes": 617,
+      "sha256": "18b8eef870dfda0b8560771e430b7d1c76481af040f82cc1a93da8c287586ac2",
+      "role": "other"
+    },
+    {
+      "path": "logs/solver_check.log",
+      "bytes": 674,
+      "sha256": "080d4aea7a0e33ab61221145f99f9654da17a8fab109c2037705bf9a88171b92",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9436,
+      "sha256": "031ea5e4cf8dce7c658365fc58cc77e2b620bedd896e4ba4333ee1d5276609fe",
+      "role": "doc"
+    },
+    {
+      "path": "results/char_fragments.json",
+      "bytes": 936,
+      "sha256": "e580528fd0559016fb535277dbb2f358e89de6fbafe02935f3fe5f786b4f710b",
+      "role": "result"
+    },
+    {
+      "path": "results/check_margin_fold0.npy",
+      "bytes": 1120064,
+      "sha256": "438c6c956ee24fd99b56241f2f6bd5381336f8e8f071ec36ef51a0c7b925adc2",
+      "role": "data"
+    },
+    {
+      "path": "results/check_margin_fold1.npy",
+      "bytes": 1120064,
+      "sha256": "9e60302aa12de28f7b37d609a2ed24cb30db95c1284b0189c204830e59b74b17",
+      "role": "data"
+    },
+    {
+      "path": "results/liblinear_margin_fold0.npy",
+      "bytes": 448104,
+      "sha256": "5c646dbc232b264c9a14919787a7459e6d3fc6599a38be5e323a6d5545c731e1",
+      "role": "data"
+    },
+    {
+      "path": "results/liblinear_outer.json",
+      "bytes": 831,
+      "sha256": "98b5f3c075a287d2637792e155af1191ead133d3c969f2e0f26dbe8c9b287513",
+      "role": "result"
+    },
+    {
+      "path": "results/oof_char_fold0.npy",
+      "bytes": 1120064,
+      "sha256": "42d4efe5e2dafe0aea341c14d8af7e43c4e0210271164cfac6b176b73c99edff",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_char_fold1.npy",
+      "bytes": 1120064,
+      "sha256": "ddc9a5877f092af3bff342c1e6d8b47ff08693fa41d2a41241b892a376e10b68",
+      "role": "data"
+    },
+    {
+      "path": "results/optimizer_check.json",
+      "bytes": 4605,
+      "sha256": "328ddb0e09862b5506eee63e69f5d257ded0e700fa4e57615398bbcda9160f6f",
+      "role": "result"
+    },
+    {
+      "path": "results/solver_check.json",
+      "bytes": 544,
+      "sha256": "0f988a166bbcebedd77b7005f7a887260cafda64611fcdec73c9945d62b3ac3f",
+      "role": "result"
+    },
+    {
+      "path": "scripts/liblinear_outer.py",
+      "bytes": 4239,
+      "sha256": "c0a4f75bca6d55e569d0f530546f77b79a36f2cc290fe201d67f1b8cfadff594",
+      "role": "script"
+    },
+    {
+      "path": "scripts/optimizer_check.py",
+      "bytes": 6700,
+      "sha256": "72a636c4f49829402231d50c2e0512d9bbf84450a1cb29e9e719e3fa3f151df3",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_char.py",
+      "bytes": 7868,
+      "sha256": "53c72b0b94971b2dd13f6cb7ce28423b92f9f10daeec4a633159f6f6e5467709",
+      "role": "script"
+    },
+    {
+      "path": "scripts/solver_check.py",
+      "bytes": 4313,
+      "sha256": "8badb742cf92c8a7edd7f409790da19537f8d530f9dd108d6fda1d33db3f25a3",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 17,
+    "bytes": 4972386,
+    "by_role": {
+      "script": 4,
+      "data": 5,
+      "result": 4,
+      "doc": 1,
+      "other": 3
+    }
+  }
+}

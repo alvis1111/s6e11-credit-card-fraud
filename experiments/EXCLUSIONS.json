@@ -1,0 +1,4 @@
+{
+  "_comment": "Paths inside experiment dirs intentionally left out of MANIFEST.json and of the unlisted-file check. Each entry is documented in that experiment's README.",
+  "2026-11-02_tabm_gpu_lr0005": ["vendor/"]
+}

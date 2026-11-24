@@ -1,0 +1,35 @@
+{
+  "experiment": "2026-11-23_dt_availability_check",
+  "files": [
+    {
+      "path": "logs/scan.log",
+      "bytes": 1344,
+      "sha256": "9d12642d644eae3e54a0270c62ae04c249b6d3465579f2e4c044ef5aaab299a7",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2730,
+      "sha256": "e03811efa9f1b023eef15fc466c73e7a9c699608171e5a53c65656c44aa990b0",
+      "role": "doc"
+    },
+    {
+      "path": "results/availability.json",
+      "bytes": 1873,
+      "sha256": "100099a7363460d2b8a7e5e8f8ede0a97c13bce5fa35a67925466d42b713dc3d",
+      "role": "result"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 3,
+    "bytes": 5947,
+    "by_role": {
+      "script": 0,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 1
+    }
+  }
+}

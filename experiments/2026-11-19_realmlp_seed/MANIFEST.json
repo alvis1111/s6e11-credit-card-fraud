@@ -1,0 +1,119 @@
+{
+  "experiment": "2026-11-19_realmlp_seed",
+  "files": [
+    {
+      "path": "data/oof_preds_pytabkit_seed2027.csv",
+      "bytes": 19861177,
+      "sha256": "86401d652baae51172d1af3022dbbd98a45ae27079838e44d736011e7a71bee1",
+      "role": "data"
+    },
+    {
+      "path": "data/oof_preds_pytorch_seed2027.csv",
+      "bytes": 19661804,
+      "sha256": "ebd80d5ebd9c3e4eba3afca711d71f4452d1eced8e00cd4c1cbcead7ea475db4",
+      "role": "data"
+    },
+    {
+      "path": "fetch/v28_code.txt",
+      "bytes": 40096,
+      "sha256": "9f377c17b140e7a95e03f1d72ff5fc9d1b4d0025ccee47728fda5bcc953f674a",
+      "role": "doc"
+    },
+    {
+      "path": "fetch/v5_code.txt",
+      "bytes": 8093,
+      "sha256": "75026313cd0c31b3b4a1b3e5207a90264b4efaff2b711569a37386df7cdda64f",
+      "role": "doc"
+    },
+    {
+      "path": "kernels/pytabkit/kernel-metadata.json",
+      "bytes": 329,
+      "sha256": "2b56c67f84d7d58f67af24fa45202be2ecfceba57cacef5b82087f5a1fbd79bb",
+      "role": "doc"
+    },
+    {
+      "path": "kernels/pytabkit/kernel.ipynb",
+      "bytes": 12963,
+      "sha256": "55f092685a9ba0d2977cbcdf7c422dbf38a6115731b6e2db48989f27aa1dcccb",
+      "role": "other"
+    },
+    {
+      "path": "kernels/pytorch/kernel-metadata.json",
+      "bytes": 327,
+      "sha256": "b4ba1efdd26b5c070d11c6e063934cdf36643061ffc3bf06fd2ac9c0418bd6df",
+      "role": "doc"
+    },
+    {
+      "path": "kernels/pytorch/kernel.ipynb",
+      "bytes": 53881,
+      "sha256": "942e47c1026a8fba70b9ad2ee00082114a953f5bd90e877df43c5a1b007da957",
+      "role": "other"
+    },
+    {
+      "path": "logs/diagnostics.log",
+      "bytes": 1327,
+      "sha256": "69ca06069417ed5409cfc83c90cde6b57956d7cdb5fce61edf8cc31ffb5491e0",
+      "role": "other"
+    },
+    {
+      "path": "logs/pytabkit_kernel.log",
+      "bytes": 15386,
+      "sha256": "0418de643bbc9afc5c2aabd20dea5a7f0c89c5ea1ab4470976a70a12c8d59d72",
+      "role": "other"
+    },
+    {
+      "path": "logs/pytorch_kernel.log",
+      "bytes": 8362,
+      "sha256": "e073a88648d50821da3b0c8581cca6010ad8a98da08aa68a5ef7fe091ff4b8dd",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3917,
+      "sha256": "e293335594594be7b5afa2ee30e13ac97e47e338f38b766bf58970b20ef1ad29",
+      "role": "doc"
+    },
+    {
+      "path": "results/seed_diagnostics.json",
+      "bytes": 1325,
+      "sha256": "b16d200d938963a6a8dfc03aee7429e5cfd4a0fcb36de3b50c7219234a6b0ef4",
+      "role": "result"
+    },
+    {
+      "path": "results/seed_gate.json",
+      "bytes": 627,
+      "sha256": "5dda3c54cae53c50976705bd6e002cf8d53577157ab101e1aa64bf8839e70b76",
+      "role": "result"
+    },
+    {
+      "path": "scripts/build_seed_kernels.py",
+      "bytes": 4551,
+      "sha256": "09749a6a75b53b3d0c64f50ea44a8dd0db676503e48b93bd9d417f96d7ec146a",
+      "role": "script"
+    },
+    {
+      "path": "scripts/diagnostics.py",
+      "bytes": 2570,
+      "sha256": "9c12d7d725502b8fafbd9a45612186184ebf18faa4a5553d5a09bc46698fc0dc",
+      "role": "script"
+    },
+    {
+      "path": "scripts/evaluate_seed_gate.py",
+      "bytes": 3242,
+      "sha256": "f0d3205a8a8677a54db0936fae6c6a9c5c373eb55937d38a3c8a23dc2031cf93",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 17,
+    "bytes": 39679977,
+    "by_role": {
+      "script": 3,
+      "data": 2,
+      "result": 2,
+      "doc": 5,
+      "other": 5
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "experiment": "2026-11-15_own_lm_meta_gate",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1920,
+      "sha256": "64da8eda2ce775a296e79a54e3ac8cd5e26ea69cd5cf8079ba68a114b7c0e2ff",
+      "role": "doc"
+    },
+    {
+      "path": "results/gate.json",
+      "bytes": 2668,
+      "sha256": "f712c51ec524399f7c742b6d77450b7a1efd695cf6b8f5c53ebcb0d90d33e7b5",
+      "role": "result"
+    },
+    {
+      "path": "scripts/run_gate.py",
+      "bytes": 4987,
+      "sha256": "1d91d66160415b4acb4dd8bc3ecaf8f960c31067804b8451bf5cf7fdd965a13e",
+      "role": "script"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "bytes": 9575,
+    "by_role": {
+      "script": 1,
+      "data": 0,
+      "result": 1,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

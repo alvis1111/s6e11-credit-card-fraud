@@ -1,0 +1,28 @@
+{
+  "device": "cuda",
+  "n": 150000,
+  "params": {
+    "epochs": 3,
+    "lr": 0.001,
+    "batch": 1024,
+    "k": 32,
+    "seed": 2026,
+    "retrieval": "input-space kNN graph, fixed per fold"
+  },
+  "runs": [
+    {
+      "fold": 0,
+      "variant": "off",
+      "auc": 0.928360738395936,
+      "rows": 30000,
+      "seconds": 7.3
+    },
+    {
+      "fold": 0,
+      "variant": "on",
+      "auc": 0.9309512510096307,
+      "rows": 30000,
+      "seconds": 4.5
+    }
+  ]
+}

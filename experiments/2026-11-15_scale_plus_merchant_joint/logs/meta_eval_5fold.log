@@ -1,0 +1,109 @@
+{
+  "method": "Paired single-TE-seed replacement; append nine integer-length x leading-digit keys to the existing 60 TE keys",
+  "added_keys": {
+    "length_x_leading1": [
+      "amount_usd",
+      "hours_since_last_txn",
+      "distance_from_home_km",
+      "account_balance_usd",
+      "velocity_score",
+      "merchant_risk_score"
+    ],
+    "length_x_leading2": [
+      "amount_usd",
+      "account_balance_usd",
+      "merchant_risk_score"
+    ],
+    "quantization": "cents=np.rint(100*x); integer=cents//100"
+  },
+  "outer_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "folds_better": 5,
+  "improvement_note": "5/5 folds better",
+  "folds": [
+    {
+      "outer_fold": 0,
+      "rows": 139992,
+      "control_member_auc": 0.9451932187634534,
+      "candidate_member_auc": 0.9453457460883515,
+      "member_delta": 0.00015252732489812182,
+      "control_stacked_auc": 0.944260162352947,
+      "candidate_stacked_auc": 0.9443180424130595,
+      "delta": 5.7880060112536214e-05
+    },
+    {
+      "outer_fold": 1,
+      "rows": 139992,
+      "control_member_auc": 0.9535730433737839,
+      "candidate_member_auc": 0.9534450585575122,
+      "member_delta": -0.0001279848162717423,
+      "control_stacked_auc": 0.9526681264040809,
+      "candidate_stacked_auc": 0.9527020910077875,
+      "delta": 3.396460370652665e-05
+    },
+    {
+      "outer_fold": 2,
+      "rows": 139992,
+      "control_member_auc": 0.94941029605439,
+      "candidate_member_auc": 0.9493255072788033,
+      "member_delta": -8.478877558670828e-05,
+      "control_stacked_auc": 0.9481742964405255,
+      "candidate_stacked_auc": 0.9481921689499502,
+      "delta": 1.7872509424643468e-05
+    },
+    {
+      "outer_fold": 3,
+      "rows": 139992,
+      "control_member_auc": 0.9528551134945985,
+      "candidate_member_auc": 0.95298826555412,
+      "member_delta": 0.00013315205952146858,
+      "control_stacked_auc": 0.9520487967233598,
+      "candidate_stacked_auc": 0.9521060154752813,
+      "delta": 5.721875192143955e-05
+    },
+    {
+      "outer_fold": 4,
+      "rows": 139992,
+      "control_member_auc": 0.9511635544284964,
+      "candidate_member_auc": 0.9509226297699853,
+      "member_delta": -0.00024092465851111022,
+      "control_stacked_auc": 0.949781166160857,
+      "candidate_stacked_auc": 0.9497917461147146,
+      "delta": 1.0579953857670077e-05
+    }
+  ],
+  "pooled": {
+    "rows": 699960,
+    "control_member_auc": 0.950412922744746,
+    "candidate_member_auc": 0.9503637682161064,
+    "member_delta": -4.915452863962777e-05,
+    "control_stacked_auc": 0.9493583130027453,
+    "candidate_stacked_auc": 0.9493949191791345,
+    "delta": 3.660617638923114e-05
+  },
+  "screening_gate": {
+    "minimum_each_outer_delta": 5e-05,
+    "minimum_pooled_delta": 5e-05,
+    "outer_deltas": [
+      5.7880060112536214e-05,
+      3.396460370652665e-05,
+      1.7872509424643468e-05,
+      5.721875192143955e-05,
+      1.0579953857670077e-05
+    ],
+    "folds_above_threshold": 2,
+    "passed": false
+  },
+  "control_audit": {
+    "reference_auc": 0.9484248557425498,
+    "saved_conditional_control_predictions_exactly_reproduced": true
+  },
+  "selection_note": "Outer folds 0 and 1 are reused screening folds. This is a screening ablation, not independent confirmation or a production candidate.",
+  "candidate_generated": false,
+  "next_step": "Extend to five folds only if passed; otherwise close this local configuration."
+}

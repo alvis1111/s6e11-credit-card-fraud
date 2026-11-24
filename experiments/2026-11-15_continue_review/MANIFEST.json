@@ -1,0 +1,382 @@
+{
+  "experiment": "2026-11-15_continue_review",
+  "files": [
+    {
+      "path": "data/pinned_095422/new_neural.csv",
+      "bytes": 8569907,
+      "sha256": "9530c26e606d4cf9eede41c011496469275f48837a014c20ffe7d65ea246ce1f",
+      "role": "data"
+    },
+    {
+      "path": "data/pinned_095422/old_neural.csv",
+      "bytes": 8473513,
+      "sha256": "c8ff11aeedb8e7a6268a1617ae14133f2dc7fa347a581f3cceed0ac6d44bfc98",
+      "role": "data"
+    },
+    {
+      "path": "data/pinned_095422/provenance.json",
+      "bytes": 1687,
+      "sha256": "e3fff76d66f1781e29490d2d5593daf54ca257e6cb38b074d4ce56a0ca101369",
+      "role": "doc"
+    },
+    {
+      "path": "data/pinned_095422/README.md",
+      "bytes": 1653,
+      "sha256": "80cd512ccad9eb87c36a1cf8fe61e0a66f3b09cb007a75fa1fe22505d729564d",
+      "role": "doc"
+    },
+    {
+      "path": "data/pinned_095422/reference.csv",
+      "bytes": 7880432,
+      "sha256": "d143a60b14b4a8cc1ed963f846f5b0ebe6a28989e92b363d7e7c06595299ac15",
+      "role": "data"
+    },
+    {
+      "path": "gpt2_s2026/gpt2_s2026_oof_5fold.npy",
+      "bytes": 5599808,
+      "sha256": "4a902ecd3d725d21123f5b6239ac2190a9fd94f3de37e3157be391fcf3fe996a",
+      "role": "data"
+    },
+    {
+      "path": "gpt2_s2026/gpt2_s2026_test_5fold.npy",
+      "bytes": 2400000,
+      "sha256": "cea5f578ddf9118d7ea47ea38e2591ea66102ab2ce9aff37f5586c81adfbaa0e",
+      "role": "data"
+    },
+    {
+      "path": "gpt2_s2026/gpt2_s2026_test_f0.npy",
+      "bytes": 2400000,
+      "sha256": "40e08058ed7632ee328c2fe7d97040b856b36d2636f32cc6d2781ec9db080695",
+      "role": "data"
+    },
+    {
+      "path": "gpt2_s2026/README.md",
+      "bytes": 1559,
+      "sha256": "69b47b088c300ab2a2305a0cf66b473a90ae8a8f7ac862e60c52abbbd3b94582",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/auc_blender.md",
+      "bytes": 7494,
+      "sha256": "51fbde2ffe4470950add78a56d3d3a66137f6a034d316e38eb0fee2ae68c7e1e",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/fusion_layer_ablation.md",
+      "bytes": 6088,
+      "sha256": "53999624bcdd1e1389b6a2ad910c72f2ed4ad334e1be300adebba3fa9e13bcd9",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/group_correction.md",
+      "bytes": 3192,
+      "sha256": "e65768dc7640d16e935a4c2449884f421794ddefa2ed8cf4046d04bb99a69b09",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/leak_probe.md",
+      "bytes": 3462,
+      "sha256": "21145d286d893034ce0395e7e27d470d8270f42ef5eb5cf6c54186fb7e49cf78",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/llr_feature.md",
+      "bytes": 4886,
+      "sha256": "196db3c6fbdce938db6cc09d2ec08f5ef001c52cadb72b481b3f056cd31c2fe1",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/lm_member_v1.md",
+      "bytes": 14993,
+      "sha256": "2faab6dc073cdf37e1d8113b8bd9412c2f04451c8ee03d5dc7b2b2db6e0bdcda",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/public_lm_recheck.md",
+      "bytes": 9495,
+      "sha256": "c376233a05785fd98eed7317a0af3cbf8f78e4258e1ddef66003c8721fcc094d",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/README.md",
+      "bytes": 60410,
+      "sha256": "d1a170f454043f01bb6e0949a251ea57ad5af0fb26e489c1cbf5270f87092dbf",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/README_current.md",
+      "bytes": 60420,
+      "sha256": "225df0aeb5d0a8741af2a47f42e9bfe95220add23ec6f87a0f4eea9fc0991299",
+      "role": "doc"
+    },
+    {
+      "path": "incoming/te_llr_screen.md",
+      "bytes": 3433,
+      "sha256": "0d8f41322e2efe30b4a4a12031b2b33243bd331f74359f19441140a1e1ad95e1",
+      "role": "doc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4102,
+      "sha256": "cbea26942fb2897fba2c0f7d311191da47555b7892a968969534e8de426c112c",
+      "role": "doc"
+    },
+    {
+      "path": "results/evaluation.json",
+      "bytes": 1880,
+      "sha256": "ca9f9a30d745ef05c1ebe0f5d05d173def215773bfc4eb35569ee38b0338b90b",
+      "role": "result"
+    },
+    {
+      "path": "results/reproduce_095422.json",
+      "bytes": 1152,
+      "sha256": "50ecd3c3b99dfd8e19c506cf2653cd83f0affb3a9695062651ad7aa6da95197b",
+      "role": "result"
+    },
+    {
+      "path": "results/submission_candidate_aman_sat_b4_095390_test_only.csv",
+      "bytes": 5999692,
+      "sha256": "6d73414ff3d3330020bebbe952177fa1bef3baf242b2748d41da8180311a96a1",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_areeb_095388_gpt2026_test5fold_test_only.csv",
+      "bytes": 7880432,
+      "sha256": "9eae83311b9e74a3869d147e4f068458809c17eb130190167b1b3627be0dbe12",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_sriram_095422_test_only.csv",
+      "bytes": 7880432,
+      "sha256": "89a8ac8b963b54465c57c0b34b7cbce58ecb8a93d3f19b9ce254eb889cd6f7c2",
+      "role": "data"
+    },
+    {
+      "path": "scripts/evaluate_updates.py",
+      "bytes": 7088,
+      "sha256": "f71a745115684ae5898bbbcad550b6b40b37e58f3bbeb2a2d3dae652a44018a0",
+      "role": "script"
+    },
+    {
+      "path": "scripts/reproduce_095422.py",
+      "bytes": 3272,
+      "sha256": "2ec7814330f2dd4bc29a7e94bb1fb15ccc91628b37792c6627ef3318319dde15",
+      "role": "script"
+    },
+    {
+      "path": "sources/aman_095390/code.py",
+      "bytes": 7539,
+      "sha256": "e1937d254387e7785d62158717e2db11b211be1194a2b3efa2f23cffe130e214",
+      "role": "script"
+    },
+    {
+      "path": "sources/aman_095390/kernel-metadata.json",
+      "bytes": 710,
+      "sha256": "aa224a23e431a88903b20956b16161891d708affd026d612a2c922463b42e0d2",
+      "role": "doc"
+    },
+    {
+      "path": "sources/aman_095390/markdown.md",
+      "bytes": 3756,
+      "sha256": "a9b7b20e4b484a52aad8ac0e7b15730cea4375902ee7a8a77afc5a04d230f3ce",
+      "role": "doc"
+    },
+    {
+      "path": "sources/aman_095390/output/s6e11-2nd-order-curved-ladder-probit-lb-0-95390.log",
+      "bytes": 8220,
+      "sha256": "2b1d0835fd39ae160929037e9e56118e6c95bd2458e0ea7e0990a28952bf785f",
+      "role": "other"
+    },
+    {
+      "path": "sources/aman_095390/output/submission.csv",
+      "bytes": 5999692,
+      "sha256": "6d73414ff3d3330020bebbe952177fa1bef3baf242b2748d41da8180311a96a1",
+      "role": "data"
+    },
+    {
+      "path": "sources/aman_095390/s6e11-2nd-order-curved-ladder-probit-lb-0-95390.ipynb",
+      "bytes": 12496,
+      "sha256": "44e42c0866d16119ddd39b48d2b2f4b54542ceaded356259e2249c1936d746c7",
+      "role": "other"
+    },
+    {
+      "path": "sources/pjw_095417/code.py",
+      "bytes": 75135,
+      "sha256": "22f69462290ff2d3bdf2e0b8f8cf40210905df85fb8e574dd5dcd8160e14b42b",
+      "role": "script"
+    },
+    {
+      "path": "sources/pjw_095417/kernel-metadata.json",
+      "bytes": 872,
+      "sha256": "3b389daa39d1d36d72bb22972b12bf669418f5a9d15999bf781000ee2c039905",
+      "role": "doc"
+    },
+    {
+      "path": "sources/pjw_095417/markdown.md",
+      "bytes": 12682,
+      "sha256": "840ad093579dd9062edb9b8164c3dc9470effb6ebd4c637443e52ce3332fa3ed",
+      "role": "doc"
+    },
+    {
+      "path": "sources/pjw_095417/s6e11-lm-ladder-forecast-the-board-lb-0-95417.ipynb",
+      "bytes": 90954,
+      "sha256": "a75d7302ebe8cec251bdea8bdfdda281dadad3d35c709a2fa7f61d0f19af0b7b",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/code.py",
+      "bytes": 20268,
+      "sha256": "bc231bb5696e387165dbfc9d0109b0ba42cc7bad6010e3c7aaf4bb81828f53b6",
+      "role": "script"
+    },
+    {
+      "path": "sources/sriram_095422/kernel-metadata.json",
+      "bytes": 725,
+      "sha256": "13a33aa77ce4f5b850a9e6fcf52a80060713614e719c5f3c2171a7221c844573",
+      "role": "doc"
+    },
+    {
+      "path": "sources/sriram_095422/markdown.md",
+      "bytes": 12887,
+      "sha256": "67edb34602b052eec9ae004168876778a407e678651c017ac7cac300017f90ef",
+      "role": "doc"
+    },
+    {
+      "path": "sources/sriram_095422/output/data_profile.csv",
+      "bytes": 769,
+      "sha256": "01cb7c50133130874ba743d625f14e3db6361784eea05b182a194604d7cf8d7c",
+      "role": "data"
+    },
+    {
+      "path": "sources/sriram_095422/output/eda_auth_method.csv",
+      "bytes": 462,
+      "sha256": "a83efe3456c0f19cf6f9f7802e1e828490aa30aff7dee8c828ef747bf78da1fe",
+      "role": "data"
+    },
+    {
+      "path": "sources/sriram_095422/output/eda_merchant_category.csv",
+      "bytes": 1050,
+      "sha256": "6d5bf9abb1751965f1e8f2184ee6568194b36acb8c481b7aa2d384601fe5f301",
+      "role": "data"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/01_public_result.png",
+      "bytes": 55595,
+      "sha256": "41d6c0298e346b43c9f965bbcdf007bbb3cd26362ac817f5eb5c4458a20800bf",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/02_class_balance.png",
+      "bytes": 67155,
+      "sha256": "200899819da348a1bd89c46ba73396ba811e33b0ac4689f1b51cb9d2c3f7eea3",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/03_numeric_distributions.png",
+      "bytes": 145486,
+      "sha256": "097bcbf001864b2c6e7b0f209e0763eccbe887a5a34ae9701432b9a90a9fb146",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/04_category_context.png",
+      "bytes": 121251,
+      "sha256": "5fed0718f5da26fdd6c04dc7fcf9f99c38815412298cf9c05c1b54367b8fe234",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/05_risk_signals.png",
+      "bytes": 86083,
+      "sha256": "b0759d693155d2f47bd7b34d4a4a0d65caa968b4c62f719045708f9dbb40ec3e",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/06_train_test_shift.png",
+      "bytes": 122609,
+      "sha256": "2dbf4aff1e7eab89cccc34ab1f63e20279ca0604c1e3352f5c9c001fea46d712",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/07_decimal_patterns.png",
+      "bytes": 124709,
+      "sha256": "584e155d58a878fbd5826f248b754b1617208d9d3bf7b6035a493cfaa8bb09c4",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/08_method_diagram.png",
+      "bytes": 82288,
+      "sha256": "6b82b3e2a473a04fa021959c409c2e1639a633c8ec9ddf4779723d10b8381d16",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/09_rank_logit.png",
+      "bytes": 84982,
+      "sha256": "e80ae09319525968b28394138d9c08ca5679d169d0593c8c0c412412956ba505",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/10_input_agreement.png",
+      "bytes": 78814,
+      "sha256": "702d4197fbafdf3008adb4f135315ef0ace479c81227c677e0e286b2a158ce08",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/12_prediction_movement.png",
+      "bytes": 114179,
+      "sha256": "0543614c1bd1ef7f6e89f8f2935f271a98e2e44639c984ee59d543f15c48f841",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/figures/13_measured_ablation.png",
+      "bytes": 49974,
+      "sha256": "4b1e1f097ac13c6a8a1a1af2435cb69f4cc6f22f6148d1886feb87f6194cf0bb",
+      "role": "other"
+    },
+    {
+      "path": "sources/sriram_095422/output/input_rank_correlations.csv",
+      "bytes": 191,
+      "sha256": "22ba5aa031f340c32e5b31eebcdc7d8f78574f3417c3432db9c1615371aa935b",
+      "role": "data"
+    },
+    {
+      "path": "sources/sriram_095422/output/prediction_movement_by_decile.csv",
+      "bytes": 640,
+      "sha256": "40a6e08fa465beac8e99e1f5c53bd43c4edc05e1f192f6de1a608f79372b8779",
+      "role": "data"
+    },
+    {
+      "path": "sources/sriram_095422/output/provenance.json",
+      "bytes": 1063,
+      "sha256": "01b0485bbe66324cab327d6865b807756aa7b74f573542019cb87e380cc88416",
+      "role": "doc"
+    },
+    {
+      "path": "sources/sriram_095422/output/scored_experiments.csv",
+      "bytes": 215,
+      "sha256": "eea939c71cc71de1e912af1a3168f8d0ec5b01a9b249cf8b4e0195b534d1d5ad",
+      "role": "data"
+    },
+    {
+      "path": "sources/sriram_095422/s6e11-top-10-cpu-blend-eda-lb-0-95422.ipynb",
+      "bytes": 36069,
+      "sha256": "5ab6812e4107665dcf8cad73e8a4c77b5bd11bd9703dc73198bc716840df22ab",
+      "role": "other"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 1075,
+      "sha256": "06638114dc0a13ff36d900441abdebf2bb637768ef789c0824823b426d1e126e",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 61,
+    "bytes": 64701077,
+    "by_role": {
+      "script": 5,
+      "data": 16,
+      "result": 2,
+      "doc": 22,
+      "other": 16
+    }
+  }
+}

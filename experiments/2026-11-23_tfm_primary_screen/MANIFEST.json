@@ -1,0 +1,64 @@
+{
+  "experiment": "2026-11-23_tfm_primary_screen",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2046,
+      "sha256": "080aeaacd03aadaa58b3119083af2e6e0f14c92f5ea582722a0060583690b703",
+      "role": "doc"
+    },
+    {
+      "path": "data/davut_tfm/oof_full/fold_id.npy",
+      "bytes": 700088,
+      "sha256": "1d459900f6c3a001ff971c09d9c607b383bdc732105c54701587189e52eeab45",
+      "role": "data"
+    },
+    {
+      "path": "data/davut_tfm/oof_full/oof_tabpfn_3.5.npy",
+      "bytes": 2799968,
+      "sha256": "76efabe11a231b559c5dbb6064e13e48ebbfbe5150475955dac367dda3786502",
+      "role": "data"
+    },
+    {
+      "path": "data/davut_tfm/oof_full/test_tabpfn_3.5.npy",
+      "bytes": 1200064,
+      "sha256": "f9042fe9a5465759e438c25d4c11dd6e35f7ce2835cc983b8faaedaed305104c",
+      "role": "data"
+    },
+    {
+      "path": "data/davut_tfm/scoreboard.csv",
+      "bytes": 4841,
+      "sha256": "b61cce2e794f1c7cd4a090b779023920653f261c3b5cada8dc7582381bdd40bb",
+      "role": "data"
+    },
+    {
+      "path": "data/davut_tfm/source.txt",
+      "bytes": 61558,
+      "sha256": "05e28882a47e275fa29e9af9bcc52f903d8dfab6a34731181817bcf960e123bc",
+      "role": "data"
+    },
+    {
+      "path": "results/screen.json",
+      "bytes": 2977,
+      "sha256": "f606afbbea4e9008484f2da83bbefa92fec6d8157958433fd928b4d82dab4819",
+      "role": "result"
+    },
+    {
+      "path": "scripts/run_screen.py",
+      "bytes": 9919,
+      "sha256": "8cde4d559a81ebc9c6b238f59a99d440e5d3763a3607aac95d58238d7258f098",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 8,
+    "bytes": 4781461,
+    "by_role": {
+      "doc": 1,
+      "data": 5,
+      "result": 1,
+      "script": 1
+    }
+  }
+}

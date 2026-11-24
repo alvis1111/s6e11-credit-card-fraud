@@ -1,0 +1,57 @@
+
+TabPFN requires a one-time license acceptance to download model weights for local inference.
+Opening your browser to complete login/registration…
+
+  https://ux.priorlabs.ai/login?callback=http://localhost:54392&hf_repo_id=tabpfn_3_5
+
+Waiting for login to complete…
+
+Having trouble? You can also authenticate manually:
+  1. Open https://ux.priorlabs.ai/account in a browser (log in or register if needed)
+  2. Accept the license at https://ux.priorlabs.ai/account/licenses
+  3. Copy your API Key
+  4. Paste the API key below
+
+API key (or press Enter to keep waiting): Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    clf.fit(X,y)
+    ~~~~~~~^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 85, in inner
+    return func(*args, **kwds)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\classifier.py", line 976, in fit
+    byte_size = self._initialize_model_variables()
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\classifier.py", line 723, in _initialize_model_variables
+    return initialize_model_variables_helper(self, self.estimator_type)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\base.py", line 523, in initialize_model_variables_helper
+    initialize_tabpfn_model(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        model_path=calling_instance.model_path,  # pyright: ignore[reportArgumentType]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        force_inference_dtype=forced_inference_dtype,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\base.py", line 205, in initialize_tabpfn_model
+    load_model_criterion_config(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model_path=model_path,  # pyright: ignore[reportArgumentType]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+        force_inference_dtype=force_inference_dtype,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\model_loading.py", line 759, in load_model_criterion_config
+    raise res[0]
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\model_loading.py", line 569, in _download_model
+    ensure_license_accepted(hf_repo_id=_HF_REPOS[version])
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\browser_auth.py", line 619, in ensure_license_accepted
+    token = try_browser_login(gui_url, hf_repo_id=hf_repo_id)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\browser_auth.py", line 542, in try_browser_login
+    token = _poll_for_token(auth_event, received_token)
+  File "C:\Users\GEM07\AppData\Local\Programs\Python\Python313\Lib\site-packages\tabpfn\browser_auth.py", line 342, in _poll_for_token
+    ready, _, _ = select.select([sys.stdin], [], [], 0.5)
+                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 10038] 在一个非套接字上尝试了一个操作。

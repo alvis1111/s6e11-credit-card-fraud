@@ -1,0 +1,19 @@
+xgb_raw_s42: OOF 0.947085
+xgb_raw_s2026: OOF 0.946951
+xgb_raw_s777: OOF 0.947011
+xgb_raw_d3: OOF 0.947232
+xgb_raw_d5: OOF 0.946894
+xgb_plain_native: OOF 0.946635
+xgb_fe_native: OOF 0.946548
+xgb_raw_seedavg(3): OOF 0.947162
+lgb_old (prev) OOF 0.945679
+xgb_old (prev) OOF 0.946118
+cat_old (prev) OOF 0.945982
+
+blend candidates:
+  old3+0.5_xgb_raw_seedavg: 0.947202
+  old3+0.5_xgb_plain_native: 0.946889
+  old3+0.5_xgb_fe_native: 0.946842
+  old3+0.5_xgb_raw_d3: 0.947281
+  old3+0.5_xgb_raw_d5: 0.947089
+DONE 347s

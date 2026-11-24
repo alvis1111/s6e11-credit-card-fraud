@@ -1,0 +1,15 @@
+oof_P1_gpt2_5fold            own 0.950986 rho +0.9794 fixed10 -0.000015164 nested2 -0.000038092 folds 2/5
+oof_P2_tri_tabpfn            own 0.949682 rho +0.9785 fixed10 -0.000055474 nested2 -0.000014985 folds 4/5
+oof_P3_gpdvae_gen            own 0.948653 rho +0.9709 fixed10 -0.000086677 nested2 +0.000007587 folds 4/5
+oof_P4_deep_neural_gam       own 0.951504 rho +0.9901 fixed10 -0.000008351 nested2 -0.000020715 folds 0/5
+oof_P5_boosted_gbdt_v6       own 0.951121 rho +0.9891 fixed10 -0.000027551 nested2 -0.000012873 folds 1/5
+oof_P6_shallow_tree_markov   own 0.951237 rho +0.9879 fixed10 -0.000006643 nested2 -0.000020271 folds 2/5
+oof_v_c2_body_trim           own 0.489315 rho +0.0153 fixed10 -0.000251434 nested2 +0.000013485 folds 2/5
+oof_v_newton94_orth          own 0.468238 rho -0.1214 fixed10 -0.000710646 nested2 -0.000025551 folds 0/5
+oof_cv_fortress_0952563      own 0.952562 rho +0.9996 fixed10 -0.000005689 nested2 +0.000007910 folds 4/5
+joint fold 0: delta -0.000058489 coef [1.2027, 0.2601, 0.005, -0.152, -0.0102, 0.0212, 0.0607]
+joint fold 1: delta -0.000164230 coef [1.2434, 0.2282, -0.0365, -0.1907, -0.0177, 0.1292, 0.0269]
+joint fold 2: delta +0.000064253 coef [1.1876, 0.1828, 0.0495, -0.1654, 0.0752, -0.0288, 0.0672]
+joint fold 3: delta -0.000125244 coef [1.2334, 0.2384, 0.0219, -0.1896, 0.1099, 0.0751, -0.1096]
+joint fold 4: delta -0.000094067 coef [1.1012, 0.2671, -0.0036, -0.2319, 0.1452, 0.0583, 0.0529]
+JOINT {"per_fold_delta": [-5.848932390306594e-05, -0.00016423009138233358, 6.425341140292584e-05, -0.0001252442819683619, -9.406682029144964e-05], "pooled_delta": -0.0001032621972127945, "folds_better": 1, "passed": false}

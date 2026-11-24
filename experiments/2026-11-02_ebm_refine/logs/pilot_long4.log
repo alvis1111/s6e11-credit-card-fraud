@@ -1,0 +1,19 @@
+START long4 0 {"interactions": 10, "max_interaction_bins": 64, "learning_rate": 0.02, "early_stopping_rounds": 100, "min_samples_leaf": 20, "reg_lambda": 1.0, "n_jobs": 4, "random_state": 42, "max_bins": 1024, "outer_bags": 4, "max_rounds": 8000}
+Traceback (most recent call last):
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\run.py", line 101, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\run.py", line 82, in main
+    model.fit(x.iloc[i],y[i])
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\glassbox\_ebm\_ebm.py", line 689, in fit
+    native = Native.get_native_singleton()
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\utils\_native.py", line 111, in get_native_singleton
+    native._initialize(is_debug=is_debug)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\utils\_native.py", line 1055, in _initialize
+    self._unsafe = ct.cdll.LoadLibrary(Native._get_ebm_lib_path(debug=is_debug))
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\GEM07\Documents\Codex\2026-11-01\https-www-kaggle-com-competitions-playground\work\ebm_refine\vendor\interpret\utils\_native.py", line 1048, in _get_ebm_lib_path
+    raise OSError(msg)
+OSError: Could not find libebm shared library.

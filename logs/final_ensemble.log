@@ -1,0 +1,12 @@
+features: 66
+fold 0: lgb 0.943831 xgb 0.944554 cat 0.943802
+fold 1: lgb 0.947339 xgb 0.947929 cat 0.947846
+fold 2: lgb 0.950616 xgb 0.951042 cat 0.950553
+fold 3: lgb 0.946133 xgb 0.946042 cat 0.945798
+fold 4: lgb 0.940814 xgb 0.941098 cat 0.942157
+
+lgb OOF: 0.945679
+xgb OOF: 0.946085
+cat OOF: 0.945984
+blend best weights lgb/xgb/cat = (np.float64(0.25), np.float64(0.35000000000000003), np.float64(0.39999999999999997))  OOF AUC = 0.946640
+saved submission.csv (elapsed 748s)

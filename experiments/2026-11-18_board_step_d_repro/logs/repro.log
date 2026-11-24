@@ -1,0 +1,36 @@
+{
+  "pins": {
+    "base_ours": {
+      "file": "goodpjw2008_v9_submission.csv",
+      "match": true
+    },
+    "base_bhuv": {
+      "file": "bhuvannr_step10_submission.csv",
+      "match": true
+    },
+    "rmlp_v15": {
+      "file": "yekenot_realmlp_pytabkit_v15_submission.csv",
+      "match": true
+    },
+    "rmlp_v28": {
+      "file": "yekenot_realmlp_pytorch_v28_submission.csv",
+      "match": true
+    },
+    "stack": {
+      "file": "alexchilton_v23_submission.csv",
+      "match": true
+    }
+  },
+  "chain": {
+    "rows": 299984,
+    "step_b_weight": -0.009241,
+    "step_c_weight": 0.029763,
+    "step_d_weight": 0.031552,
+    "step_d_members": 91
+  },
+  "bank": {
+    "files": 140,
+    "digest": "ddd0b8e8112d49846e415a4ddbead968bce6d50fb8f351785f21a8053f420538",
+    "match": true
+  }
+}

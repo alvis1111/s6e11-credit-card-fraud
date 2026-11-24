@@ -1,0 +1,11 @@
+{
+  "user_reported_public_score": 0.95179,
+  "previous_public_best": 0.95166,
+  "public_delta": 0.00013,
+  "reported_at": "2026-11-06 11:23 Asia/Shanghai",
+  "candidate": "submissions/submission_candidate_public_gb_bag5_rank10_oof_0.951646.csv",
+  "archived_best": "submissions/submission_best_0.95179.csv",
+  "previous_best_retained": "submissions/submission_best_0.95166.csv",
+  "candidate_sha256": "8d6486e9a5204ebd95da5f5004c7aedbb435ee182dbe4dfec4f4dc926f8cde9a",
+  "root_submission_updated": true
+}

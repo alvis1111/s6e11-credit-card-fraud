@@ -1,0 +1,244 @@
+{
+  "experiment": "2026-11-11_public_next_steps",
+  "files": [
+    {
+      "path": "extract_notebooks.py",
+      "bytes": 603,
+      "sha256": "d3e8aa2c14752f93372c994170fddf195c23d9b376f901a05825fa57ff0d4ab0",
+      "role": "script"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9589,
+      "sha256": "18d18ff87f0c5999c4131ef8a8fd146728b567e81afe4ee9839b2fc342d0b762",
+      "role": "doc"
+    },
+    {
+      "path": "results/assessment.json",
+      "bytes": 5636,
+      "sha256": "de3152a4347395e757e9a8f1220283c61c4a36304f3304a4b47b8e546d9b59dc",
+      "role": "result"
+    },
+    {
+      "path": "sources/aman_apex/s6e11-podium-apex-public-lb-0-95340.ipynb",
+      "bytes": 4432,
+      "sha256": "b3625072611f63b882d87c621f74af10ef72fb02e6af04e44fb6e129e66922f8",
+      "role": "other"
+    },
+    {
+      "path": "sources/aman_apex/s6e11-podium-apex-public-lb-0-95340.txt",
+      "bytes": 3651,
+      "sha256": "1f9ddfc8c36072b3f41d7ca60496bcd4cd59c3a13ad6f40458880b03905f83ec",
+      "role": "doc"
+    },
+    {
+      "path": "sources/areeb_ladders/output/submission.csv",
+      "bytes": 7880432,
+      "sha256": "ae59376b63430546477c957f1caf1c39670409d346bdcb2936671a18f5082992",
+      "role": "data"
+    },
+    {
+      "path": "sources/areeb_ladders/s6e11-three-ladders-two-steps-lb-0-95347.ipynb",
+      "bytes": 11874,
+      "sha256": "6f86d3772c6f2b29e224c42391d32acd5c16044ca3764aa2097e59cb6f46a571",
+      "role": "other"
+    },
+    {
+      "path": "sources/areeb_ladders/s6e11-three-ladders-two-steps-lb-0-95347.txt",
+      "bytes": 11618,
+      "sha256": "05875c7d3faf07a1e58895fc6f3dd39c1f4a077a486b8099529ebfb6dc6682ba",
+      "role": "doc"
+    },
+    {
+      "path": "sources/compact_lm_updated/s6e11-compact-lm-ladder-updated.ipynb",
+      "bytes": 7533,
+      "sha256": "3e2bc25402f88cd112b00dbb362338ab9adc2435600f1962bd006fe4b8079519",
+      "role": "other"
+    },
+    {
+      "path": "sources/compact_lm_updated/s6e11-compact-lm-ladder-updated.txt",
+      "bytes": 7239,
+      "sha256": "66b2408c378b901492d4304f7b48cc4f427fb751f8d5a85eafc656afc17e35b3",
+      "role": "doc"
+    },
+    {
+      "path": "sources/dariush_oof/s6e11-9-oof-models-your-model-cv-0-9477.ipynb",
+      "bytes": 11569,
+      "sha256": "b82da07247e886b90452cd032c962172c92d515d34c8164c18ebf9f6db2e1a30",
+      "role": "other"
+    },
+    {
+      "path": "sources/dariush_oof/s6e11-9-oof-models-your-model-cv-0-9477.txt",
+      "bytes": 10902,
+      "sha256": "031bea213b1dd73a79787c906adcb803f7e993d01cc640887307c8862a8b6c88",
+      "role": "doc"
+    },
+    {
+      "path": "sources/goodpjw_lm_ladder/s6e11-lm-ladder-part-1-own-lm-step-lb-0-95346.ipynb",
+      "bytes": 6889,
+      "sha256": "24e68f5542a564778725aeaea8803578bd54b09598000e8611db952baa92f2e5",
+      "role": "other"
+    },
+    {
+      "path": "sources/goodpjw_lm_ladder/s6e11-lm-ladder-part-1-own-lm-step-lb-0-95346.txt",
+      "bytes": 6419,
+      "sha256": "249a5db6d64960218c68186bc28f6bec18a5cd05be3cf2448d374e6537abb967",
+      "role": "doc"
+    },
+    {
+      "path": "sources/independent_wide/s6e11-independent-wide-stack-blend.ipynb",
+      "bytes": 3169,
+      "sha256": "0bd3a57a12101ca73aeff9ff2f9eb8ac782043e075271cf861b84e27a95804d7",
+      "role": "other"
+    },
+    {
+      "path": "sources/independent_wide/s6e11-independent-wide-stack-blend.txt",
+      "bytes": 2895,
+      "sha256": "51864a8e42e5b5386362cc375a1dccb729fd8d5f92d711adc499f53a9010f0b8",
+      "role": "doc"
+    },
+    {
+      "path": "sources/latest_datasets_final.json",
+      "bytes": 5374,
+      "sha256": "0bf1c169413d87645b04f9a6e7c79627df5e0c3533468af6c21439ca0a7286c4",
+      "role": "doc"
+    },
+    {
+      "path": "sources/latest_kernels_final.json",
+      "bytes": 23301,
+      "sha256": "c7774069d09896d80468f9a797167fb0d4793dbd0e99a693bf542e3f443292aa",
+      "role": "doc"
+    },
+    {
+      "path": "sources/malyshev_fusion/fraud-signal-lab-gpt-2-and-glm-fusion.ipynb",
+      "bytes": 2846,
+      "sha256": "735bfcd32b1211d9bef894f0894cec4ab41e58e4da138beeaa0ba2c3eac48422",
+      "role": "other"
+    },
+    {
+      "path": "sources/malyshev_fusion/fraud-signal-lab-gpt-2-and-glm-fusion.txt",
+      "bytes": 2610,
+      "sha256": "36290d19aa7d891bcadee4a4b5b3b0a649fb680de5e2bc4d934fc00de6dc43b0",
+      "role": "doc"
+    },
+    {
+      "path": "sources/mathsonchain_review/s6e11-fraud-what-worked-what-didn-t.ipynb",
+      "bytes": 68826,
+      "sha256": "acb9073b62425c9f6fc61010947866d9d3d0bb7af4b5834ce75f8dd3c0de28f5",
+      "role": "other"
+    },
+    {
+      "path": "sources/mathsonchain_review/s6e11-fraud-what-worked-what-didn-t.txt",
+      "bytes": 65577,
+      "sha256": "54cbebf81f7ff2a2629b0ec8e93a0d52353ed6bb4b26760a3057fa51ca8366b1",
+      "role": "doc"
+    },
+    {
+      "path": "sources/subodh_data/dataset-metadata.json",
+      "bytes": 5103,
+      "sha256": "a78a68db419dd0ccb1dc8b88546a99a55bc2e021efa43ef839d416c296e37f4d",
+      "role": "doc"
+    },
+    {
+      "path": "sources/subodh_data/files.json",
+      "bytes": 2725,
+      "sha256": "66375f1bcd7b66cee7656917a398c854c4a75ae8fdc21021a0fbdee1d01bfd2d",
+      "role": "doc"
+    },
+    {
+      "path": "sources/subodh_stack/leak-safe-2-level-stacking-0-95-lb.ipynb",
+      "bytes": 16652,
+      "sha256": "91da78dc7a50f56fe1044bfc731313b746a771dc71dc6a3d2dea1aed65ee647d",
+      "role": "other"
+    },
+    {
+      "path": "sources/subodh_stack/leak-safe-2-level-stacking-0-95-lb.txt",
+      "bytes": 13692,
+      "sha256": "2e267318d6e873bd7b808b933b354475f4112470a9a1708dce6a664ad34337f7",
+      "role": "doc"
+    },
+    {
+      "path": "sources/yash_expert/output/oof_predictions.csv",
+      "bytes": 82259876,
+      "sha256": "40dab3761d68767abbd1b2f1b7615aaa3fe2fa24f7ce284fdb38b2c223553563",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/s6e11-beginner-expert-lb-0-95306.log",
+      "bytes": 16059,
+      "sha256": "59a0973879ced0f18290b04e9a54e67c7f5ff8862907ec8e3796e85a0e0a5f6d",
+      "role": "other"
+    },
+    {
+      "path": "sources/yash_expert/output/submission.csv",
+      "bytes": 7880357,
+      "sha256": "2ad5c085a7e60ab917c2bd18b7a79f39c2fe2eb65f2728b03e4b15d0fee31a63",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/submission_A_logreg.csv",
+      "bytes": 8547297,
+      "sha256": "8863f14d48808458c79d91baf0537465a9d022e14a982bdbd137dc970e83a005",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/submission_B_lgb_te.csv",
+      "bytes": 8558834,
+      "sha256": "64c7463e906855f1b932453962361c814d4e9490aff57aab0f41355ef4ce4be2",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/submission_partC.csv",
+      "bytes": 8588442,
+      "sha256": "291b4207fe994fd842ae306f652203549ee62163629355cb39ce008f63d36553",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/submission_pooled.csv",
+      "bytes": 7880392,
+      "sha256": "5f1617132535f5b553d6d00fe057563169bddf5414f521cb3bd30cd62132cc79",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/submission_wide.csv",
+      "bytes": 7880392,
+      "sha256": "00956c7c74e5c0dfcf0edb4da3b804ac1ab70c6ddf9a04471e109691b3b5ca4d",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/submission_wide_x2.csv",
+      "bytes": 7880357,
+      "sha256": "2ad5c085a7e60ab917c2bd18b7a79f39c2fe2eb65f2728b03e4b15d0fee31a63",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/output/test_predictions.csv",
+      "bytes": 34695895,
+      "sha256": "00bcfe618ba76ebd4b48547abc659cb142ad1c2f8b7d9610f407c5e6c894de08",
+      "role": "data"
+    },
+    {
+      "path": "sources/yash_expert/s6e11-beginner-expert-lb-0-95306.ipynb",
+      "bytes": 108303,
+      "sha256": "4b2209d7da869723e6a837e74eaf955d41509319b425dfe97dd65e39fb8c91e9",
+      "role": "other"
+    },
+    {
+      "path": "sources/yash_expert/s6e11-beginner-expert-lb-0-95306.txt",
+      "bytes": 102488,
+      "sha256": "f1b2a448e2a9dfbb551e5eb87a44bb868a39123567fe9dce294b8b3407cd12da",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 38,
+    "bytes": 182589848,
+    "by_role": {
+      "script": 1,
+      "data": 10,
+      "result": 1,
+      "doc": 15,
+      "other": 11
+    }
+  }
+}

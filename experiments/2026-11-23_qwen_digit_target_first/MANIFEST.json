@@ -1,0 +1,119 @@
+{
+  "experiment": "2026-11-23_qwen_digit_target_first",
+  "files": [
+    {
+      "path": "evaluate_gate.py",
+      "bytes": 3329,
+      "sha256": "015a50088fce5c75e92b4055aab93246fcf77b2477943af2b9afef83aa999da4",
+      "role": "script"
+    },
+    {
+      "path": "kernel/kernel-metadata.json",
+      "bytes": 384,
+      "sha256": "d695173161bb37530318077d776a596c481cbc7c5b529e41e742f9f0e7c8de63",
+      "role": "doc"
+    },
+    {
+      "path": "kernel/qwen_tf.py",
+      "bytes": 15533,
+      "sha256": "53042d046f11f42a2d1b7f12498617d45c7c2c5922c0c10ab990d4d9cd6bcc6b",
+      "role": "script"
+    },
+    {
+      "path": "qwen_tf.py",
+      "bytes": 15252,
+      "sha256": "02a25cfffbd2ef185d3af84afd6ca5b158315748895e4d41acda3627fd5129b5",
+      "role": "script"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5151,
+      "sha256": "c6afc892cc9c9196a5f076bb209656f560cc22f06bbdae96c08d57463a3ef820",
+      "role": "doc"
+    },
+    {
+      "path": "results/d_fold0.npy",
+      "bytes": 1120064,
+      "sha256": "84c8c59e713474735ded3b93a1f712fb243360438adab43a6e0485b16227e2b0",
+      "role": "data"
+    },
+    {
+      "path": "results/gate.json",
+      "bytes": 691,
+      "sha256": "fc84810eb19659f7e87a790b8609b781952d6283f7386e93ffa9f83ab9ffcae9",
+      "role": "result"
+    },
+    {
+      "path": "results/ids_fold0.npy",
+      "bytes": 1120064,
+      "sha256": "d6545f6812b918377f70137c870afa7014bab5401cc113b02fc0fa625a72ec80",
+      "role": "data"
+    },
+    {
+      "path": "results/nll_fold0.npy",
+      "bytes": 2240000,
+      "sha256": "0e52d479b1dbbf79d7c979bd6c5f7afb9a18c0b1e4400300e14630c36e38cce6",
+      "role": "data"
+    },
+    {
+      "path": "results/run_kernel.log",
+      "bytes": 25974,
+      "sha256": "2126a6306448fac28cce98b5e3dda207a67b2cf99859e7b5f5664d3537d11d25",
+      "role": "other"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 307,
+      "sha256": "5b445406af8ff8a1933604b4110f3599456f7b33c0165cd1e14d13554ad8e2b1",
+      "role": "result"
+    },
+    {
+      "path": "results/train_log.txt",
+      "bytes": 10290,
+      "sha256": "78708c917d151bf0250368c983e5e43f69138d7f0be188d71104a65fafcb8f33",
+      "role": "doc"
+    },
+    {
+      "path": "runs/failed_v1/s6e11-qwen-digit-target-first-fold0.log",
+      "bytes": 4053,
+      "sha256": "b8e811c0b91177447efe7fcb162b0b2b79306044b7417c41ae3f04d2dd47ec42",
+      "role": "other"
+    },
+    {
+      "path": "runs/failed_v1/train_log.txt",
+      "bytes": 52,
+      "sha256": "bd1c42a4d1d7f3dd79d67dc51c01a618fa28497f03e97aa68f234ca1ad6275d3",
+      "role": "doc"
+    },
+    {
+      "path": "runs/failed_v2/s6e11-qwen-digit-target-first-fold0.log",
+      "bytes": 6967,
+      "sha256": "60a53de3adc5d0595ede4699dc0e0ddcf5b81c4f063bc553428d4559d4aaf25e",
+      "role": "other"
+    },
+    {
+      "path": "runs/failed_v2/train_log.txt",
+      "bytes": 122,
+      "sha256": "c4955d8d958cbfcdff9099db4fda0a72adad801f9d0d1b9e4011e30a1216f83e",
+      "role": "doc"
+    },
+    {
+      "path": "runs/status.txt",
+      "bytes": 182,
+      "sha256": "74e426ee3bf3470351108a08ed56bab9a3503151f5f40fef72e1d0e79acf241f",
+      "role": "doc"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 17,
+    "bytes": 4568415,
+    "by_role": {
+      "script": 3,
+      "data": 3,
+      "result": 2,
+      "doc": 6,
+      "other": 3
+    }
+  }
+}

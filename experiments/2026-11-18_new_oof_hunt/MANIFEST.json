@@ -1,0 +1,154 @@
+{
+  "experiment": "2026-11-18_new_oof_hunt",
+  "files": [
+    {
+      "path": "data/amanatar/README.md",
+      "bytes": 4077,
+      "sha256": "115e780a526c50d3b73d80d6740f087cb13060e3c3d578e762ad79e54580b7d5",
+      "role": "doc"
+    },
+    {
+      "path": "data/amanatar/s6e11_landmark_audit_metrics.csv",
+      "bytes": 979,
+      "sha256": "0b4d7ce609e7821f798885960243e75f1acc5122924806482909372ce37ffb45",
+      "role": "data"
+    },
+    {
+      "path": "data/amanatar/s6e11_sovereign_095423_vault.npz",
+      "bytes": 48546848,
+      "sha256": "9fa2ee3f6d4f1678b12bb8fead65f0f635d3d826ed184f5044b638b5e2d90c60",
+      "role": "data"
+    },
+    {
+      "path": "data/amanatar/sub_sovereign_3vertex_simplex_apex.csv",
+      "bytes": 5999692,
+      "sha256": "6da1ca9634b0fe5586b7cbe1c7a96d5bb8f9b3584f97f27ae359a7f7c78ffcf4",
+      "role": "data"
+    },
+    {
+      "path": "data/busyaprime/manifest.csv",
+      "bytes": 2395,
+      "sha256": "18267787031d308d240081d722549d87ea9e1825c3f20e73bf244ee236903a7e",
+      "role": "data"
+    },
+    {
+      "path": "data/busyaprime/oof.npy",
+      "bytes": 145591808,
+      "sha256": "eb77c3390dca9dccfabf30117e9028d7f7c4604643fa46cb6ea90dfe02f62419",
+      "role": "data"
+    },
+    {
+      "path": "data/busyaprime/tabm_oof.npy",
+      "bytes": 2799968,
+      "sha256": "aa0f917f7a4727377cbd349970cc45240137d2a5e589c1ab00a33972789eafcd",
+      "role": "data"
+    },
+    {
+      "path": "data/busyaprime/tabm_test.npy",
+      "bytes": 1200064,
+      "sha256": "bb8be80481656526e179e4132cc1e1a5086ffb685c88c39cbad905b10b23a94b",
+      "role": "data"
+    },
+    {
+      "path": "data/busyaprime/test.npy",
+      "bytes": 62396800,
+      "sha256": "de9a1103a58865efaa307386af4010e425428f29a4c68a80957ed3e532c79d2a",
+      "role": "data"
+    },
+    {
+      "path": "logs/eval_busyaprime.log",
+      "bytes": 1193,
+      "sha256": "026794652add03cf26fee5743cee9c527f573f17397dfbd849c8798fe0a477a9",
+      "role": "other"
+    },
+    {
+      "path": "logs/eval_pillars.log",
+      "bytes": 1676,
+      "sha256": "9b2c42ce14bf89945ddee2345aee4a1eeb48ffffd5257712b00e10006266ac58",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5850,
+      "sha256": "7d05ec65b0112096d8f606cd5556b7a7df47a60a7d65d89cf0bb291e03a7e795",
+      "role": "doc"
+    },
+    {
+      "path": "results/busyaprime_vs_k1.json",
+      "bytes": 22011,
+      "sha256": "6e45a63a986b591a7dc840f265e74b2b8a33fa3653bac4b2a0eddf1792da5d72",
+      "role": "result"
+    },
+    {
+      "path": "results/oof_blend_tabm.npy",
+      "bytes": 5599808,
+      "sha256": "383f87a0cb25719f6ff920ac3a34c3eb43291ec1d8090dca949a657d0a906538",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_blend_tabm_raw.npy",
+      "bytes": 5599808,
+      "sha256": "6974f6cb1250bc9869bcd9be9c0f3fe870ec332ca6503e98795738db236c8559",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_blend_tabm_rmlp.npy",
+      "bytes": 5599808,
+      "sha256": "8233e3a27aecfdf254efd5fe2629abd41a01750ff625b38f7566cab7fd31ce26",
+      "role": "data"
+    },
+    {
+      "path": "results/oof_blend_tabm_rmlp_raw.npy",
+      "bytes": 5599808,
+      "sha256": "79b721e8ee673b60152f416489b317f23b960a017e7a45a5a8fe1ef5ec7cc29b",
+      "role": "data"
+    },
+    {
+      "path": "results/pillars_vs_k1.json",
+      "bytes": 6451,
+      "sha256": "0749ae67a31097a6e47334ad0cafb1cfd03c0547d06dd2afabf67ced1d2b95a8",
+      "role": "result"
+    },
+    {
+      "path": "results/tabm_detail.json",
+      "bytes": 1743,
+      "sha256": "afb39d5260ad39a93582fb282eef1d57d4ad0b5ad707298d1ca0b37f0ba95047",
+      "role": "result"
+    },
+    {
+      "path": "scripts/eval_busyaprime.py",
+      "bytes": 5933,
+      "sha256": "b558b9921ab54f9f1091beb87267f041c28f427f4a22e4784205235b7d79f888",
+      "role": "script"
+    },
+    {
+      "path": "scripts/eval_pillars.py",
+      "bytes": 6188,
+      "sha256": "50b27de37f0bf3aca7d4933ae9fd770aafa033acfb41d7bd9138827beb52a9b8",
+      "role": "script"
+    },
+    {
+      "path": "scripts/eval_tabm_detail.py",
+      "bytes": 4913,
+      "sha256": "52ceb5dc0726c33b84a61057e6576d1e813d4ee22f732daf014043a82f7b13d8",
+      "role": "script"
+    },
+    {
+      "path": "sources/board_model_realmlp.txt",
+      "bytes": 43576,
+      "sha256": "dd505715a816a7270fe562659edf895f698658e389d8c77abaffea6f91cf4d67",
+      "role": "doc"
+    }
+  ],
+  "totals": {
+    "files": 23,
+    "bytes": 289041397,
+    "by_role": {
+      "script": 3,
+      "data": 12,
+      "result": 3,
+      "doc": 3,
+      "other": 2
+    }
+  }
+}

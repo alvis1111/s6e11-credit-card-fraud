@@ -1,0 +1,24 @@
+{"fold": 0, "variant": "on", "epoch": 0, "loss": 0.2710516039218943, "seconds": 23.3}
+{"fold": 0, "variant": "on", "epoch": 1, "loss": 0.04854301716816627, "seconds": 25.8}
+{"fold": 0, "variant": "on", "auc": 0.9185407871281587, "rows": 30000, "seconds": 26.3}
+{
+  "device": "cuda",
+  "n": 150000,
+  "params": {
+    "epochs": 2,
+    "lr": 0.001,
+    "batch": 1024,
+    "k": 1,
+    "seed": 2026,
+    "self_exclude": false
+  },
+  "runs": [
+    {
+      "fold": 0,
+      "variant": "on",
+      "auc": 0.9185407871281587,
+      "rows": 30000,
+      "seconds": 26.3
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+##### CELL 1 #####
+%%time
+!pip install -q pytabkit
+##### CELL 2 #####
+import random
+import warnings
+import numpy as np, pandas as pd
+from colorama import Fore, Style
+from importlib.metadata import version
+from sklearn.metrics import roc_auc_score
+from sklearn.model_selection import StratifiedKFold
+from sklearn.preprocessing import KBinsDiscretizer, TargetEncoder
+
+import torch
+import pytabkit
+from pytabkit import RealMLP_TD_Classifier
+
+warnings.filterwarnings('ignore')
+print("PyTorch  version:", torch.__version__)
+print("PyTabKit version:", version("pytabkit"))
+
+def seed_everything(seed: int):
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+seed_everything(42)
+##### CELL 4 #####
+train = pd.read_csv("/kaggle/input/competitions/playground-series-s6e11/train.csv")
+test = pd.read_csv("/kaggle/input/competitions/playground-series-s6e11/test.csv")
+print("Train shape:", train.shape)
+print("Test shape :", test.shape)
+##### CELL 6 #####
+%%time
+ID = 'id'
+TARGET = 'is_fraud'
+X = train.drop([ID, TARGET], axis=1); train_id = train[ID]
+y = train[TARGET]
+X_test = test.drop([ID], axis=1); test_id = test[ID]
+del train, test
+print("X      init shape:", X.shape)
+print("X_test init shape:", X_test.shape, "\n")
+
+cat_cols = X.select_dtypes(include=['object', 'bool']).columns.tolist()
+num_cols = X.select_dtypes(exclude=['object', 'bool']).columns.tolist()
+print("init len(cat_cols):", len(cat_cols))
+print("init len(num_cols):", len(num_cols), "\n")
+
+category_map = {}
+important_combos = [
+    ('merchant_category', 'card_type', 'txn_count_last_24h'),
+    ('merchant_category', 'customer_age'),
+]
+def feature_engineering(df, fit=False):
+    # Digit extraction
+    for col in ['amount_usd', 'hours_since_last_txn',
+                'velocity_score', 'distance_from_home_km']:
+        decimal_name = f"_{col}_decimal"
+        df[decimal_name] = (df[col] % 1).round(2).astype('float32')
+
+    # Categorize numericals
+    for col in num_cols + ['_amount_usd_decimal', '_hours_since_last_txn_decimal',
+                           '_velocity_score_decimal', '_distance_from_home_km_decimal']:
+        cat_name = f"{col}_cat_" if col in num_cols else f"{col[1:]}_cat_"
+        values = np.floor(df[col]) if col in num_cols else df[col]
+        if fit:
+            codes, uniques = values.factorize()
+            category_map[col] = uniques
+        else:
+            uniques = category_map[col]
+            code_map = {cat: i for i, cat in enumerate(uniques)}
+            codes = values.map(code_map).fillna(-1).astype('int32')
+        df[cat_name] = codes
+        df[cat_name] = df[cat_name].astype('category')
+
+    # Discretize numericals
+    bin_config = {'merchant_risk_score': [7], 'hours_since_last_txn': [500, 1000]}
+    for col, bins_list in bin_config.items():
+        for n_bins in bins_list:
+            for strategy in ['quantile']:
+                bin_name = f"{col}_{n_bins}_{strategy}_bin_"
+                if fit:
+                    kb = KBinsDiscretizer(
+                        n_bins=n_bins,
+                        encode='ordinal',
+                        strategy=strategy,
+                        subsample=None
+                    )
+                    binned = kb.fit_transform(df[[col]]).ravel().astype('int32')
+                    category_map[bin_name] = kb
+                else:
+                    kb = category_map[bin_name]
+                    binned = kb.transform(df[[col]]).ravel().astype('int32')
+                df[bin_name] = binned
+                df[bin_name] = df[bin_name].astype('category')
+
+    # Create interaction categories
+    combo_names = []
+    for cols in important_combos:
+        combo_name = '_'.join(cols) + '_'
+        combo_names.append(combo_name)
+        combo_series = df[cols[0]].astype(str)
+        for col in cols[1:]:
+            combo_series = combo_series + '_' + df[col].astype(str)
+        if fit:
+            codes, uniques = pd.factorize(combo_series, sort=False)
+            category_map[combo_name] = uniques
+        else:
+            uniques = category_map[combo_name]
+            code_map = {cat: i for i, cat in enumerate(uniques)}
+            codes = combo_series.map(code_map).fillna(-1).astype('int32')
+        df[combo_name] = codes
+        df[combo_name] = df[combo_name].astype('category')     
+
+    new_cat_cols = [col for col in df.columns if col.endswith('_')]
+    new_num_cols = [col for col in df.columns if col.startswith('_')]
+    return df, new_cat_cols, new_num_cols, combo_names
+
+X, new_cat_cols, new_num_cols, combo_names = feature_engineering(X, fit=True)
+X_test, _, _, _ = feature_engineering(X_test, fit=False)
+cat_cols += new_cat_cols; num_cols += new_num_cols
+print("len(new_cat_cols):", len(new_cat_cols))
+print("len(new_num_cols):", len(new_num_cols), "\n")
+
+print("prep len(cat_cols):", len(cat_cols))
+print("prep len(num_cols):", len(num_cols), "\n")
+print("X      prep shape:", X.shape)
+print("X_test prep shape:", X_test.shape, "\n")
+##### CELL 8 #####
+class CFG:
+    FOLDS = 5
+    SEED = 42
+    TE = True
+
+params = {
+    'random_state': 42,
+    'verbosity': 2,
+    'val_metric_name': '1-auc_ovr',
+
+    'n_ens': 8,
+    'n_epochs': 2,
+    'batch_size': 288,
+    'use_early_stopping': False,
+    'early_stopping_additive_patience': 10,
+    'early_stopping_multiplicative_patience': 1,
+
+    'lr': 0.053,
+    'wd': 0.015,
+    'sq_mom': 0.988,
+    'lr_sched': 'flat_anneal',
+    'wd_sched': 'cos_log_15',
+    'first_layer_lr_factor': 0.25,
+
+    'embedding_size': 5,
+    'max_one_hot_cat_size': 16,
+    'hidden_sizes': [512, 256, 128],
+    'act': 'silu',
+    'p_drop': 0.05,
+    'p_drop_sched': 'pow5',
+
+    'plr_hidden_1': 16,
+    'plr_hidden_2': 8,
+    'plr_act_name': 'gelu',
+    'plr_lr_factor': 0.1151,
+    'plr_sigma': 0.75,
+
+    'ls_eps': 0.01,
+    'ls_eps_sched': 'sqrt_cos',
+
+    'add_front_scale': False,
+    'bias_init_mode': 'neg-uniform-dynamic-2',
+    'tfms': ['one_hot', 'median_center', 'robust_scale',
+             'smooth_clip', 'embedding', 'l2_normalize'],
+}
+##### CELL 10 #####
+%%time
+skf = StratifiedKFold(n_splits=CFG.FOLDS, shuffle=True, random_state=CFG.SEED)
+oof_preds = np.zeros(len(X))
+test_preds = np.zeros(len(X_test))
+
+for fold, (tr_idx, val_idx) in enumerate(skf.split(X, y), 1):
+    X_tr = X.iloc[tr_idx].copy()
+    X_val = X.iloc[val_idx].copy()
+    y_tr = y.iloc[tr_idx]
+    y_val = y.iloc[val_idx]
+    X_tst = X_test.copy()
+
+    if CFG.TE:
+        te_cols = combo_names + ['hours_since_last_txn']
+        TE = TargetEncoder(cv=CFG.FOLDS, smooth='auto', shuffle=True, random_state=CFG.SEED)
+        tr_enc = TE.fit_transform(X_tr[te_cols], y_tr)
+        val_enc = TE.transform(X_val[te_cols])
+        tst_enc = TE.transform(X_tst[te_cols])
+
+        te_names = [f"_{col}TE" for col in te_cols]
+        X_tr[te_names] = tr_enc
+        X_val[te_names] = val_enc
+        X_tst[te_names] = tst_enc    
+
+    if fold == 1: print("len(FEATURES):", len(X_tr.columns.tolist()), "\n")
+    print("#"*16)
+    print(f"### Fold {fold}/{CFG.FOLDS} ...")
+    print("#"*16)
+
+    model = RealMLP_TD_Classifier(**params)
+    model.fit(X_tr, y_tr, X_val, y_val)
+
+    val_preds = model.predict_proba(X_val)[:, 1]
+    fold_test_preds = model.predict_proba(X_tst)[:, 1]
+
+    oof_preds[val_idx] = val_preds
+    test_preds += fold_test_preds / CFG.FOLDS
+
+    fold_score = roc_auc_score(y_val, val_preds)
+    print(f"{Fore.GREEN}{Style.BRIGHT}Fold {fold} | Score: {fold_score:.5f}{Style.RESET_ALL}\n")
+    torch.cuda.empty_cache()
+##### CELL 12 #####
+oof_score = roc_auc_score(y, oof_preds)
+print("\n" + "="*26)
+print(f"Overall OOF Score: {Fore.BLACK}{Style.BRIGHT}{oof_score:.5f}{Style.RESET_ALL}")
+print("="*26)
+
+oof_df = pd.DataFrame({ID: train_id, TARGET: oof_preds})
+oof_df.to_csv('oof_preds.csv', index=False)
+
+sub = pd.DataFrame({ID: test_id, TARGET: test_preds})
+sub.to_csv('submission.csv', index=False)
+sub.head()
+##### CELL 13 #####

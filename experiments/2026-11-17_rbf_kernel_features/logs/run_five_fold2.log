@@ -1,0 +1,11 @@
+fold 0: reused cached predictions
+fold 1: reused cached predictions
+fold 2: reused cached predictions
+fold 3: reused cached predictions
+fold 4: reused cached predictions
+{"fold": 0, "converged": "reused", "part12_auc": 0.951773603, "part12_blend_auc": 0.95176973, "part12_delta": -3.873e-06, "k1_auc": 0.951713056, "k1_blend_auc": 0.951681362, "k1_delta": -3.1694e-05, "own_auc": 0.941559977}
+{"fold": 1, "converged": "reused", "part12_auc": 0.952530814, "part12_blend_auc": 0.952609196, "part12_delta": 7.8382e-05, "k1_auc": 0.952676056, "k1_blend_auc": 0.952712133, "k1_delta": 3.6077e-05, "own_auc": 0.944354253}
+{"fold": 2, "converged": "reused", "part12_auc": 0.957372412, "part12_blend_auc": 0.957296612, "part12_delta": -7.58e-05, "k1_auc": 0.957535996, "k1_blend_auc": 0.957435973, "k1_delta": -0.000100023, "own_auc": 0.947138996}
+{"fold": 3, "converged": "reused", "part12_auc": 0.952696871, "part12_blend_auc": 0.952633528, "part12_delta": -6.3343e-05, "k1_auc": 0.952750265, "k1_blend_auc": 0.952652656, "k1_delta": -9.7609e-05, "own_auc": 0.94228495}
+{"fold": 4, "converged": "reused", "part12_auc": 0.94845164, "part12_blend_auc": 0.948435763, "part12_delta": -1.5878e-05, "k1_auc": 0.948600878, "k1_blend_auc": 0.948546316, "k1_delta": -5.4562e-05, "own_auc": 0.93803977}
+SUMMARY {"part12": {"base_auc": 0.952565134, "blend_auc": 0.952549138, "delta": -1.5997e-05, "folds_better": 1, "per_fold_delta": [-3.873176954605206e-06, 7.838176681895792e-05, -7.579969878512838e-05, -6.334300715016283e-05, -1.5877698741006974e-05], "boot95": [-5.109536805106007e-05, 2.2779475492223916e-05], "first_two_folds_delta": 3.7894e-05, "passed": false}, "k1": {"base_auc": 0.952655329, "blend_auc": 0.952606324, "delta": -4.9006e-05, "folds_better": 1, "per_fold_delta": [-3.169415106918372e-05, 3.607748729617111e-05, -0.00010002328770575275, -9.760900748634338e-05, -5.456211152532475e-05], "boot95": [-8.342073800282623e-05, -1.142797946384336e-05], "first_two_folds_delta": 2.914e-06, "passed": false}}
