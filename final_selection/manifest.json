@@ -1,927 +1,1060 @@
 {
-  "created_at": "2026-11-15",
-  "root_submission_modified": true,
-  "files": [
-    {
-      "path": "final_selection/submission_cv_0.95393.csv",
-      "role": "primary_private_pick",
-      "public_lb": 0.95393,
-      "public_lb_source": "kaggle competitions submissions API + user confirmation, ref 58705235, 2026-11-22 05:53:13 UTC",
-      "matched_oof": 0.9527723622,
-      "source_archive": "submissions/submission_candidate_primary_davut_wall35_oof_0.952772.csv",
-      "audit": "experiments/2026-11-22_davut_wall_stack_blend/",
-      "sha256": "93f1873b029ec73b3fc1f9b2c9810c4aa96c9ef22f5a962d9798588de0b06f8d",
-      "submitted_ref": 58705235
-    },
-    {
-      "path": "final_selection/submission_public_0.95567.csv",
-      "role": "public_backup",
-      "public_lb": 0.95567,
-      "public_lb_source": "kaggle competitions submissions API + user confirmation, ref 58780904, 2026-11-23 13:46:05.063000 UTC",
-      "matched_oof": null,
-      "source_archive": "submissions/submission_candidate_areeb_v43_quarter_step_author_public_0.95567.csv",
-      "source_kernel": "areebbb/s6e11-which-signals-rank-fraud-lb-0-95567",
-      "audit": "experiments/2026-11-23_areeb_quarter_step/",
-      "sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
-      "submitted_ref": 58780904,
-      "note": "no matched OOF; public-score hedge only; do not replace private primary 58705235"
-    }
-  ],
-  "updated_at": "2026-11-23",
-  "retired": [
-    {
-      "path": "submissions/submission_candidate_k1_realmlp_v5_v28.csv",
-      "role": "previous primary_private_pick (0.95385)",
-      "public_lb": 0.95385,
-      "matched_oof": 0.9527175532,
-      "retired_at": "2026-11-22",
-      "reason": "superseded by 58705235 (0.65*L(prev_primary) + 0.35*L(davut_wall::stack_all)): OOF +5.48e-5 (5/5 folds, nested +5.51e-5) and public LB +8.0e-5 (0.95385 -> 0.95393)",
-      "sha256": "a75a4fb2717d453e811c378da4ce5735c8148f2c4ab4e824ab8491f1cf274e80",
-      "submitted_ref": 58507753
-    },
-    {
-      "path": "submissions/submission_candidate_pjw_step_e_0.95487.csv",
-      "role": "previous public_backup (0.95487)",
-      "public_lb": 0.95487,
-      "retired_at": "2026-11-21",
-      "reason": "public 4.9e-4 below the board 0.95536 file; its rebuilt OOF (0.9519385, -7.79e-4 vs the primary) remains on record but the second slot is a public-score hedge, so OOF does not decide this slot",
-      "sha256": "f42c7c50720d82ccf651ce5f205e8c9d462a53e7e0e45aa569bec0d138817235",
-      "submitted_ref": 58508624
-    },
-    {
-      "path": "submissions/submission_best_0.95424.csv",
-      "role": "previous public_backup",
-      "public_lb": 0.95424,
-      "retired_at": "2026-11-18",
-      "reason": "public-only file with no matched OOF; replaced by step E (0.95487), which the author reports as CV-supported (+6.7, 4/5)",
-      "sha256": "04152fd4352264e811618a9e05bf6fca3c54c82f9e1135e70ce76324fb183c04"
-    },
-    {
-      "path": "submissions/submission_cv_0.95379_goodpjw.csv",
-      "role": "previous primary (K1 itself)",
-      "public_lb": 0.95379,
-      "matched_oof": 0.9526642487,
-      "retired_at": "2026-11-18",
-      "sha256": "0db9a63bf70e120302a818bf96af68c048ff50750b2545c0d2f402a1d57ca71b"
-    },
-    {
-      "path": "submissions/submission_best_0.95285.csv",
-      "role": "previous cv hedge (Part 12)",
-      "public_lb": 0.95285,
-      "matched_oof": 0.952565134,
-      "retired_at": "2026-11-17",
-      "sha256": "ec61a3c82c6b4c71cf5a1e4c269c8ebae6f55d951f53f7c180a1f6e10a558679"
-    },
-    {
-      "path": "submissions/submission_candidate_board_0.95555.csv",
-      "role": "previous public_backup (online)",
-      "public_lb": 0.95555,
-      "matched_oof": null,
-      "retired_at": "2026-11-23",
-      "reason": "superseded by ref 58780904 / 0.95567 (+0.00012 public); historical archive retained",
-      "sha256": "b5c7e1511e86c6480c9b0b3afc7b9a5ad79dc3d102a39c17abcfb32664d49c41",
-      "submitted_ref": 58703666
-    },
-    {
-      "path": "submissions/submission_candidate_board_0.95536.csv",
-      "role": "previous public_backup (local final_selection archive)",
-      "public_lb": 0.95536,
-      "matched_oof": null,
-      "retired_at": "2026-11-23",
-      "reason": "superseded by ref 58780904 / 0.95567; removed only from final_selection, historical archive retained",
-      "sha256": "d73c42075ddde3c0f0746482cc42f955cfde9d25d2ec7f6771fc1c43fd5fd2f9",
-      "submitted_ref": 58643607
-    }
-  ],
-  "decision": "final two recommended: private primary 58705235 (public 0.95393, OOF 0.9527723622444482) + public hedge 58780904 (user-confirmed public 0.95567, no matched OOF); the public file must not displace the OOF-supported private primary",
-  "submission_priority": [
-    {
-      "order": 1,
-      "path": "final_selection/submission_cv_0.95393.csv",
-      "role": "primary_private_pick",
-      "submitted_ref": 58705235,
-      "public_lb": 0.95393,
-      "matched_oof": 0.9527723622
-    },
-    {
-      "order": 2,
-      "path": "final_selection/submission_public_0.95567.csv",
-      "role": "public_backup",
-      "submitted_ref": 58780904,
-      "public_lb": 0.95567,
-      "public_lb_source": "kaggle competitions submissions API + user confirmation, ref 58780904, 2026-11-23 13:46:05.063000 UTC",
-      "matched_oof": null,
-      "note": "public-only hedge; previous 58703666 / 0.95555 and 58643607 / 0.95536 remain archived"
-    }
-  ],
-  "checks": {
-    "k1_plus_5pct_own_te": {
-      "pooled_delta_per_fold_rank": -6.295679631285189e-06,
-      "pooled_delta_global_rank": -6.765e-06,
-      "folds_better": 2,
-      "verdict": "the recipe that lifted public 0.95422 -> 0.95424 gives no gain on K1"
-    },
-    "rbf_5pct_on_k1": {
-      "pooled_delta": -4.9006e-05,
-      "folds_better": 1
-    },
-    "rbf_5pct_on_part12": {
-      "pooled_delta": -1.5997e-05,
-      "folds_better": 1
-    },
-    "v15_swap_on_k1": {
-      "primary_auc": 0.9527175532,
-      "swap_auc": 0.9526908173,
-      "delta": -2.6735818564271874e-05,
-      "folds_better": 1,
-      "verdict": "replacing v5 by the stronger v15 single model makes the 0.15 correction worse; the 2026-11-20 check is archived in experiments/2026-11-20_v15_replacement_check/"
-    },
-    "p2_nested_pool": {
-      "members_unique": 200,
-      "equal_weight_grouped_auc": 0.9517565535280157,
-      "equal_weight_grouped_delta": -0.0009558759594044952,
-      "best_full_stack_C": 0.001,
-      "best_full_stack_auc": 0.952529082764962,
-      "best_full_stack_delta": -0.00018334672245823302,
-      "best_full_stack_folds_better": 1,
-      "meta_gbdt_auc": 0.9517111521690987,
-      "meta_gbdt_delta": -0.0010012773183214474,
-      "meta_gbdt_folds_better": 0,
-      "c_path": {
-        "0.003": -0.0001943524156781118,
-        "0.01": -0.0002153300179619233,
-        "0.03": -0.0002832240440990841
-      },
-      "verdict": "the 200-member pool cannot reproduce K1 under honest nested fitting at any tested C; P2 route closed and P3 has no delivery path through it",
-      "audit": "experiments/2026-11-20_nested_stack/"
-    },
-    "second_slot_board_095536": {
-      "path": "submissions/submission_candidate_board_0.95536.csv",
-      "source_kernel": "goodpjw2008/s6e11-board-model-realmlp-lb-0-95536",
-      "claimed_public_lb": 0.95536,
-      "public_lb_verified": true,
-      "public_lb_actual": 0.95536,
-      "submitted_ref": 58643607,
-      "submitted_at": "2026-11-21 01:06:28 UTC",
-      "sha256": "d73c42075ddde3c0f0746482cc42f955cfde9d25d2ec7f6771fc1c43fd5fd2f9",
-      "rows": 299984,
-      "spearman_vs_primary": 0.9856888360714161,
-      "spearman_vs_step_e": 0.9917502971273768,
-      "ladder_crosscheck": "the kernel's submission_step_e.csv is byte-identical to final_selection/submission_public_0.95487.csv",
-      "status": "submitted 2026-11-21 01:06:28 UTC (ref 58643607), public 0.95536 confirmed, promoted to public_backup; the retired step E keeps its own record",
-      "audit": "experiments/2026-11-20_second_slot_095536/"
-    },
-    "zero_fraud_zones": {
-      "in_sample_all": 4.086063882602353e-05,
-      "crossfit_all": -4.007015563214367e-05,
-      "crossfit_z1_mean": 2.0311721821753003e-05,
-      "crossfit_z1_folds_better": 5,
-      "crossfit_z1_per_fold": [
-        2.3058769383244027e-05,
-        1.9969857105617272e-05,
-        1.5389871206417105e-05,
-        1.6421455547366293e-05,
-        2.6718655866120322e-05
-      ],
-      "verdict": "the +4.09e-5 quoted by the community is in-sample; re-learning the rectangles per fold gives -4.0e-5 (3/5). Only mrs<13.1 survives cross-fit (+2.03e-5, 5/5, threshold 13.1 in every fold) and it stays below the +5e-5 gate, so nothing is applied",
-      "audit": "experiments/2026-11-22_zero_fraud_zones/"
-    },
-    "nat1_on_primary": {
-      "fold0_fit_fold1_score": -2.3246380260744104e-05,
-      "fold1_fit_fold0_score": -0.00021866663956060517,
-      "both_negative": true,
-      "verdict": "self-trained natural-text LM adds nothing on top of the primary in either direction; the remaining three folds are not trained",
-      "audit": "experiments/2026-11-20_nat1_on_primary/"
-    },
-    "second_slot_bootstrap": {
-      "resamples": 400,
-      "rows_per_resample": 240000,
-      "seed": 42,
-      "primary_level_sd": 0.0015820782655452928,
-      "k1": {
-        "p_beats_primary": 0.0975,
-        "mean_max_gain": 2.20362034674626e-06
-      },
-      "part12": {
-        "p_beats_primary": 0.0625,
-        "mean_max_gain": 3.0107424532341275e-06
-      },
-      "step_e": {
-        "p_beats_primary": 0.0,
-        "mean_max_gain": 0.0
-      },
-      "verdict": "replacing the backup gains at most 3.0e-6 in expectation; keeping step E covers the public-board scenario at zero downside because the better of the two counts",
-      "audit": "experiments/2026-11-20_second_slot_bootstrap/"
-    },
-    "offset_residual_200": {
-      "version": 3,
-      "offset": "per-fold Platt (a*primary+b), fitted on training rows only",
-      "pooled": 0.9526902127611432,
-      "pooled_delta": -2.221672627700233e-05,
-      "per_fold": [
-        4.235626740556331e-05,
-        -5.6530511163832564e-05,
-        1.6817621220521772e-05,
-        2.8394980420065608e-05,
-        -0.00014209142141563547
-      ],
-      "folds_better": 3,
-      "chosen_lambda_per_fold": [
-        0.01,
-        0.001,
-        0.001,
-        0.001,
-        0.001
-      ],
-      "verdict": "no stable linear residual direction over the 200-member pool once the primary is a fixed calibrated offset; v1/v2 implementations are documented as void",
-      "audit": "experiments/2026-11-20_offset_residual_200/"
-    },
-    "moe_gate_lm_vs_nonlm": {
-      "gate_auc": 0.9519750956477157,
-      "constant_auc": 0.9519848573693315,
-      "gate_minus_constant": -9.761721615819674e-06,
-      "folds_better_than_constant": 2,
-      "experts_spearman": 0.9753,
-      "verdict": "sample-level gating does not beat a scalar gate and both experts sit 7.3e-4 below the primary; no conditional complementarity to exploit",
-      "audit": "experiments/2026-11-20_moe_gate/"
-    },
-    "post_upgrade_screen_2026_11_22": {
-      "baseline_ref": 58705235,
-      "baseline_global_auc": 0.9527723622444482,
-      "mojjeed_vs_davut2027_spearman": 0.9904222981930763,
-      "mojjeed_seed42_mean_delta": -2.3051012589814235e-06,
-      "mojjeed_24_fields_offset_delta": -1.6929349768712854e-06,
-      "storyteller_two_seed_delta": 2.2740268283971687e-06,
-      "megayak_mlp4_delta": -2.52e-05,
-      "megayak_mlp4_minus_mlp2_delta": 9.13e-06,
-      "mayank_delta": -5.007955228841787e-06,
-      "any_passed": false,
-      "verdict": "all 9 remaining unscreened public signals (including mojjeed Storyteller seed 42, 24 per-field LLR residual, megayak mlp4, mayank) fail the +5e-5 gate on top of 58705235; public OOF search closed",
-      "audit": "experiments/2026-11-22_post_upgrade_screen/"
-    },
-    "candidate_58705235": {
-      "oof_global_auc": 0.9527723622444482,
-      "oof_delta_vs_58507753": 5.480908061972212e-05,
-      "oof_nested_delta": 5.513411916369115e-05,
-      "folds_better": 5,
-      "lofo_min": 5.011362248030782e-05,
-      "paired_bootstrap_95ci": [
-        3.6737262027214405e-06,
-        0.00011238316646423333
-      ],
-      "public_score": 0.95393,
-      "public_delta_vs_58507753": 8e-05,
-      "audit": "experiments/2026-11-22_davut_wall_stack_blend/",
-      "note": "aligned OOF (+5.48e-5, 5/5) and public LB (+8.0e-5) gain even while diluting K1 with 35% zero-LB-feedback nested stack"
-    },
-    "candidate_58507753": {
-      "oof_delta_vs_k1": 5.330445669204931e-05,
-      "folds_better": 5,
-      "public_delta_vs_k1": 6e-05,
-      "note": "two independent measurements agree in sign and magnitude"
-    },
-    "pjw_step_e": {
-      "step_e_oof_reproduced": 0.9519385456538969,
-      "step_e_vs_primary_oof_delta": -0.0007790075099315397,
-      "step_e_vs_primary_folds_better": 0,
-      "step_e_oof_audit": "experiments/2026-11-18_step_e_oof/",
-      "step_e_note": "author OOF section rebuilt after obtaining the PyTabKit v15 OOF; all nine printed step deltas reproduced; in-sample replay, so the OOF side flatters step E and it is still 7.79e-4 below the primary with 0/5 folds",
-      "reproduced_step_d_rank_corr": 1.0,
-      "step_f_oof": -11.7,
-      "step_f_folds": 0,
-      "step_e_oof_author_report": 6.7,
-      "step_e_folds_author_report": 4
-    },
-    "blend_e_main10": {
-      "public": 0.95482,
-      "delta_vs_step_e": -5e-05,
-      "verdict": "adding 10% of the main pick to step E lowers the public score"
-    },
-    "aux_noflag_2fold": {
-      "experiment": "experiments/2026-11-23_aux_noflag_2fold/",
-      "design": "shared trunk; main BCE on all rows + class-balanced aux BCE on 8-flag-zero rows only; lam=0.2; 12 epochs; folds 0/1; Kaggle T4",
-      "control_auc": {
-        "fold0": 0.939703367,
-        "fold1": 0.943830133
-      },
-      "treatment_auc": {
-        "fold0": 0.937790025,
-        "fold1": 0.941177447
-      },
-      "treat_minus_control": {
-        "fold0": -0.001913342,
-        "fold1": -0.002652687
-      },
-      "blend_primary_delta": {
-        "fold0": -9.039e-06,
-        "fold1": -0.0001492
-      },
-      "gate": {
-        "both_folds_beat_control": false,
-        "both_folds_primary_ge_5e-5": false,
-        "passed": false
-      },
-      "verdict": "closed: the auxiliary no-flag loss hurt the main head in both folds and did not help when blended into the main pick; no candidate generated",
-      "subgroup_delta": {
-        "clean_fraud_vs_all_normal": {
-          "fold0": 0.0004404,
-          "fold1": -0.0006058,
-          "n_pos": {
-            "fold0": 331,
-            "fold1": 291
-          }
-        },
-        "flagged_fraud_vs_all_normal": {
-          "fold0": -8.32e-05,
-          "fold1": -8.435e-05
-        }
-      },
-      "note": "subgroup figures are diagnostic only (331/291 positives); the gate is the all-row delta, which is negative in both folds"
-    },
-    "gpt2_dual_prefix_fold0": {
-      "experiment": "experiments/2026-11-23_gpt2_dual_prefix_2fold/",
-      "design": "same nat1 fold-0 checkpoint, same rows/order/budget (1 epoch, bs 32, lr 5e-5); control = original all-token CE, treatment = dual-prefix NLL difference d = NLL_false - NLL_true trained with BCEWithLogits(d, y)",
-      "control_auc": {
-        "fold0": 0.948054719
-      },
-      "treatment_auc": {
-        "fold0": 0.948090654
-      },
-      "treat_minus_control": {
-        "fold0": 3.5934e-05
-      },
-      "blend_primary_delta": {
-        "fold0": -8.3196e-05
-      },
-      "blend_secondary_delta": {
-        "fold0": -8.2661e-05
-      },
-      "diagnostic": {
-        "alpha_sweep": {
-          "0.02": -1.16e-05,
-          "0.05": -3.415e-05,
-          "0.10": -8.32e-05,
-          "0.20": -0.0002262,
-          "0.35": -0.0005559
-        },
-        "residual_standalone_auc": 0.4919,
-        "spearman_treat_control": 0.9775,
-        "spearman_treat_main": 0.9686,
-        "residual_mean_fraud": -0.001655,
-        "residual_mean_normal": 2.8e-05
-      },
-      "train_minutes": {
-        "control": 57.6,
-        "treatment": 285.5
-      },
-      "gate": {
-        "folds_evaluated": [
-          0
-        ],
-        "beat_control": true,
-        "primary_ge_5e-5": false,
-        "passed": false
-      },
-      "verdict": "closed: standalone +3.6e-5 vs the CE control but -8.32e-5 after blending into 58705235; residual is anti-informative (AUC 0.4919) and every alpha is negative, so fold 1 was not run"
-    },
-    "gpt2_hidden_feats_2fold": {
-      "experiment": "experiments/2026-11-23_gpt2_hidden_feats_2fold/",
-      "design": "frozen replica LM (trained on the original 20k only), fixed False prefix, fixed field order, 768-d last-field-token representation; 16 PCA dims (train-fold fit) added to a logistic on L(main)+L(llr); folds 0/1, train 559,968 / val 139,992 each",
-      "checkpoint_sha256": "18fd1bd5e15937a96ba5530477fca993d1fe43584205f1737ccac7f1fc269a45",
-      "fold0": {
-        "main": 0.95180692,
-        "base_only": 0.95180692,
-        "control": 0.951798751,
-        "treatment": 0.951755313,
-        "treatment_minus_main": -5.1607e-05,
-        "treatment_minus_control": -4.3438e-05
-      },
-      "fold1": {
-        "main": 0.952759434,
-        "base_only": 0.952759434,
-        "control": 0.952783856,
-        "treatment": 0.952740993,
-        "treatment_minus_main": -1.8441e-05,
-        "treatment_minus_control": -4.2864e-05
-      },
-      "diagnostic": {
-        "pca_explained_var": 0.855,
-        "component_auc_range": [
-          0.3654,
-          0.6368
-        ],
-        "component_corr_with_main_range": [
-          -0.196,
-          0.176
-        ]
-      },
-      "gate": {
-        "both_treatment_beats_control": false,
-        "both_treatment_minus_main_ge_5e-5": false,
-        "base_only_ok": true,
-        "control_drift_ok": true,
-        "passed": false
-      },
-      "cost_minutes": 68.3,
-      "verdict": "closed at the two-fold screen: the representation carries signal (components at 0.365-0.637 alone) but adds nothing linearly on top of the pick and LLR; both folds lose to the control by ~4.3e-5; no candidate"
-    },
-    "tabpfn_context_2fold": {
-      "experiment": "experiments/2026-11-23_tabpfn_context_2fold/",
-      "design": "2048-row / 64-fraud reference set; control uniformly random, treatment = per-cluster 48 frauds + 1488 normals nearest the centroid + 16 + 496 global; 16 KMeans clusters on held-out rows (label-free); TabPFN n_estimators=1 under a 72% VRAM cap",
-      "fold0": {
-        "main": 0.9518069202015349,
-        "control": 0.9316567637209898,
-        "treatment": 0.7726498811073004,
-        "treatment_cluster_rank": 0.7857319201708388,
-        "blend_control_delta": -0.00014785526633998014,
-        "blend_treatment_rank_delta": -0.0004294221753087246,
-        "clusters_treatment_better": "0/14"
-      },
-      "fold1": {
-        "main": 0.9527594340469789,
-        "control": 0.9368629896783276,
-        "treatment": 0.7914478408026233,
-        "treatment_cluster_rank": 0.8070633850659623,
-        "blend_control_delta": 0.00012887036307018818,
-        "blend_treatment_rank_delta": -0.0009412306028122597,
-        "clusters_treatment_better": "0/16"
-      },
-      "gate": {
-        "both_folds_treatment_gt_control": false,
-        "both_folds_blend_ge_5e-5": false,
-        "any_fold_blend_ge_5e-5": false,
-        "passed": false
-      },
-      "verdict": "closed: local reference sets destroy TabPFN's positive-vs-marginal contrast (0/30 clusters better); no candidate"
-    },
-    "tabpfn_35_on_primary_58705235": {
-      "source": "davutkursun/s6e11-tfms-on-2xt4-do-they-add-to-the-stack",
-      "tabpfn_oof_auc": 0.9485306796645354,
-      "primary_oof_auc": 0.9527723622444482,
-      "fold_id_exact_match": true,
-      "alpha_grid": [
-        0.0,
-        0.05,
-        0.1,
-        0.15,
-        0.2,
-        0.25,
-        0.3,
-        0.35,
-        0.4,
-        0.45,
-        0.5,
-        0.55,
-        0.6
-      ],
-      "chosen_alpha_per_fold": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "nested_foldrank_delta": 0.0,
-      "folds_better": 0,
-      "candidate_ready": false,
-      "record": "experiments/2026-11-23_tfm_primary_screen/",
-      "verdict": "closed: no positive weight selected in any held-out fold; no retraining and no candidate"
-    },
-    "areeb_quarter_step_095567": {
-      "source_kernel": "areebbb/s6e11-which-signals-rank-fraud-lb-0-95567",
-      "recipe": "V43 + 0.25 * (V43 - V42) in logit-rank space outside protected zones",
-      "author_reported_public_auc": 0.95567,
-      "user_measured_public_auc": 0.95567,
-      "submitted_ref": 58780904,
-      "submitted_at_utc": "2026-11-23 13:46:05.063000",
-      "submission_status": "SubmissionStatus.COMPLETE",
-      "private_auc": null,
-      "matched_oof_available": false,
-      "intended_use": "public_backup; primary_private_pick remains 58705235",
-      "rows": 299984,
-      "id_exact_match_sample": true,
-      "expected_author_sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
-      "actual_sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
-      "archive_path": "submissions/submission_candidate_areeb_v43_quarter_step_author_public_0.95567.csv",
-      "final_path": "final_selection/submission_public_0.95567.csv",
-      "current_public_gain_over_095555": 0.00012,
-      "selection_status": "recommended final two: 58705235 + 58780904; UI selection still needs user confirmation"
-    },
-    "final_conditional_denoising_5fold": {
-      "experiment": "experiments/2026-11-23_final_conditional_denoising/",
-      "design": "paired conditional Gaussian denoising of the 24 fields (same noise under the fraud and normal hypotheses); 3 fit folds, 1 disjoint pre-blend calibration fold, 1 held out, rotated over 5; weight grid 0..0.10; matched shuffled-label placebo",
-      "auc_within_fold_rank": {
-        "primary": 0.9527695526187346,
-        "denoiser": 0.952768254329026,
-        "placebo": 0.9527634632733224
-      },
-      "delta": -1.2982897086288858e-06,
-      "wins": 0,
-      "placebo_delta": -6.089345412241265e-06,
-      "weights": [
-        0.0,
-        0.005,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "member_auc": [
-        0.815025,
-        0.830999,
-        0.821229,
-        0.843675,
-        0.809244
-      ],
-      "gate": "pooled within-fold rank AUC gain >= 0.00005, >=4/5 improving folds and above matched shuffled-label arm",
-      "passed": false,
-      "seconds": 137.4,
-      "verdict": "closed: 0/5 folds improving, pooled -1.30e-6, far below +5e-5; no candidate"
-    },
-    "nonlinear_residual_5fold": {
-      "experiment": "experiments/2026-11-23_nonlinear_residual_5fold/",
-      "design": "LightGBM residual with init_score = rank-logit(main OOF); 27 features (24 raw + flag count + |L(K1)-L(wall)| + L(llr)); 7 leaves, lr 0.03, 300 fixed rounds; nested 5-fold; matched shuffled-label placebo",
-      "base_auc": 0.9527723622444482,
-      "residual_auc": 0.9518499140443776,
-      "delta": -0.0009224482000705914,
-      "placebo_auc": 0.6097497939566068,
-      "wins": 0,
-      "folds_delta": [
-        -0.0007356611593103413,
-        -0.0006977673768115977,
-        -0.0008075845013921779,
-        -0.0010881630133934284,
-        -0.0010921557419418804
-      ],
-      "passed": false,
-      "seconds": 1403.6,
-      "verdict": "closed: 0/5 folds, pooled -9.22e-4; the placebo at 0.610 shows this capacity destroys the pick's ordering, so only this configuration is closed"
-    },
-    "qwen_digit_target_first_fold0": {
-      "experiment": "experiments/2026-11-23_qwen_digit_target_first/",
-      "kernel": "elvisgem/s6e11-qwen-digit-target-first-fold0",
-      "design": "Qwen2.5-0.5B, single-digit tokenizer, target-first CE on field-value tokens only, LoRA r=16 (8.8M), random field order per row, 3 fixed orders at scoring, fold 0 only",
-      "auc_d": 0.9400813401353906,
-      "auc_main_fold0": 0.9518069202015349,
-      "w005": {
-        "auc": 0.9516843151891313,
-        "delta": -0.00012260501240357602
-      },
-      "w008": {
-        "auc": 0.9515912221687097,
-        "delta": -0.00021569803282517341
-      },
-      "subfold_positive": 0,
-      "train_steps": 21954,
-      "train_seconds": 16200,
-      "scoring_seconds": 11380,
-      "peak_vram_gib": 8.66,
-      "passed": false,
-      "verdict": "closed: standalone 0.9401 below the 0.9490 floor; blend -1.23e-4 / -2.16e-4; 0/5 sub-folds"
-    }
+ "created_at": "2026-11-15",
+ "root_submission_modified": true,
+ "files": [
+  {
+   "path": "final_selection/submission_cv_0.95393.csv",
+   "role": "primary_private_pick",
+   "public_lb": 0.95393,
+   "public_lb_source": "kaggle competitions submissions API + user confirmation, ref 58705235 (2026-11-22 05:53:13 UTC) & byte-identical re-upload ref 59156785 (2026-11-30 12:05:11 UTC, selected on Kaggle)",
+   "matched_oof": 0.9527723622,
+   "source_archive": "submissions/submission_candidate_primary_davut_wall35_oof_0.952772.csv",
+   "audit": "experiments/2026-11-22_davut_wall_stack_blend/",
+   "sha256": "93f1873b029ec73b3fc1f9b2c9810c4aa96c9ef22f5a962d9798588de0b06f8d",
+   "submitted_ref": 59156785,
+   "original_submitted_ref": 58705235
   },
-  "online_state_2026_11_22": {
-    "deadline_utc": "2026-11-30 23:59",
-    "team": "Elvis GEM (elvisgem)",
-    "rank_public": 33,
-    "teams": 2638,
-    "public_best": {
-      "ref": 58703666,
-      "public": 0.95555,
-      "file": "submission_candidate_board_0.95555.csv (submitted online; local archived public backup is 58643607 / 0.95536)"
-    },
-    "submissions_used": 41,
-    "latest_submission": {
-      "ref": 58705235,
-      "date": "2026-11-22 05:53:13",
-      "public": 0.95393,
-      "file": "final_selection/submission_cv_0.95393.csv"
-    },
-    "leaderboard_display": {
-      "rank": 33,
-      "teams": 2638,
-      "score": 0.95555,
-      "top_public": 0.96242,
-      "snapshot": "reference/public_leaderboard_2026-11-22.csv",
-      "snapshot_sha256": "23499381a817437acedc73536d20d659031506bce72dacb93d53298522499e9b"
-    },
-    "open_question": "confirm final-scoring two-slot selection in My Submissions: tick 58705235 (new primary 0.95393) + 58703666 (0.95555) or 58643607 (0.95536)",
-    "checked_at": "2026-11-22 14:01 (Asia/Shanghai)"
-  },
-  "online_state_2026_11_21": {
-    "deadline_utc": "2026-11-30 23:59",
-    "team": "Elvis GEM (elvisgem)",
-    "rank_public": 19,
-    "teams": 2505,
-    "public_best": {
-      "ref": 58643607,
-      "public": 0.95536,
-      "file": "final_selection/submission_public_0.95536.csv"
-    },
-    "submissions_used": 39,
-    "latest_submission": {
-      "ref": 58643607,
-      "date": "2026-11-21 01:06:28",
-      "public": 0.95536,
-      "file": "submission_candidate_board_0.95536.csv"
-    },
-    "leaderboard_display": {
-      "rank": 19,
-      "teams": 2505,
-      "score": 0.95536,
-      "top_public": 0.96153,
-      "note": "leaderboard CSV 2026-11-21T01:07:39; Score is the best public score",
-      "snapshot": "reference/public_leaderboard_2026-11-21.csv",
-      "snapshot_sha256": "fbc5b5c7e7bc4254ad59bb84ceafa241f3e6f7c09defdc2d6fff6033c0550536"
-    },
-    "open_question": "the final-scoring rule is still unconfirmed; if it is selectable, pick 58643607 + 58507753; if it is last-submission only, the primary would be excluded and must be re-submitted last",
-    "checked_at": "2026-11-21 09:10 (Asia/Shanghai)"
-  },
-  "online_state_2026_11_18": {
-    "deadline_utc": "2026-11-30 23:59",
-    "team": "Elvis GEM (elvisgem)",
-    "rank_public": 27,
-    "teams": 2204,
-    "public_best": {
-      "ref": 58508624,
-      "public": 0.95487,
-      "file": "final_selection/submission_public_0.95487.csv"
-    },
-    "submissions_used": 36,
-    "latest_submission": {
-      "ref": 58509926,
-      "date": "2026-11-18 12:48:01",
-      "public": 0.95482,
-      "file": "submission_e_plus_main10.csv",
-      "note": "step E blended with 10% of the main pick; scored 5e-5 BELOW plain step E, so the blend is not used"
-    },
-    "k1_submitted": true,
-    "warning": null,
-    "action": "confirm the final-scoring rule in My Submissions; if it uses the LAST submission, the standing file is 58509926 (0.95482), so re-submit final_selection/submission_public_0.95487.csv or select 58508624 in that UI",
-    "leaderboard_display": {
-      "rank": 27,
-      "teams": 2204,
-      "score": 0.95487,
-      "top_public": 0.96003,
-      "note": "verified from the public leaderboard CSV 2026-11-18T14:11:17; Score is the BEST public score (0.95487) while LastSubmissionDate is the latest upload (0.95482)",
-      "snapshot": "reference/public_leaderboard_2026-11-18.csv",
-      "snapshot_sha256": "250a288b50fa9decb42e1b000fb9890ece430e4775a06382a6fe00e7e1feda69"
-    },
-    "open_question": "if the private score uses the LAST submission, the current standing file is 58509926 (0.95482), 5e-5 below step E; either mark 58508624 in the final-selection UI or re-submit step E last",
-    "checked_at": "2026-11-18 22:11 (Asia/Shanghai)",
-    "submission_history": [
-      {
-        "ref": 58509926,
-        "date": "2026-11-18 12:48:01",
-        "public": 0.95482,
-        "role": "step E + 10% main blend (trial)"
-      },
-      {
-        "ref": 58508624,
-        "date": "2026-11-18 12:10:29",
-        "public": 0.95487,
-        "role": "public_backup (pjw step E)"
-      },
-      {
-        "ref": 58507753,
-        "date": "2026-11-18 11:42:19",
-        "public": 0.95385,
-        "role": "primary (K1 + 0.15*(v5-v28))"
-      },
-      {
-        "ref": 58507165,
-        "date": "2026-11-18 11:22:05",
-        "public": 0.95379,
-        "role": "K1 original"
-      },
-      {
-        "ref": 58380121,
-        "date": "2026-11-15 10:19:06",
-        "public": 0.95423,
-        "role": "step7 rank-logit 10%"
-      },
-      {
-        "ref": 58374453,
-        "date": "2026-11-15 07:20:34",
-        "public": 0.95424,
-        "role": "retired public_backup"
-      }
-    ]
-  },
-  "closed_routes": [
-    {
-      "date": "2026-11-18",
-      "route": "self-trained digit-character transformer, single outer fold",
-      "outcome": "failed the pre-registered single-fold gate; no five-fold extension",
-      "numbers": {
-        "fold0_auc": 0.9437193382,
-        "reference_fold0_auc": 0.9517379242,
-        "spearman_with_reference": 0.9444,
-        "fixed_blend_delta_w0.10": -0.00014311792951904323,
-        "bootstrap90": [
-          -0.00026748968079601254,
-          -9.120872832901777e-06
-        ]
-      },
-      "scope": "this implementation (24 field tokens, 3x96, 236k params, char-conv + cross-field attention) with a fixed small-weight rank-logit blend; the public notebook quoted at 0.948239 was not located or reproduced",
-      "record": "experiments/2026-11-18_digit_transformer_pilot/README.md",
-      "decision": "stop self-training; keep the two picks above unchanged"
-    },
-    {
-      "date": "2026-11-23",
-      "route": "self-trained GPT-2 (nat1) retrained with a dual-prefix NLL-difference objective",
-      "outcome": "fold 0 failed the blend gate; fold 1 not run; no candidate",
-      "numbers": {
-        "fold0_control_auc": 0.948054719,
-        "fold0_treatment_auc": 0.948090654,
-        "fold0_treat_minus_control": 3.5934e-05,
-        "fold0_blend_primary_delta": -8.3196e-05,
-        "residual_standalone_auc": 0.4919,
-        "spearman_treat_control": 0.9775,
-        "train_minutes": {
-          "control": 57.6,
-          "treatment": 285.5
-        }
-      },
-      "scope": "same nat1 checkpoint, same rows/order/budget (1 epoch, bs 32, lr 5e-5); only the loss changed (all-token CE vs BCE on NLL_false - NLL_true over field tokens); local RTX 5060, not the cloud",
-      "record": "experiments/2026-11-23_gpt2_dual_prefix_2fold/README.md",
-      "decision": "keep 58705235 / 0.95393 as the private-board pick; spend the remaining budget elsewhere"
-    },
-    {
-      "date": "2026-11-23",
-      "route": "frozen self-trained GPT-2 hidden representation as 16 PCA features on top of the main pick",
-      "outcome": "two-fold screen failed (below control in both folds); no candidate",
-      "numbers": {
-        "fold0_treatment_minus_main": -5.1607e-05,
-        "fold0_treatment_minus_control": -4.3438e-05,
-        "fold1_treatment_minus_main": -1.8441e-05,
-        "fold1_treatment_minus_control": -4.2864e-05,
-        "component_auc_range": [
-          0.3654,
-          0.6368
-        ],
-        "component_corr_with_main_range": [
-          -0.196,
-          0.176
-        ],
-        "extraction_minutes": 68.3,
-        "rows_per_s": 170.8
-      },
-      "scope": "one pooling (last non-padding field token), one fixed schema order, 16 PCA dims, LogisticRegression C=1; other fitters/poolings untested",
-      "record": "experiments/2026-11-23_gpt2_hidden_feats_2fold/README.md",
-      "decision": "keep 58705235 / 0.95393; the original-20k representation has no usable additive form here"
-    },
-    {
-      "date": "2026-11-23",
-      "route": "TabPFN in-context reference set chosen by similarity to the query cluster",
-      "outcome": "two-fold screen failed in every cluster; no candidate",
-      "numbers": {
-        "fold0_control": 0.931657,
-        "fold0_treatment": 0.77265,
-        "fold1_control": 0.936863,
-        "fold1_treatment": 0.791448,
-        "clusters_better": "0/30",
-        "blend_treatment_delta": [
-          -0.0004294,
-          -0.0009412
-        ]
-      },
-      "scope": "one reference size (2,048/64), one similarity metric (Euclidean on standardized features), one model config; other sizes/metrics untested",
-      "record": "experiments/2026-11-23_tabpfn_context_2fold/README.md",
-      "decision": "keep 58705235 / 0.95393"
-    },
-    {
-      "date": "2026-11-23",
-      "route": "published five-fold TabPFN-3.5 predictions added to current primary 58705235",
-      "outcome": "all five outer folds selected alpha=0; nested delta 0; no candidate",
-      "record": "experiments/2026-11-23_tfm_primary_screen/",
-      "decision": "closed; do not retrain local high-VRAM TabPFN configurations"
-    },
-    {
-      "date": "2026-11-23",
-      "route": "class-conditional denoising reconstruction error (fraud vs normal hypothesis)",
-      "outcome": "five-fold paired test failed (0/5, -1.30e-6); no candidate",
-      "numbers": {
-        "primary_global_oof": 0.9527723622444482,
-        "primary_within_fold_rank": 0.9527695526187346,
-        "denoiser_within_fold_rank": 0.952768254329026,
-        "placebo": 0.9527634632733224,
-        "delta": -1.2982897086288858e-06,
-        "wins": 0,
-        "weights": [
-          0.0,
-          0.005,
-          0.0,
-          0.0,
-          0.0
-        ]
-      },
-      "scope": "light denoiser, single seed, noise variances 0.15/0.5/0.85, column-balanced squared loss (not a full multinomial diffusion model)",
-      "record": "experiments/2026-11-23_final_conditional_denoising/README.md",
-      "decision": "keep 58705235 / 0.95393"
-    },
-    {
-      "date": "2026-11-23",
-      "route": "nonlinear residual tree on top of the pick (init_score), nested five-fold",
-      "outcome": "0/5 folds, pooled -9.22e-4; no candidate",
-      "numbers": {
-        "base": 0.9527723622444482,
-        "residual": 0.9518499140443776,
-        "delta": -0.0009224482000705914,
-        "wins": 0,
-        "placebo": 0.6097497939566068
-      },
-      "scope": "7 leaves, lr 0.03, 300 fixed rounds, 27 features; stronger regularisation untested",
-      "record": "experiments/2026-11-23_nonlinear_residual_5fold/README.md",
-      "decision": "keep 58705235 / 0.95393"
-    },
-    {
-      "date": "2026-11-24",
-      "route": "single-digit-tokenizer modern LLM (Qwen2.5-0.5B) target-first Bayes LLR",
-      "outcome": "fold-0 gate failed on all three criteria; no candidate",
-      "numbers": {
-        "auc_d": 0.9400813401353906,
-        "delta_w005": -0.00012260501240357602,
-        "delta_w008": -0.00021569803282517341,
-        "subfold_positive": 0
-      },
-      "scope": "LoRA r=16 on 8.8M params, one epoch at 94% (4.5h cap), 0.5B backbone, K=3 orders",
-      "record": "experiments/2026-11-23_qwen_digit_target_first/README.md",
-      "decision": "keep 58705235 / 0.95393"
-    }
-  ],
-  "checklist": "final_selection/SUBMIT_CHECKLIST.md",
-  "preflight": "2026-11-23: scripts/check_project.py ALL CONSISTENT; 59 submission CSVs + root passed shape/id/range; experiments/INDEX.md current; final public file additionally passed source/archive/final SHA verification. The optional scripts/preflight_submit.py wrapper was unavailable in this Python environment because kagglekit is not installed.",
-  "root_submission": {
-    "path": "submission.csv",
-    "points_to": "final_selection/submission_cv_0.95393.csv",
-    "sha256": "93f1873b029ec73b3fc1f9b2c9810c4aa96c9ef22f5a962d9798588de0b06f8d",
-    "changed_at": "2026-11-22 13:55",
-    "reason": "root now mirrors the upgraded private-oriented primary (58705235, OOF 0.9527724, public 0.95393); previous primary (0.95385) stays archived"
-  },
-  "online_state_2026_11_23": {
-    "deadline_utc": "2026-11-30 23:59",
-    "public_best": {
-      "ref": 58780904,
-      "public": 0.95567,
-      "file": "final_selection/submission_public_0.95567.csv",
-      "sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62"
-    },
-    "private_primary": {
-      "ref": 58705235,
-      "public": 0.95393,
-      "matched_oof": 0.9527723622444482
-    },
-    "submission_api_rows": 44,
-    "complete": 43,
-    "error": 1,
-    "latest_submission": {
-      "ref": 58780904,
-      "date_utc": "2026-11-23 13:46:05.063000",
-      "public": 0.95567,
-      "status": "SubmissionStatus.COMPLETE"
-    },
-    "other_new_submissions": [
-      {
-        "ref": 58774346,
-        "file": "submission_v120.csv",
-        "date_utc": "2026-11-23 10:52:39.970000",
-        "status": "SubmissionStatus.ERROR",
-        "public": null
-      },
-      {
-        "ref": 58773722,
-        "file": "submission_experimental_joint.csv",
-        "date_utc": "2026-11-23 10:35:06.550000",
-        "status": "SubmissionStatus.COMPLETE",
-        "public": 0.95392
-      }
-    ],
-    "leaderboard_rank": "not refreshed in this organization pass; the 2026-11-22 snapshot remains historical",
-    "recommended_final_selection": [
-      58705235,
-      58780904
-    ],
-    "open_question": "confirm both recommended refs are ticked in My Submissions final scoring",
-    "checked_at": "2026-11-23 21:47 (Asia/Shanghai)",
-    "api_snapshot": "../submissions_after_095567.txt"
-  },
-  "organization_validation_2026_11_23": {
-    "project_check": "ALL CONSISTENT",
-    "submission_csvs_checked": 59,
-    "root_submission_matches_private_primary": true,
-    "index_experiment_rows": 98,
-    "areeb_source_archive_final_sha_match": true,
-    "areeb_user_public": 0.95567,
-    "areeb_ref": 58780904,
-    "tfm_archive_reproduced": true,
-    "tfm_chosen_alpha": [
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "tfm_candidate_ready": false,
-    "desktop_original_modified_by_this_pass": false
+  {
+   "path": "final_selection/submission_cv_wall50_z1_0.95391.csv",
+   "role": "secondary_private_pick",
+   "public_lb": 0.95391,
+   "public_lb_source": "kaggle competitions submissions API + user confirmation, 2026-11-30: ref 59159567 (13:22:14 UTC, 0.95391 COMPLETE; identical duplicate ref 59159542)",
+   "matched_oof": 0.9527934484,
+   "source_archive": "submissions/submission_candidate_dual_private_wall50_z1_oof_0.952793.csv",
+   "audit": "experiments/2026-11-30_dual_private_wall50_z1/",
+   "sha256": "eeb3df677b01d8bfbbf405c1eefa44b24b0a04ffdd6ee1f787c86ab9b708539f",
+   "submitted_ref": 59159567,
+   "note": "dual-private strategy for top private-LB push: 50% old_primary + 50% strictly-nested davut_wall + Z1 (mrs < 13.1); zero downside paired with pure Slot 1 59156785 under max(Slot1, Slot2)"
   }
+ ],
+ "updated_at": "2026-11-30",
+ "retired": [
+  {
+   "path": "submissions/submission_candidate_k1_realmlp_v5_v28.csv",
+   "role": "previous primary_private_pick (0.95385)",
+   "public_lb": 0.95385,
+   "matched_oof": 0.9527175532,
+   "retired_at": "2026-11-22",
+   "reason": "superseded by 58705235 (0.65*L(prev_primary) + 0.35*L(davut_wall::stack_all)): OOF +5.48e-5 (5/5 folds, nested +5.51e-5) and public LB +8.0e-5 (0.95385 -> 0.95393)",
+   "sha256": "a75a4fb2717d453e811c378da4ce5735c8148f2c4ab4e824ab8491f1cf274e80",
+   "submitted_ref": 58507753
+  },
+  {
+   "path": "submissions/submission_candidate_pjw_step_e_0.95487.csv",
+   "role": "previous public_backup (0.95487)",
+   "public_lb": 0.95487,
+   "retired_at": "2026-11-21",
+   "reason": "public 4.9e-4 below the board 0.95536 file; its rebuilt OOF (0.9519385, -7.79e-4 vs the primary) remains on record but the second slot is a public-score hedge, so OOF does not decide this slot",
+   "sha256": "f42c7c50720d82ccf651ce5f205e8c9d462a53e7e0e45aa569bec0d138817235",
+   "submitted_ref": 58508624
+  },
+  {
+   "path": "submissions/submission_best_0.95424.csv",
+   "role": "previous public_backup",
+   "public_lb": 0.95424,
+   "retired_at": "2026-11-18",
+   "reason": "public-only file with no matched OOF; replaced by step E (0.95487), which the author reports as CV-supported (+6.7, 4/5)",
+   "sha256": "04152fd4352264e811618a9e05bf6fca3c54c82f9e1135e70ce76324fb183c04"
+  },
+  {
+   "path": "submissions/submission_cv_0.95379_goodpjw.csv",
+   "role": "previous primary (K1 itself)",
+   "public_lb": 0.95379,
+   "matched_oof": 0.9526642487,
+   "retired_at": "2026-11-18",
+   "sha256": "0db9a63bf70e120302a818bf96af68c048ff50750b2545c0d2f402a1d57ca71b"
+  },
+  {
+   "path": "submissions/submission_best_0.95285.csv",
+   "role": "previous cv hedge (Part 12)",
+   "public_lb": 0.95285,
+   "matched_oof": 0.952565134,
+   "retired_at": "2026-11-17",
+   "sha256": "ec61a3c82c6b4c71cf5a1e4c269c8ebae6f55d951f53f7c180a1f6e10a558679"
+  },
+  {
+   "path": "submissions/submission_candidate_board_0.95555.csv",
+   "role": "previous public_backup (online)",
+   "public_lb": 0.95555,
+   "matched_oof": null,
+   "retired_at": "2026-11-23",
+   "reason": "superseded by ref 58780904 / 0.95567 (+0.00012 public); historical archive retained",
+   "sha256": "b5c7e1511e86c6480c9b0b3afc7b9a5ad79dc3d102a39c17abcfb32664d49c41",
+   "submitted_ref": 58703666
+  },
+  {
+   "path": "submissions/submission_candidate_board_0.95536.csv",
+   "role": "previous public_backup (local final_selection archive)",
+   "public_lb": 0.95536,
+   "matched_oof": null,
+   "retired_at": "2026-11-23",
+   "reason": "superseded by ref 58780904 / 0.95567; removed only from final_selection, historical archive retained",
+   "sha256": "d73c42075ddde3c0f0746482cc42f955cfde9d25d2ec7f6771fc1c43fd5fd2f9",
+   "submitted_ref": 58643607
+  },
+  {
+   "path": "submissions/submission_public_0.95567.csv",
+   "role": "previous public_backup (Areeb V43)",
+   "public_lb": 0.95567,
+   "matched_oof": null,
+   "retired_at": "2026-11-27",
+   "reason": "superseded by Dennis V54 / 0.95748 (+0.00181 public); historical archive retained",
+   "sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
+   "submitted_ref": 58780904
+  },
+  {
+   "path": "submissions/submission_candidate_dennis_v54_public_0.95748.csv",
+   "role": "previous public_backup (Dennis V54)",
+   "public_lb": 0.95748,
+   "matched_oof": null,
+   "retired_at": "2026-11-28",
+   "reason": "superseded by Areeb V26 ref 59054202 / 0.95779 (+0.00031 public); historical archive retained",
+   "sha256": "00a6cececb73bced64066c5bb23e185e0ea00d2508b6eb31ed1027aa4fad98e7",
+   "submitted_ref": 58998856
+  },
+  {
+   "path": "submissions/submission_candidate_areeb_v26_public_0.95779.csv",
+   "role": "previous public_backup (Areeb V26)",
+   "public_lb": 0.95779,
+   "matched_oof": null,
+   "retired_at": "2026-11-30",
+   "reason": "superseded by Kaliden 11-30 ref 59156731 / 0.95800 (+0.00021 public); historical archive retained",
+   "sha256": "2461b2eebdf845638df7580cc2375685f9f75ccc9c34005ec5a1abb6cdc6dba3",
+   "submitted_ref": 59054202
+  },
+  {
+   "path": "submissions/submission_candidate_kaliden_1130_public_0.95800.csv",
+   "role": "previous public_backup (Kaliden 11-30)",
+   "public_lb": 0.958,
+   "matched_oof": null,
+   "retired_at": "2026-11-30",
+   "reason": "replaced by dual-private strategy Slot 2 (wall50+Z1 ref 59159567, OOF 0.9527934) to maximize top-rank private-LB upside under max(Slot1, Slot2); historical archive retained",
+   "sha256": "357fdee1e3faaa2fedee0b450e74803a9acd583c7bf37399f620346d137e8ffa",
+   "submitted_ref": 59156731
+  }
+ ],
+ "decision": "final two locked for dual-private strategy: Slot 1 = 59156785 (= 58705235, 65/35 no-Z1, OOF 0.9527724, public 0.95393) + Slot 2 = 59159567 (50/50 + Z1, OOF 0.9527934, public 0.95391)",
+ "submission_priority": [
+  {
+   "order": 1,
+   "path": "final_selection/submission_cv_0.95393.csv",
+   "role": "primary_private_pick",
+   "submitted_ref": 59156785,
+   "original_submitted_ref": 58705235,
+   "public_lb": 0.95393,
+   "matched_oof": 0.9527723622
+  },
+  {
+   "order": 2,
+   "path": "final_selection/submission_cv_wall50_z1_0.95391.csv",
+   "role": "secondary_private_pick",
+   "submitted_ref": 59159567,
+   "duplicate_same_file_ref": 59159542,
+   "public_lb": 0.95391,
+   "public_lb_source": "kaggle competitions submissions API + user confirmation, 2026-11-30: ref 59159567 (13:22:14 UTC, 0.95391 COMPLETE)",
+   "matched_oof": 0.9527934484,
+   "note": "50% old_primary + 50% davut_wall + Z1 (mrs < 13.1); 5/5 folds +2.11e-5 over Slot 1, 240k bootstrap E[max-Slot1]=+2.44e-5 / p95=+5.88e-5 with zero downside"
+  }
+ ],
+ "checks": {
+  "k1_plus_5pct_own_te": {
+   "pooled_delta_per_fold_rank": -6.295679631285189e-06,
+   "pooled_delta_global_rank": -6.765e-06,
+   "folds_better": 2,
+   "verdict": "the recipe that lifted public 0.95422 -> 0.95424 gives no gain on K1"
+  },
+  "rbf_5pct_on_k1": {
+   "pooled_delta": -4.9006e-05,
+   "folds_better": 1
+  },
+  "rbf_5pct_on_part12": {
+   "pooled_delta": -1.5997e-05,
+   "folds_better": 1
+  },
+  "v15_swap_on_k1": {
+   "primary_auc": 0.9527175532,
+   "swap_auc": 0.9526908173,
+   "delta": -2.6735818564271874e-05,
+   "folds_better": 1,
+   "verdict": "replacing v5 by the stronger v15 single model makes the 0.15 correction worse; the 2026-11-20 check is archived in experiments/2026-11-20_v15_replacement_check/"
+  },
+  "p2_nested_pool": {
+   "members_unique": 200,
+   "equal_weight_grouped_auc": 0.9517565535280157,
+   "equal_weight_grouped_delta": -0.0009558759594044952,
+   "best_full_stack_C": 0.001,
+   "best_full_stack_auc": 0.952529082764962,
+   "best_full_stack_delta": -0.00018334672245823302,
+   "best_full_stack_folds_better": 1,
+   "meta_gbdt_auc": 0.9517111521690987,
+   "meta_gbdt_delta": -0.0010012773183214474,
+   "meta_gbdt_folds_better": 0,
+   "c_path": {
+    "0.003": -0.0001943524156781118,
+    "0.01": -0.0002153300179619233,
+    "0.03": -0.0002832240440990841
+   },
+   "verdict": "the 200-member pool cannot reproduce K1 under honest nested fitting at any tested C; P2 route closed and P3 has no delivery path through it",
+   "audit": "experiments/2026-11-20_nested_stack/"
+  },
+  "second_slot_board_095536": {
+   "path": "submissions/submission_candidate_board_0.95536.csv",
+   "source_kernel": "goodpjw2008/s6e11-board-model-realmlp-lb-0-95536",
+   "claimed_public_lb": 0.95536,
+   "public_lb_verified": true,
+   "public_lb_actual": 0.95536,
+   "submitted_ref": 58643607,
+   "submitted_at": "2026-11-21 01:06:28 UTC",
+   "sha256": "d73c42075ddde3c0f0746482cc42f955cfde9d25d2ec7f6771fc1c43fd5fd2f9",
+   "rows": 299984,
+   "spearman_vs_primary": 0.9856888360714161,
+   "spearman_vs_step_e": 0.9917502971273768,
+   "ladder_crosscheck": "the kernel's submission_step_e.csv is byte-identical to final_selection/submission_public_0.95487.csv",
+   "status": "submitted 2026-11-21 01:06:28 UTC (ref 58643607), public 0.95536 confirmed, promoted to public_backup; the retired step E keeps its own record",
+   "audit": "experiments/2026-11-20_second_slot_095536/"
+  },
+  "zero_fraud_zones": {
+   "in_sample_all": 4.086063882602353e-05,
+   "crossfit_all": -4.007015563214367e-05,
+   "crossfit_z1_mean": 2.0311721821753003e-05,
+   "crossfit_z1_folds_better": 5,
+   "crossfit_z1_per_fold": [
+    2.3058769383244027e-05,
+    1.9969857105617272e-05,
+    1.5389871206417105e-05,
+    1.6421455547366293e-05,
+    2.6718655866120322e-05
+   ],
+   "verdict": "the +4.09e-5 quoted by the community is in-sample; re-learning the rectangles per fold gives -4.0e-5 (3/5). Only mrs<13.1 survives cross-fit (+2.03e-5, 5/5, threshold 13.1 in every fold) and it stays below the +5e-5 gate, so nothing is applied",
+   "audit": "experiments/2026-11-22_zero_fraud_zones/"
+  },
+  "nat1_on_primary": {
+   "fold0_fit_fold1_score": -2.3246380260744104e-05,
+   "fold1_fit_fold0_score": -0.00021866663956060517,
+   "both_negative": true,
+   "verdict": "self-trained natural-text LM adds nothing on top of the primary in either direction; the remaining three folds are not trained",
+   "audit": "experiments/2026-11-20_nat1_on_primary/"
+  },
+  "second_slot_bootstrap": {
+   "resamples": 400,
+   "rows_per_resample": 240000,
+   "seed": 42,
+   "primary_level_sd": 0.0015820782655452928,
+   "k1": {
+    "p_beats_primary": 0.0975,
+    "mean_max_gain": 2.20362034674626e-06
+   },
+   "part12": {
+    "p_beats_primary": 0.0625,
+    "mean_max_gain": 3.0107424532341275e-06
+   },
+   "step_e": {
+    "p_beats_primary": 0.0,
+    "mean_max_gain": 0.0
+   },
+   "verdict": "replacing the backup gains at most 3.0e-6 in expectation; keeping step E covers the public-board scenario at zero downside because the better of the two counts",
+   "audit": "experiments/2026-11-20_second_slot_bootstrap/"
+  },
+  "offset_residual_200": {
+   "version": 3,
+   "offset": "per-fold Platt (a*primary+b), fitted on training rows only",
+   "pooled": 0.9526902127611432,
+   "pooled_delta": -2.221672627700233e-05,
+   "per_fold": [
+    4.235626740556331e-05,
+    -5.6530511163832564e-05,
+    1.6817621220521772e-05,
+    2.8394980420065608e-05,
+    -0.00014209142141563547
+   ],
+   "folds_better": 3,
+   "chosen_lambda_per_fold": [
+    0.01,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "verdict": "no stable linear residual direction over the 200-member pool once the primary is a fixed calibrated offset; v1/v2 implementations are documented as void",
+   "audit": "experiments/2026-11-20_offset_residual_200/"
+  },
+  "moe_gate_lm_vs_nonlm": {
+   "gate_auc": 0.9519750956477157,
+   "constant_auc": 0.9519848573693315,
+   "gate_minus_constant": -9.761721615819674e-06,
+   "folds_better_than_constant": 2,
+   "experts_spearman": 0.9753,
+   "verdict": "sample-level gating does not beat a scalar gate and both experts sit 7.3e-4 below the primary; no conditional complementarity to exploit",
+   "audit": "experiments/2026-11-20_moe_gate/"
+  },
+  "post_upgrade_screen_2026_11_22": {
+   "baseline_ref": 58705235,
+   "baseline_global_auc": 0.9527723622444482,
+   "mojjeed_vs_davut2027_spearman": 0.9904222981930763,
+   "mojjeed_seed42_mean_delta": -2.3051012589814235e-06,
+   "mojjeed_24_fields_offset_delta": -1.6929349768712854e-06,
+   "storyteller_two_seed_delta": 2.2740268283971687e-06,
+   "megayak_mlp4_delta": -2.52e-05,
+   "megayak_mlp4_minus_mlp2_delta": 9.13e-06,
+   "mayank_delta": -5.007955228841787e-06,
+   "any_passed": false,
+   "verdict": "all 9 remaining unscreened public signals (including mojjeed Storyteller seed 42, 24 per-field LLR residual, megayak mlp4, mayank) fail the +5e-5 gate on top of 58705235; public OOF search closed",
+   "audit": "experiments/2026-11-22_post_upgrade_screen/"
+  },
+  "candidate_58705235": {
+   "oof_global_auc": 0.9527723622444482,
+   "oof_delta_vs_58507753": 5.480908061972212e-05,
+   "oof_nested_delta": 5.513411916369115e-05,
+   "folds_better": 5,
+   "lofo_min": 5.011362248030782e-05,
+   "paired_bootstrap_95ci": [
+    3.6737262027214405e-06,
+    0.00011238316646423333
+   ],
+   "public_score": 0.95393,
+   "public_delta_vs_58507753": 8e-05,
+   "audit": "experiments/2026-11-22_davut_wall_stack_blend/",
+   "note": "aligned OOF (+5.48e-5, 5/5) and public LB (+8.0e-5) gain even while diluting K1 with 35% zero-LB-feedback nested stack"
+  },
+  "candidate_58507753": {
+   "oof_delta_vs_k1": 5.330445669204931e-05,
+   "folds_better": 5,
+   "public_delta_vs_k1": 6e-05,
+   "note": "two independent measurements agree in sign and magnitude"
+  },
+  "pjw_step_e": {
+   "step_e_oof_reproduced": 0.9519385456538969,
+   "step_e_vs_primary_oof_delta": -0.0007790075099315397,
+   "step_e_vs_primary_folds_better": 0,
+   "step_e_oof_audit": "experiments/2026-11-18_step_e_oof/",
+   "step_e_note": "author OOF section rebuilt after obtaining the PyTabKit v15 OOF; all nine printed step deltas reproduced; in-sample replay, so the OOF side flatters step E and it is still 7.79e-4 below the primary with 0/5 folds",
+   "reproduced_step_d_rank_corr": 1.0,
+   "step_f_oof": -11.7,
+   "step_f_folds": 0,
+   "step_e_oof_author_report": 6.7,
+   "step_e_folds_author_report": 4
+  },
+  "blend_e_main10": {
+   "public": 0.95482,
+   "delta_vs_step_e": -5e-05,
+   "verdict": "adding 10% of the main pick to step E lowers the public score"
+  },
+  "aux_noflag_2fold": {
+   "experiment": "experiments/2026-11-23_aux_noflag_2fold/",
+   "design": "shared trunk; main BCE on all rows + class-balanced aux BCE on 8-flag-zero rows only; lam=0.2; 12 epochs; folds 0/1; Kaggle T4",
+   "control_auc": {
+    "fold0": 0.939703367,
+    "fold1": 0.943830133
+   },
+   "treatment_auc": {
+    "fold0": 0.937790025,
+    "fold1": 0.941177447
+   },
+   "treat_minus_control": {
+    "fold0": -0.001913342,
+    "fold1": -0.002652687
+   },
+   "blend_primary_delta": {
+    "fold0": -9.039e-06,
+    "fold1": -0.0001492
+   },
+   "gate": {
+    "both_folds_beat_control": false,
+    "both_folds_primary_ge_5e-5": false,
+    "passed": false
+   },
+   "verdict": "closed: the auxiliary no-flag loss hurt the main head in both folds and did not help when blended into the main pick; no candidate generated",
+   "subgroup_delta": {
+    "clean_fraud_vs_all_normal": {
+     "fold0": 0.0004404,
+     "fold1": -0.0006058,
+     "n_pos": {
+      "fold0": 331,
+      "fold1": 291
+     }
+    },
+    "flagged_fraud_vs_all_normal": {
+     "fold0": -8.32e-05,
+     "fold1": -8.435e-05
+    }
+   },
+   "note": "subgroup figures are diagnostic only (331/291 positives); the gate is the all-row delta, which is negative in both folds"
+  },
+  "gpt2_dual_prefix_fold0": {
+   "experiment": "experiments/2026-11-23_gpt2_dual_prefix_2fold/",
+   "design": "same nat1 fold-0 checkpoint, same rows/order/budget (1 epoch, bs 32, lr 5e-5); control = original all-token CE, treatment = dual-prefix NLL difference d = NLL_false - NLL_true trained with BCEWithLogits(d, y)",
+   "control_auc": {
+    "fold0": 0.948054719
+   },
+   "treatment_auc": {
+    "fold0": 0.948090654
+   },
+   "treat_minus_control": {
+    "fold0": 3.5934e-05
+   },
+   "blend_primary_delta": {
+    "fold0": -8.3196e-05
+   },
+   "blend_secondary_delta": {
+    "fold0": -8.2661e-05
+   },
+   "diagnostic": {
+    "alpha_sweep": {
+     "0.02": -1.16e-05,
+     "0.05": -3.415e-05,
+     "0.10": -8.32e-05,
+     "0.20": -0.0002262,
+     "0.35": -0.0005559
+    },
+    "residual_standalone_auc": 0.4919,
+    "spearman_treat_control": 0.9775,
+    "spearman_treat_main": 0.9686,
+    "residual_mean_fraud": -0.001655,
+    "residual_mean_normal": 2.8e-05
+   },
+   "train_minutes": {
+    "control": 57.6,
+    "treatment": 285.5
+   },
+   "gate": {
+    "folds_evaluated": [
+     0
+    ],
+    "beat_control": true,
+    "primary_ge_5e-5": false,
+    "passed": false
+   },
+   "verdict": "closed: standalone +3.6e-5 vs the CE control but -8.32e-5 after blending into 58705235; residual is anti-informative (AUC 0.4919) and every alpha is negative, so fold 1 was not run"
+  },
+  "gpt2_hidden_feats_2fold": {
+   "experiment": "experiments/2026-11-23_gpt2_hidden_feats_2fold/",
+   "design": "frozen replica LM (trained on the original 20k only), fixed False prefix, fixed field order, 768-d last-field-token representation; 16 PCA dims (train-fold fit) added to a logistic on L(main)+L(llr); folds 0/1, train 559,968 / val 139,992 each",
+   "checkpoint_sha256": "18fd1bd5e15937a96ba5530477fca993d1fe43584205f1737ccac7f1fc269a45",
+   "fold0": {
+    "main": 0.95180692,
+    "base_only": 0.95180692,
+    "control": 0.951798751,
+    "treatment": 0.951755313,
+    "treatment_minus_main": -5.1607e-05,
+    "treatment_minus_control": -4.3438e-05
+   },
+   "fold1": {
+    "main": 0.952759434,
+    "base_only": 0.952759434,
+    "control": 0.952783856,
+    "treatment": 0.952740993,
+    "treatment_minus_main": -1.8441e-05,
+    "treatment_minus_control": -4.2864e-05
+   },
+   "diagnostic": {
+    "pca_explained_var": 0.855,
+    "component_auc_range": [
+     0.3654,
+     0.6368
+    ],
+    "component_corr_with_main_range": [
+     -0.196,
+     0.176
+    ]
+   },
+   "gate": {
+    "both_treatment_beats_control": false,
+    "both_treatment_minus_main_ge_5e-5": false,
+    "base_only_ok": true,
+    "control_drift_ok": true,
+    "passed": false
+   },
+   "cost_minutes": 68.3,
+   "verdict": "closed at the two-fold screen: the representation carries signal (components at 0.365-0.637 alone) but adds nothing linearly on top of the pick and LLR; both folds lose to the control by ~4.3e-5; no candidate"
+  },
+  "tabpfn_context_2fold": {
+   "experiment": "experiments/2026-11-23_tabpfn_context_2fold/",
+   "design": "2048-row / 64-fraud reference set; control uniformly random, treatment = per-cluster 48 frauds + 1488 normals nearest the centroid + 16 + 496 global; 16 KMeans clusters on held-out rows (label-free); TabPFN n_estimators=1 under a 72% VRAM cap",
+   "fold0": {
+    "main": 0.9518069202015349,
+    "control": 0.9316567637209898,
+    "treatment": 0.7726498811073004,
+    "treatment_cluster_rank": 0.7857319201708388,
+    "blend_control_delta": -0.00014785526633998014,
+    "blend_treatment_rank_delta": -0.0004294221753087246,
+    "clusters_treatment_better": "0/14"
+   },
+   "fold1": {
+    "main": 0.9527594340469789,
+    "control": 0.9368629896783276,
+    "treatment": 0.7914478408026233,
+    "treatment_cluster_rank": 0.8070633850659623,
+    "blend_control_delta": 0.00012887036307018818,
+    "blend_treatment_rank_delta": -0.0009412306028122597,
+    "clusters_treatment_better": "0/16"
+   },
+   "gate": {
+    "both_folds_treatment_gt_control": false,
+    "both_folds_blend_ge_5e-5": false,
+    "any_fold_blend_ge_5e-5": false,
+    "passed": false
+   },
+   "verdict": "closed: local reference sets destroy TabPFN's positive-vs-marginal contrast (0/30 clusters better); no candidate"
+  },
+  "tabpfn_35_on_primary_58705235": {
+   "source": "davutkursun/s6e11-tfms-on-2xt4-do-they-add-to-the-stack",
+   "tabpfn_oof_auc": 0.9485306796645354,
+   "primary_oof_auc": 0.9527723622444482,
+   "fold_id_exact_match": true,
+   "alpha_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6
+   ],
+   "chosen_alpha_per_fold": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "nested_foldrank_delta": 0.0,
+   "folds_better": 0,
+   "candidate_ready": false,
+   "record": "experiments/2026-11-23_tfm_primary_screen/",
+   "verdict": "closed: no positive weight selected in any held-out fold; no retraining and no candidate"
+  },
+  "areeb_quarter_step_095567": {
+   "source_kernel": "areebbb/s6e11-which-signals-rank-fraud-lb-0-95567",
+   "recipe": "V43 + 0.25 * (V43 - V42) in logit-rank space outside protected zones",
+   "author_reported_public_auc": 0.95567,
+   "user_measured_public_auc": 0.95567,
+   "submitted_ref": 58780904,
+   "submitted_at_utc": "2026-11-23 13:46:05.063000",
+   "submission_status": "SubmissionStatus.COMPLETE",
+   "private_auc": null,
+   "matched_oof_available": false,
+   "intended_use": "public_backup; primary_private_pick remains 58705235",
+   "rows": 299984,
+   "id_exact_match_sample": true,
+   "expected_author_sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
+   "actual_sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62",
+   "archive_path": "submissions/submission_candidate_areeb_v43_quarter_step_author_public_0.95567.csv",
+   "final_path": "final_selection/submission_public_0.95567.csv",
+   "current_public_gain_over_095555": 0.00012,
+   "selection_status": "recommended final two: 58705235 + 58780904; UI selection still needs user confirmation"
+  },
+  "final_conditional_denoising_5fold": {
+   "experiment": "experiments/2026-11-23_final_conditional_denoising/",
+   "design": "paired conditional Gaussian denoising of the 24 fields (same noise under the fraud and normal hypotheses); 3 fit folds, 1 disjoint pre-blend calibration fold, 1 held out, rotated over 5; weight grid 0..0.10; matched shuffled-label placebo",
+   "auc_within_fold_rank": {
+    "primary": 0.9527695526187346,
+    "denoiser": 0.952768254329026,
+    "placebo": 0.9527634632733224
+   },
+   "delta": -1.2982897086288858e-06,
+   "wins": 0,
+   "placebo_delta": -6.089345412241265e-06,
+   "weights": [
+    0.0,
+    0.005,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "member_auc": [
+    0.815025,
+    0.830999,
+    0.821229,
+    0.843675,
+    0.809244
+   ],
+   "gate": "pooled within-fold rank AUC gain >= 0.00005, >=4/5 improving folds and above matched shuffled-label arm",
+   "passed": false,
+   "seconds": 137.4,
+   "verdict": "closed: 0/5 folds improving, pooled -1.30e-6, far below +5e-5; no candidate"
+  },
+  "nonlinear_residual_5fold": {
+   "experiment": "experiments/2026-11-23_nonlinear_residual_5fold/",
+   "design": "LightGBM residual with init_score = rank-logit(main OOF); 27 features (24 raw + flag count + |L(K1)-L(wall)| + L(llr)); 7 leaves, lr 0.03, 300 fixed rounds; nested 5-fold; matched shuffled-label placebo",
+   "base_auc": 0.9527723622444482,
+   "residual_auc": 0.9518499140443776,
+   "delta": -0.0009224482000705914,
+   "placebo_auc": 0.6097497939566068,
+   "wins": 0,
+   "folds_delta": [
+    -0.0007356611593103413,
+    -0.0006977673768115977,
+    -0.0008075845013921779,
+    -0.0010881630133934284,
+    -0.0010921557419418804
+   ],
+   "passed": false,
+   "seconds": 1403.6,
+   "verdict": "closed: 0/5 folds, pooled -9.22e-4; the placebo at 0.610 shows this capacity destroys the pick's ordering, so only this configuration is closed"
+  },
+  "qwen_digit_target_first_fold0": {
+   "experiment": "experiments/2026-11-23_qwen_digit_target_first/",
+   "kernel": "elvisgem/s6e11-qwen-digit-target-first-fold0",
+   "design": "Qwen2.5-0.5B, single-digit tokenizer, target-first CE on field-value tokens only, LoRA r=16 (8.8M), random field order per row, 3 fixed orders at scoring, fold 0 only",
+   "auc_d": 0.9400813401353906,
+   "auc_main_fold0": 0.9518069202015349,
+   "w005": {
+    "auc": 0.9516843151891313,
+    "delta": -0.00012260501240357602
+   },
+   "w008": {
+    "auc": 0.9515912221687097,
+    "delta": -0.00021569803282517341
+   },
+   "subfold_positive": 0,
+   "train_steps": 21954,
+   "train_seconds": 16200,
+   "scoring_seconds": 11380,
+   "peak_vram_gib": 8.66,
+   "passed": false,
+   "verdict": "closed: standalone 0.9401 below the 0.9490 floor; blend -1.23e-4 / -2.16e-4; 0/5 sub-folds"
+  },
+  "public_update_2026_11_27": {
+   "Dennis_V54": 0.95748,
+   "Monya_V10": 0.95748,
+   "Rishabh_V18": 0.9574,
+   "previous_Areeb_V43": 0.95567,
+   "selected": "Dennis V54",
+   "private_primary_changed": false
+  },
+  "coltok_corrected_fold0": {
+   "experiment": "experiments/2026-11-27_generative_coltok/",
+   "kernel": "elvisgem/s6e11-column-token-generative-fold0",
+   "design": "per-column embeddings + tied heads, 6 layers / 256 wide / 8 heads, label-first causal, 6 pretrain + 24 finetune epochs, 8 fixed orders, logsumexp; project seed-42 fold 0",
+   "auc_member": 0.9102134588329704,
+   "auc_main_fold0": 0.9518069202015349,
+   "blend_ranklogit": {
+    "w010": {
+     "auc": 0.9515517972,
+     "delta": -0.000255123
+    },
+    "w005": {
+     "auc": 0.9517613498,
+     "delta": -4.55704e-05
+    }
+   },
+   "blend_raw_llr_w010": {
+    "auc": 0.951149282,
+    "delta": -0.000657638
+   },
+   "spearman": 0.7770209756,
+   "subfold_positive": 1,
+   "train_seconds": 7621.8,
+   "gate": {
+    "single_ge_0.9500": false,
+    "blend_w0.10_positive": false
+   },
+   "passed": false,
+   "note": "first decision-grade run of this route: the parallel run_gen2.py used random_state=314159 (27,971/139,992 overlap with the pick's fold 0), so its numbers are not comparable."
+  }
+ },
+ "online_state_2026_11_22": {
+  "deadline_utc": "2026-11-30 23:59",
+  "team": "Elvis GEM (elvisgem)",
+  "rank_public": 33,
+  "teams": 2638,
+  "public_best": {
+   "ref": 58703666,
+   "public": 0.95555,
+   "file": "submission_candidate_board_0.95555.csv (submitted online; local archived public backup is 58643607 / 0.95536)"
+  },
+  "submissions_used": 41,
+  "latest_submission": {
+   "ref": 58705235,
+   "date": "2026-11-22 05:53:13",
+   "public": 0.95393,
+   "file": "final_selection/submission_cv_0.95393.csv"
+  },
+  "leaderboard_display": {
+   "rank": 33,
+   "teams": 2638,
+   "score": 0.95555,
+   "top_public": 0.96242,
+   "snapshot": "reference/public_leaderboard_2026-11-22.csv",
+   "snapshot_sha256": "23499381a817437acedc73536d20d659031506bce72dacb93d53298522499e9b"
+  },
+  "open_question": "confirm final-scoring two-slot selection in My Submissions: tick 58705235 (new primary 0.95393) + 58703666 (0.95555) or 58643607 (0.95536)",
+  "checked_at": "2026-11-22 14:01 (Asia/Shanghai)"
+ },
+ "online_state_2026_11_21": {
+  "deadline_utc": "2026-11-30 23:59",
+  "team": "Elvis GEM (elvisgem)",
+  "rank_public": 19,
+  "teams": 2505,
+  "public_best": {
+   "ref": 58643607,
+   "public": 0.95536,
+   "file": "final_selection/submission_public_0.95536.csv"
+  },
+  "submissions_used": 39,
+  "latest_submission": {
+   "ref": 58643607,
+   "date": "2026-11-21 01:06:28",
+   "public": 0.95536,
+   "file": "submission_candidate_board_0.95536.csv"
+  },
+  "leaderboard_display": {
+   "rank": 19,
+   "teams": 2505,
+   "score": 0.95536,
+   "top_public": 0.96153,
+   "note": "leaderboard CSV 2026-11-21T01:07:39; Score is the best public score",
+   "snapshot": "reference/public_leaderboard_2026-11-21.csv",
+   "snapshot_sha256": "fbc5b5c7e7bc4254ad59bb84ceafa241f3e6f7c09defdc2d6fff6033c0550536"
+  },
+  "open_question": "the final-scoring rule is still unconfirmed; if it is selectable, pick 58643607 + 58507753; if it is last-submission only, the primary would be excluded and must be re-submitted last",
+  "checked_at": "2026-11-21 09:10 (Asia/Shanghai)"
+ },
+ "online_state_2026_11_18": {
+  "deadline_utc": "2026-11-30 23:59",
+  "team": "Elvis GEM (elvisgem)",
+  "rank_public": 27,
+  "teams": 2204,
+  "public_best": {
+   "ref": 58508624,
+   "public": 0.95487,
+   "file": "final_selection/submission_public_0.95487.csv"
+  },
+  "submissions_used": 36,
+  "latest_submission": {
+   "ref": 58509926,
+   "date": "2026-11-18 12:48:01",
+   "public": 0.95482,
+   "file": "submission_e_plus_main10.csv",
+   "note": "step E blended with 10% of the main pick; scored 5e-5 BELOW plain step E, so the blend is not used"
+  },
+  "k1_submitted": true,
+  "warning": null,
+  "action": "confirm the final-scoring rule in My Submissions; if it uses the LAST submission, the standing file is 58509926 (0.95482), so re-submit final_selection/submission_public_0.95487.csv or select 58508624 in that UI",
+  "leaderboard_display": {
+   "rank": 27,
+   "teams": 2204,
+   "score": 0.95487,
+   "top_public": 0.96003,
+   "note": "verified from the public leaderboard CSV 2026-11-18T14:11:17; Score is the BEST public score (0.95487) while LastSubmissionDate is the latest upload (0.95482)",
+   "snapshot": "reference/public_leaderboard_2026-11-18.csv",
+   "snapshot_sha256": "250a288b50fa9decb42e1b000fb9890ece430e4775a06382a6fe00e7e1feda69"
+  },
+  "open_question": "if the private score uses the LAST submission, the current standing file is 58509926 (0.95482), 5e-5 below step E; either mark 58508624 in the final-selection UI or re-submit step E last",
+  "checked_at": "2026-11-18 22:11 (Asia/Shanghai)",
+  "submission_history": [
+   {
+    "ref": 58509926,
+    "date": "2026-11-18 12:48:01",
+    "public": 0.95482,
+    "role": "step E + 10% main blend (trial)"
+   },
+   {
+    "ref": 58508624,
+    "date": "2026-11-18 12:10:29",
+    "public": 0.95487,
+    "role": "public_backup (pjw step E)"
+   },
+   {
+    "ref": 58507753,
+    "date": "2026-11-18 11:42:19",
+    "public": 0.95385,
+    "role": "primary (K1 + 0.15*(v5-v28))"
+   },
+   {
+    "ref": 58507165,
+    "date": "2026-11-18 11:22:05",
+    "public": 0.95379,
+    "role": "K1 original"
+   },
+   {
+    "ref": 58380121,
+    "date": "2026-11-15 10:19:06",
+    "public": 0.95423,
+    "role": "step7 rank-logit 10%"
+   },
+   {
+    "ref": 58374453,
+    "date": "2026-11-15 07:20:34",
+    "public": 0.95424,
+    "role": "retired public_backup"
+   }
+  ]
+ },
+ "closed_routes": [
+  {
+   "date": "2026-11-18",
+   "route": "self-trained digit-character transformer, single outer fold",
+   "outcome": "failed the pre-registered single-fold gate; no five-fold extension",
+   "numbers": {
+    "fold0_auc": 0.9437193382,
+    "reference_fold0_auc": 0.9517379242,
+    "spearman_with_reference": 0.9444,
+    "fixed_blend_delta_w0.10": -0.00014311792951904323,
+    "bootstrap90": [
+     -0.00026748968079601254,
+     -9.120872832901777e-06
+    ]
+   },
+   "scope": "this implementation (24 field tokens, 3x96, 236k params, char-conv + cross-field attention) with a fixed small-weight rank-logit blend; the public notebook quoted at 0.948239 was not located or reproduced",
+   "record": "experiments/2026-11-18_digit_transformer_pilot/README.md",
+   "decision": "stop self-training; keep the two picks above unchanged"
+  },
+  {
+   "date": "2026-11-23",
+   "route": "self-trained GPT-2 (nat1) retrained with a dual-prefix NLL-difference objective",
+   "outcome": "fold 0 failed the blend gate; fold 1 not run; no candidate",
+   "numbers": {
+    "fold0_control_auc": 0.948054719,
+    "fold0_treatment_auc": 0.948090654,
+    "fold0_treat_minus_control": 3.5934e-05,
+    "fold0_blend_primary_delta": -8.3196e-05,
+    "residual_standalone_auc": 0.4919,
+    "spearman_treat_control": 0.9775,
+    "train_minutes": {
+     "control": 57.6,
+     "treatment": 285.5
+    }
+   },
+   "scope": "same nat1 checkpoint, same rows/order/budget (1 epoch, bs 32, lr 5e-5); only the loss changed (all-token CE vs BCE on NLL_false - NLL_true over field tokens); local RTX 5060, not the cloud",
+   "record": "experiments/2026-11-23_gpt2_dual_prefix_2fold/README.md",
+   "decision": "keep 58705235 / 0.95393 as the private-board pick; spend the remaining budget elsewhere"
+  },
+  {
+   "date": "2026-11-23",
+   "route": "frozen self-trained GPT-2 hidden representation as 16 PCA features on top of the main pick",
+   "outcome": "two-fold screen failed (below control in both folds); no candidate",
+   "numbers": {
+    "fold0_treatment_minus_main": -5.1607e-05,
+    "fold0_treatment_minus_control": -4.3438e-05,
+    "fold1_treatment_minus_main": -1.8441e-05,
+    "fold1_treatment_minus_control": -4.2864e-05,
+    "component_auc_range": [
+     0.3654,
+     0.6368
+    ],
+    "component_corr_with_main_range": [
+     -0.196,
+     0.176
+    ],
+    "extraction_minutes": 68.3,
+    "rows_per_s": 170.8
+   },
+   "scope": "one pooling (last non-padding field token), one fixed schema order, 16 PCA dims, LogisticRegression C=1; other fitters/poolings untested",
+   "record": "experiments/2026-11-23_gpt2_hidden_feats_2fold/README.md",
+   "decision": "keep 58705235 / 0.95393; the original-20k representation has no usable additive form here"
+  },
+  {
+   "date": "2026-11-23",
+   "route": "TabPFN in-context reference set chosen by similarity to the query cluster",
+   "outcome": "two-fold screen failed in every cluster; no candidate",
+   "numbers": {
+    "fold0_control": 0.931657,
+    "fold0_treatment": 0.77265,
+    "fold1_control": 0.936863,
+    "fold1_treatment": 0.791448,
+    "clusters_better": "0/30",
+    "blend_treatment_delta": [
+     -0.0004294,
+     -0.0009412
+    ]
+   },
+   "scope": "one reference size (2,048/64), one similarity metric (Euclidean on standardized features), one model config; other sizes/metrics untested",
+   "record": "experiments/2026-11-23_tabpfn_context_2fold/README.md",
+   "decision": "keep 58705235 / 0.95393"
+  },
+  {
+   "date": "2026-11-23",
+   "route": "published five-fold TabPFN-3.5 predictions added to current primary 58705235",
+   "outcome": "all five outer folds selected alpha=0; nested delta 0; no candidate",
+   "record": "experiments/2026-11-23_tfm_primary_screen/",
+   "decision": "closed; do not retrain local high-VRAM TabPFN configurations"
+  },
+  {
+   "date": "2026-11-23",
+   "route": "class-conditional denoising reconstruction error (fraud vs normal hypothesis)",
+   "outcome": "five-fold paired test failed (0/5, -1.30e-6); no candidate",
+   "numbers": {
+    "primary_global_oof": 0.9527723622444482,
+    "primary_within_fold_rank": 0.9527695526187346,
+    "denoiser_within_fold_rank": 0.952768254329026,
+    "placebo": 0.9527634632733224,
+    "delta": -1.2982897086288858e-06,
+    "wins": 0,
+    "weights": [
+     0.0,
+     0.005,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "scope": "light denoiser, single seed, noise variances 0.15/0.5/0.85, column-balanced squared loss (not a full multinomial diffusion model)",
+   "record": "experiments/2026-11-23_final_conditional_denoising/README.md",
+   "decision": "keep 58705235 / 0.95393"
+  },
+  {
+   "date": "2026-11-23",
+   "route": "nonlinear residual tree on top of the pick (init_score), nested five-fold",
+   "outcome": "0/5 folds, pooled -9.22e-4; no candidate",
+   "numbers": {
+    "base": 0.9527723622444482,
+    "residual": 0.9518499140443776,
+    "delta": -0.0009224482000705914,
+    "wins": 0,
+    "placebo": 0.6097497939566068
+   },
+   "scope": "7 leaves, lr 0.03, 300 fixed rounds, 27 features; stronger regularisation untested",
+   "record": "experiments/2026-11-23_nonlinear_residual_5fold/README.md",
+   "decision": "keep 58705235 / 0.95393"
+  },
+  {
+   "date": "2026-11-24",
+   "route": "single-digit-tokenizer modern LLM (Qwen2.5-0.5B) target-first Bayes LLR",
+   "outcome": "fold-0 gate failed on all three criteria; no candidate",
+   "numbers": {
+    "auc_d": 0.9400813401353906,
+    "delta_w005": -0.00012260501240357602,
+    "delta_w008": -0.00021569803282517341,
+    "subfold_positive": 0
+   },
+   "scope": "LoRA r=16 on 8.8M params, one epoch at 94% (4.5h cap), 0.5B backbone, K=3 orders",
+   "record": "experiments/2026-11-23_qwen_digit_target_first/README.md",
+   "decision": "keep 58705235 / 0.95393"
+  },
+  {
+   "date": "2026-11-28",
+   "route": "column-token generative member (label-conditioned joint likelihood, GenPure-style)",
+   "outcome": "single 0.9102 < 0.9500; blend -2.55e-4 (w=0.10, rank-logit); 1/5 subfolds; no candidate",
+   "numbers": {
+    "member": 0.9102134588329704,
+    "base_fold0": 0.9518069202015349,
+    "delta_w010": -0.000255123,
+    "delta_raw_w010": -0.000657638,
+    "spearman": 0.7770209756
+   },
+   "scope": "1.7% positive rate, 16,384 vocab cap, 6+24 epochs; GenPure used 60+36 and S6E10's ~50% positive class",
+   "record": "experiments/2026-11-27_generative_coltok/README.md",
+   "decision": "keep 58705235 + 58998856; do not re-open generative routes on <2% positive-rate data"
+  }
+ ],
+ "checklist": "final_selection/SUBMIT_CHECKLIST.md",
+ "preflight": "2026-11-27: scripts/check_project.py ALL CONSISTENT (65 submission CSVs + root: shape/id/range); verify_manifests 0 problems outside the in-flight generative_coltok dir; submissions API refreshed (50 rows) and both final refs confirmed: 58705235 (0.95393) and 58998856 (0.95748). Earlier 2026-11-23 preflight preserved in git history of this file: 59 CSVs, sha checks passed.",
+ "root_submission": {
+  "path": "submission.csv",
+  "points_to": "final_selection/submission_cv_0.95393.csv",
+  "sha256": "93f1873b029ec73b3fc1f9b2c9810c4aa96c9ef22f5a962d9798588de0b06f8d",
+  "changed_at": "2026-11-22 13:55",
+  "reason": "root now mirrors the upgraded private-oriented primary (58705235, OOF 0.9527724, public 0.95393); previous primary (0.95385) stays archived"
+ },
+ "online_state_2026_11_23": {
+  "deadline_utc": "2026-11-30 23:59",
+  "public_best": {
+   "ref": 58780904,
+   "public": 0.95567,
+   "file": "final_selection/submission_public_0.95567.csv",
+   "sha256": "60ec5bd11eca0445c3b0b222a2715d3ffeee9594968cbce56061db16d87f5c62"
+  },
+  "private_primary": {
+   "ref": 58705235,
+   "public": 0.95393,
+   "matched_oof": 0.9527723622444482
+  },
+  "submission_api_rows": 44,
+  "complete": 43,
+  "error": 1,
+  "latest_submission": {
+   "ref": 58780904,
+   "date_utc": "2026-11-23 13:46:05.063000",
+   "public": 0.95567,
+   "status": "SubmissionStatus.COMPLETE"
+  },
+  "other_new_submissions": [
+   {
+    "ref": 58774346,
+    "file": "submission_v120.csv",
+    "date_utc": "2026-11-23 10:52:39.970000",
+    "status": "SubmissionStatus.ERROR",
+    "public": null
+   },
+   {
+    "ref": 58773722,
+    "file": "submission_experimental_joint.csv",
+    "date_utc": "2026-11-23 10:35:06.550000",
+    "status": "SubmissionStatus.COMPLETE",
+    "public": 0.95392
+   }
+  ],
+  "leaderboard_rank": "not refreshed in this organization pass; the 2026-11-22 snapshot remains historical",
+  "recommended_final_selection": [
+   58705235,
+   58780904
+  ],
+  "open_question": "confirm both recommended refs are ticked in My Submissions final scoring",
+  "checked_at": "2026-11-23 21:47 (Asia/Shanghai)",
+  "api_snapshot": "../submissions_after_095567.txt"
+ },
+ "organization_validation_2026_11_23": {
+  "project_check": "ALL CONSISTENT",
+  "submission_csvs_checked": 59,
+  "root_submission_matches_private_primary": true,
+  "index_experiment_rows": 98,
+  "areeb_source_archive_final_sha_match": true,
+  "areeb_user_public": 0.95567,
+  "areeb_ref": 58780904,
+  "tfm_archive_reproduced": true,
+  "tfm_chosen_alpha": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tfm_candidate_ready": false,
+  "desktop_original_modified_by_this_pass": false
+ },
+ "online_state_2026_11_27": {
+  "checked_at": "2026-11-27 20:2x local (API), 12:2x UTC",
+  "deadline_utc": "2026-11-30 23:59",
+  "submission_api_rows": 50,
+  "private_primary": {
+   "ref": 58705235,
+   "public": 0.95393,
+   "status": "COMPLETE",
+   "file": "submission_candidate_primary_davut_wall35_oof_0.952772.csv"
+  },
+  "public_backup": {
+   "ref": 58998856,
+   "public": 0.95748,
+   "status": "COMPLETE",
+   "file": "submission_dennis_v54_public_0.95748.csv"
+  },
+  "same_output_duplicate": {
+   "ref": 58998507,
+   "public": 0.95748,
+   "file": "submission_dennis_v54_author_report_0.95748.csv"
+  },
+  "other_recent": {
+   "rishabh_v18": {
+    "ref": 58998057,
+    "public": 0.9574
+   },
+   "rishabh_v17": {
+    "ref": 58997781,
+    "public": 0.95726
+   },
+   "rishabh_v16": {
+    "ref": 58997774,
+    "public": 0.95727
+   }
+  },
+  "monya_v10": "no matching row in the submissions API; its 0.95748 was measured offline",
+  "note": "50 rows total; the 2026-11-23 snapshot of 44 rows is superseded"
+ }
 }

@@ -1,0 +1,33 @@
+{
+  "val_rows":139992,
+  "fraud":2337,
+  "auc_member":0.9102134588,
+  "auc_main_fold0":0.9518069202,
+  "spearman":0.7770209756,
+  "w":{
+    "0.1":{
+      "auc":0.9515517972,
+      "delta":-0.000255123
+    },
+    "0.05":{
+      "auc":0.9517613498,
+      "delta":-0.0000455704
+    }
+  },
+  "subfolds":{
+    "deltas":[
+      0.0001062516,
+      -0.0008134575,
+      -0.0000490006,
+      -0.0003698381,
+      -0.0002180139
+    ],
+    "positive":1
+  },
+  "gate":{
+    "single_ge_0.9500":false,
+    "blend_w0.10_positive":false
+  },
+  "passed":false,
+  "decision":"close route"
+}

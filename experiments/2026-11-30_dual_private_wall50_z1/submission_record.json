@@ -1,0 +1,17 @@
+{
+  "ref": 59159567,
+  "duplicate_same_file_ref": 59159542,
+  "fileName": "submission_candidate_dual_private_wall50_z1_oof_0.952793.csv",
+  "date_utc": "2026-11-30 13:22:14.027000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": 0.95391,
+  "privateScore": null,
+  "sha256": "eeb3df677b01d8bfbbf405c1eefa44b24b0a04ffdd6ee1f787c86ab9b708539f",
+  "source": "kaggle competitions submissions API and user confirmation (2026-11-30)",
+  "role": "secondary_private_pick",
+  "matched_oof": 0.9527934484,
+  "oof_auc": 0.9527934484,
+  "oof_source": "experiments/2026-11-30_dual_private_wall50_z1/results/build_report.json",
+  "fold_seed": 42,
+  "selected_on_kaggle": true
+}

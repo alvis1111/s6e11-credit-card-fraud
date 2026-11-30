@@ -1,0 +1,35 @@
+{
+  "ref": 59054202,
+  "fileName": "areeb_v26_submission.csv",
+  "date_utc": "2026-11-28 13:20:48.670000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": 0.95779,
+  "privateScore": null,
+  "sha256": "2461b2eebdf845638df7580cc2375685f9f75ccc9c34005ec5a1abb6cdc6dba3",
+  "source": "kaggle competitions submissions API and user screenshot (2026-11-28)",
+  "role": "public_backup",
+  "matched_oof": null,
+  "oof_auc": null,
+  "oof_source": null,
+  "fold_seed": null,
+  "tied_same_day_submissions": [
+    {
+      "ref": 59054177,
+      "fileName": "cartoonistbeard_submission.csv",
+      "date_utc": "2026-11-28 13:20:02.890000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": 0.95779,
+      "sha256": "23bbd3d4326a207e4573a0941d0f4a5a5222816964d3398f0be48bd6f73687b9",
+      "archive": "submissions/submission_candidate_cartoonistbeard_1128_public_0.95779.csv"
+    },
+    {
+      "ref": 59054215,
+      "fileName": "dennis_1128eve_submission.csv",
+      "date_utc": "2026-11-28 13:21:04.967000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": 0.95779,
+      "sha256": "1005d23f74e18760d226c706a54bf33677c510490645f2c7f50991cba3830fa4",
+      "archive": "submissions/submission_candidate_dennis_1128eve_public_0.95779.csv"
+    }
+  ]
+}

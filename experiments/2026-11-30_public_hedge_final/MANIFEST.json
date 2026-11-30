@@ -1,0 +1,83 @@
+{
+  "experiment": "2026-11-30_public_hedge_final",
+  "files": [
+    {
+      "path": "data/areeb_v32_095799_submission.csv",
+      "bytes": 7837302,
+      "sha256": "f161437d63aec7acbcbd87556bc8d6018cbb99456530b64b84fdd0411cf974ff",
+      "role": "data"
+    },
+    {
+      "path": "data/kaliden_095801_submission.csv",
+      "bytes": 7837302,
+      "sha256": "357fdee1e3faaa2fedee0b450e74803a9acd583c7bf37399f620346d137e8ffa",
+      "role": "data"
+    },
+    {
+      "path": "data/provenance/areeb_v32_095799.log",
+      "bytes": 11673,
+      "sha256": "345bc0dbeb364e3fb9e5905d5f076887dce93e2c555f7be520ca8f957c2ebd1f",
+      "role": "other"
+    },
+    {
+      "path": "data/provenance/areeb_v32_095799_metadata.json",
+      "bytes": 1339,
+      "sha256": "0ad2a179c3b398bb6e9e4af91e097a9c6ccc04a8cbeb8344b6e0fdc2deb5fa90",
+      "role": "doc"
+    },
+    {
+      "path": "data/provenance/kaliden_095801.log",
+      "bytes": 11584,
+      "sha256": "fedf9f7d9ef46952c8d40e21f093decf4ee4e4792daed3e7b053cafee1a3603e",
+      "role": "other"
+    },
+    {
+      "path": "data/provenance/kaliden_095801_metadata.json",
+      "bytes": 1441,
+      "sha256": "84f96ee52ea6e7681526d7632080b5befe445aa84c218d6dfd5a87f18d879c46",
+      "role": "doc"
+    },
+    {
+      "path": "data/provenance/submission_result_2026-11-30.png",
+      "bytes": 67607,
+      "sha256": "f13ea18bcdc4d80cd9a04db8c95863e5f15d0da161bbf8d9746fb51a88729594",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2082,
+      "sha256": "eab65f4ebce8414b9a65206acd0eb45ad4b210f1ba7b1c4914b0ea7918d22f03",
+      "role": "doc"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 2950,
+      "sha256": "07a172226576222ba163d4d44da95989cf7c03bbb9350f1c830e2d13c1b3c735",
+      "role": "result"
+    },
+    {
+      "path": "scripts/verify_candidates.py",
+      "bytes": 5303,
+      "sha256": "53cf80060b934628ca86747a773c9d45bd7d6dd8c766f654520239a5a41ddab0",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 1380,
+      "sha256": "0dce3ba03d113a82e04291060680952d4098cd5d74f69c4b8f1e07f7799787fc",
+      "role": "doc"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 11,
+    "bytes": 15779963,
+    "by_role": {
+      "script": 1,
+      "data": 2,
+      "result": 1,
+      "doc": 4,
+      "other": 3
+    }
+  }
+}

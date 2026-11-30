@@ -1,0 +1,46 @@
+{
+  "public_score": 0.95748,
+  "user_reported_public_score": 0.95748,
+  "score_status": "GEM owner confirmed Dennis V54 and Monya V10 public ROC-AUC 0.95748",
+  "verified_at": "2026-11-27",
+  "selected_public_file": "final_selection/submission_public_0.95748.csv",
+  "private_primary_unchanged": "final_selection/submission_cv_0.95393.csv",
+  "matched_oof": null,
+  "delivery": [
+    {
+      "source_name": "submission_rishabh_v16_public_0.95727.csv",
+      "result": "experiments\\2026-11-27_public_search\\results\\submission_candidate_rishabh_v16_public_0.95727.csv",
+      "archive": "submissions\\submission_candidate_rishabh_v16_public_0.95727.csv",
+      "sha256": "8da95ef8227f717c254befa1218d4f734cae90981972bc4cd64454780a4267ca",
+      "bytes": 7880385
+    },
+    {
+      "source_name": "submission_rishabh_v17_public_0.95726.csv",
+      "result": "experiments\\2026-11-27_public_search\\results\\submission_candidate_rishabh_v17_public_0.95726.csv",
+      "archive": "submissions\\submission_candidate_rishabh_v17_public_0.95726.csv",
+      "sha256": "658e2d8ae588ddce8302160d724dd144cc02336c9bdf31fd7d6fc7d43693aa3a",
+      "bytes": 7880385
+    },
+    {
+      "source_name": "submission_rishabh_v18_public_0.95740.csv",
+      "result": "experiments\\2026-11-27_public_search\\results\\submission_candidate_rishabh_v18_public_0.95740.csv",
+      "archive": "submissions\\submission_candidate_rishabh_v18_public_0.95740.csv",
+      "sha256": "04c90efb29839b9b87b97563f8246764234aa9064372c2c9d4f51e4211167da8",
+      "bytes": 7880432
+    },
+    {
+      "source_name": "submission_dennis_v54_public_0.95748.csv",
+      "result": "experiments\\2026-11-27_public_search\\results\\submission_candidate_dennis_v54_public_0.95748.csv",
+      "archive": "submissions\\submission_candidate_dennis_v54_public_0.95748.csv",
+      "sha256": "00a6cececb73bced64066c5bb23e185e0ea00d2508b6eb31ed1027aa4fad98e7",
+      "bytes": 7880432
+    },
+    {
+      "source_name": "submission_monya_v10_public_0.95748.csv",
+      "result": "experiments\\2026-11-27_public_search\\results\\submission_candidate_monya_v10_public_0.95748.csv",
+      "archive": "submissions\\submission_candidate_monya_v10_public_0.95748.csv",
+      "sha256": "9500a2e69ca981652bdbc5a257e18410ca72b5a9084e2a2dbab303b4332a6b5e",
+      "bytes": 7880324
+    }
+  ]
+}

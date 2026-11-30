@@ -1,0 +1,77 @@
+{
+  "experiment": "2026-11-27_adversarial_dropcol",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3048,
+      "sha256": "ab94f06dd687ed2860a211e20edecf9727fbbc4af0a1f6b9310002cbb34e7cae",
+      "role": "doc"
+    },
+    {
+      "path": "results/outer0_drop2_amount_usd_account_balance_usd.npz",
+      "bytes": 1276585,
+      "sha256": "f9c2b241c822521d54de56b41766656c43a9d85c3804f02a025c32fb45729c29",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_drop_amount_usd.npz",
+      "bytes": 1276490,
+      "sha256": "3cdcfbe09f8ca291f516df3d5a4b63680a503ddebdf5c66482b825b11b3c9965",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_full.npz",
+      "bytes": 1276332,
+      "sha256": "466cccb2cfcb4f479baf6e98b5e37df04ba4d07466df443c6afa2059d3cecf1e",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_drop2_amount_usd_account_balance_usd.npz",
+      "bytes": 1277095,
+      "sha256": "6b4cd6744b67f96f32b564f7b040add219af827f0bb5952382a108d8ebda4cb7",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_drop_amount_usd.npz",
+      "bytes": 1276880,
+      "sha256": "24ce184ce0c00ccf9ca0cabe13f52026bdfe448f659f0c8287e0eeef9c1f65e5",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_full.npz",
+      "bytes": 1277164,
+      "sha256": "e40cf20b1c99cebdff7fc520fb7f4996852acab66c4ca88be818cf5e124816ac",
+      "role": "data"
+    },
+    {
+      "path": "results/per_column_adversarial.json",
+      "bytes": 1021,
+      "sha256": "0c33aac6ec89ad7b3daa05beef56d3bc575af2388e12d0e5371c239c7769a86f",
+      "role": "result"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 361,
+      "sha256": "2b3419f937719f1ca2efaef0cf47030f9948fa057f2507e2fe786ea85f5abf76",
+      "role": "data"
+    },
+    {
+      "path": "scripts/run_screen.py",
+      "bytes": 6617,
+      "sha256": "33666e57abd11f267d546397bac4a155e4f64db1757cbb0076dff981415f615d",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 10,
+    "bytes": 7671593,
+    "by_role": {
+      "script": 1,
+      "data": 7,
+      "result": 1,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

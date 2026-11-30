@@ -1,0 +1,137 @@
+{
+  "experiment": "2026-11-27_generative_coltok",
+  "files": [
+    {
+      "path": "kernel_coltok/coltok_fold0.py",
+      "bytes": 7522,
+      "sha256": "24447b94fd456cf8b716d54bdd8bb0ad40324a016f39ead367dad5d898fc5ed5",
+      "role": "script"
+    },
+    {
+      "path": "kernel_coltok/gate_coltok.py",
+      "bytes": 4424,
+      "sha256": "f32dd07dca813c1f9e05e998a3a13650cac3f644b067b0bfb2349b71f83c06c6",
+      "role": "script"
+    },
+    {
+      "path": "kernel_coltok/kernel-metadata.json",
+      "bytes": 372,
+      "sha256": "e429dcb50be9a505b9870f145a0b773113263b04e41e6109d50cf64b2a5663f2",
+      "role": "doc"
+    },
+    {
+      "path": "kernel_coltok/out/fold0_scores.npz",
+      "bytes": 811983,
+      "sha256": "a25cbb9d71e0c19cb57e9a2d52c1f9190eb15f8424ad4a321aca717dbc60e169",
+      "role": "data"
+    },
+    {
+      "path": "kernel_coltok/out/gate.json",
+      "bytes": 605,
+      "sha256": "4cccd057089672ad03ddb20d92b5431ed4f29022c75ad9be19fc6c99fb429bc3",
+      "role": "doc"
+    },
+    {
+      "path": "kernel_coltok/out/s6e11-column-token-generative-fold0.log",
+      "bytes": 4760,
+      "sha256": "fc2035027f424eca008e8af565854f9d815c4170ff9dd3f073a2428ccb19d626",
+      "role": "other"
+    },
+    {
+      "path": "kernel_coltok/out/summary.json",
+      "bytes": 142,
+      "sha256": "ca96e60366e143436adf7e2a59f42f620ec78f6c7fe096bac999e4cc7b65ff63",
+      "role": "doc"
+    },
+    {
+      "path": "kernel_coltok/out/train_log.txt",
+      "bytes": 1663,
+      "sha256": "f0f5d25469590125512d38d08542b9529da44d013aec262014ecd3ef79d50cf6",
+      "role": "doc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5302,
+      "sha256": "eb3cd268a169f8da29756a2e18a887506c4649890516095d01a221407d84c412",
+      "role": "doc"
+    },
+    {
+      "path": "results/codes.npz",
+      "bytes": 18671195,
+      "sha256": "15ab5985deca6843cc7eb1367051253097b7759ee665b6977f7369732dd3fdbb",
+      "role": "data"
+    },
+    {
+      "path": "results/columns.json",
+      "bytes": 472,
+      "sha256": "d938d006dd20736ce616936832c4d6d585fc5d8e288f5d5356d055ce4ad31361",
+      "role": "result"
+    },
+    {
+      "path": "results/fold0_blend.json",
+      "bytes": 466,
+      "sha256": "8b7c2f673b51070e043507b93294c1b750c98721250651a501b53ef195dd110e",
+      "role": "result"
+    },
+    {
+      "path": "results/fold0_ft.pt",
+      "bytes": 65212256,
+      "sha256": "ffc1a1ea02c8b504f5b4b094f46472faaf8343ea07e09aa31cb58626a08919be",
+      "role": "data"
+    },
+    {
+      "path": "results/fold0_llr_ova.npy",
+      "bytes": 1120064,
+      "sha256": "d6cf452fbad7b77f8426d642dbd397087350480d0f3382db878be1da3837f562",
+      "role": "data"
+    },
+    {
+      "path": "results/fold0_llr_va.npy",
+      "bytes": 1120064,
+      "sha256": "912fd34606ec362eb92136b2a255a870d7151ad2524b40f3dbd4aca98228a029",
+      "role": "data"
+    },
+    {
+      "path": "results/fold0_splits.npz",
+      "bytes": 5600420,
+      "sha256": "8320a973066b0b37f00963ac84041dfddf22a22b3a92dc1372658456d24ad304",
+      "role": "data"
+    },
+    {
+      "path": "results/y_org.npy",
+      "bytes": 20128,
+      "sha256": "05fa9a9b24a00a0c4cc01eb1c641d79b4f9270feafa5a9f07f983c85950bcced",
+      "role": "data"
+    },
+    {
+      "path": "results/y_train.npy",
+      "bytes": 700088,
+      "sha256": "9da4b5c78ddd4f843a2606f3c7efd3634efc92fa397ecac604fcc3d6e821bdd7",
+      "role": "data"
+    },
+    {
+      "path": "scripts/run_gen.py",
+      "bytes": 11650,
+      "sha256": "6baace5225cde522dc0f81167d76aaf36de680b5289ebbae4509e49a6063719f",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_gen2.py",
+      "bytes": 11073,
+      "sha256": "a69dd585d86894237298582f58f61b4e469fd9244e6769741863b57839a0b477",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 20,
+    "bytes": 93304649,
+    "by_role": {
+      "script": 4,
+      "data": 8,
+      "result": 2,
+      "doc": 5,
+      "other": 1
+    }
+  }
+}

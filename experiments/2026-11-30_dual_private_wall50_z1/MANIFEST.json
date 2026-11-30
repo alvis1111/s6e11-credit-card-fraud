@@ -1,0 +1,47 @@
+{
+  "experiment": "2026-11-30_dual_private_wall50_z1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1681,
+      "sha256": "e46aeb02358d45655dc10de5d1054663d593827158d9999c207eac2b3456e12e",
+      "role": "doc"
+    },
+    {
+      "path": "results/build_report.json",
+      "bytes": 2832,
+      "sha256": "80d84d9c3fb1d59ce8dd642656edbb762c893878426e090beda069ca01e65e2c",
+      "role": "result"
+    },
+    {
+      "path": "results/submission_candidate_dual_private_wall50_z1_oof_0.952793.csv",
+      "bytes": 7880432,
+      "sha256": "eeb3df677b01d8bfbbf405c1eefa44b24b0a04ffdd6ee1f787c86ab9b708539f",
+      "role": "data"
+    },
+    {
+      "path": "scripts/build_wall50_z1.py",
+      "bytes": 8609,
+      "sha256": "edd737d7ee9b89b997e9dee0fed1070b40f1fc0e082b9b669d1e18fd83d617b2",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 674,
+      "sha256": "c53cfadc7d8fe248ead983a753f9a7494a428aafebbeab45687549f48aca156b",
+      "role": "doc"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 5,
+    "bytes": 7894228,
+    "by_role": {
+      "script": 1,
+      "data": 1,
+      "result": 1,
+      "doc": 2,
+      "other": 0
+    }
+  }
+}

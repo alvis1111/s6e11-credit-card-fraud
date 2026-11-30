@@ -1,0 +1,39 @@
+{
+  "ref": 59156731,
+  "fileName": "kaliden_095801_submission.csv",
+  "date_utc": "2026-11-30 12:03:25.423000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": 0.958,
+  "privateScore": null,
+  "sha256": "357fdee1e3faaa2fedee0b450e74803a9acd583c7bf37399f620346d137e8ffa",
+  "source": "kaggle competitions submissions API and user screenshot (2026-11-30)",
+  "role": "public_backup",
+  "matched_oof": null,
+  "oof_auc": null,
+  "oof_source": null,
+  "fold_seed": null,
+  "selected_on_kaggle": true,
+  "same_day_submissions": [
+    {
+      "ref": 59156738,
+      "fileName": "areeb_v32_095799_submission.csv",
+      "date_utc": "2026-11-30 12:03:40.510000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": 0.95799,
+      "sha256": "f161437d63aec7acbcbd87556bc8d6018cbb99456530b64b84fdd0411cf974ff",
+      "archive": "submissions/submission_candidate_areeb_v32_public_0.95799.csv",
+      "selected_on_kaggle": false
+    },
+    {
+      "ref": 59156785,
+      "fileName": "submission_cv_0.95393.csv",
+      "date_utc": "2026-11-30 12:05:11.893000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": 0.95393,
+      "sha256": "93f1873b029ec73b3fc1f9b2c9810c4aa96c9ef22f5a962d9798588de0b06f8d",
+      "role": "primary_private_pick_reupload_same_bytes_as_58705235",
+      "matched_oof": 0.9527723622,
+      "selected_on_kaggle": true
+    }
+  ]
+}

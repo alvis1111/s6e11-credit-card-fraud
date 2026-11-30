@@ -1,0 +1,26 @@
+{
+  "id": "monya1/s6e11-zero-fraud-zones-and-rank-extrapolation",
+  "id_no": 147414314,
+  "title": "S6E11 Zero Fraud Zones and Rank Extrapolation",
+  "code_file": "s6e11-zero-fraud-zones-and-rank-extrapolation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "asteriospanoras/s6e11-lb-0-95552-will-the-top-survive-private",
+    "goodpjw2008/s6e11-board-model-realmlp-lb-0-95687",
+    "daoviet/s6e11-on-the-journey-to-your-first-top-100",
+    "dennis6886/s6e11-fraud-signal-rank-fusion-four-refinements"
+  ],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

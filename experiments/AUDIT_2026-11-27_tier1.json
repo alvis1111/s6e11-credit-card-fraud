@@ -1,0 +1,194 @@
+{
+  "n_points": 15,
+  "spearman_oof_public": 0.37668176584360896,
+  "pearson_oof_public": 0.5899383005731847,
+  "gap_mean": 0.0007947802862199093,
+  "gap_std": 0.002001983888768609,
+  "gap_low_60pct": 0.001043022277033148,
+  "gap_high_40pct": 0.00042241730000005157,
+  "slope_low": 1.144067558199689,
+  "slope_high": -1.812928065262308,
+  "gap_corr_with_oof": 0.03577823256175765,
+  "main": {
+    "oof": 0.9527723622,
+    "public": 0.95393,
+    "gap": 0.0011576377999999998
+  },
+  "main_gap_percentile": 0.6666666666666666,
+  "cv_lb_table": [
+    {
+      "src": "experiments",
+      "oof": 0.9476991980688453,
+      "public": 0.94792,
+      "ref": null,
+      "date": "2026-11-01",
+      "gap": 0.0002208019311547016
+    },
+    {
+      "src": "experiments",
+      "oof": 0.9477345919695497,
+      "public": 0.94793,
+      "ref": null,
+      "date": "2026-11-01",
+      "gap": 0.00019540803045037247
+    },
+    {
+      "src": "experiments\\2026-11-22_davut_wall_stack_blend",
+      "oof": 0.950208,
+      "public": 0.95393,
+      "ref": null,
+      "date": null,
+      "gap": 0.003721999999999892
+    },
+    {
+      "src": "experiments\\2026-11-15_public_solution_search_round2",
+      "oof": 0.95055025,
+      "public": 0.95424,
+      "ref": null,
+      "date": null,
+      "gap": 0.003689749999999936
+    },
+    {
+      "src": "experiments\\2026-11-15_scale_aware_digit_te",
+      "oof": 0.95055025,
+      "public": 0.95123,
+      "ref": null,
+      "date": null,
+      "gap": 0.000679749999999979
+    },
+    {
+      "src": "experiments",
+      "oof": 0.950783764253249,
+      "public": 0.95128,
+      "ref": null,
+      "date": null,
+      "gap": 0.0004962357467510614
+    },
+    {
+      "src": "experiments\\2026-11-04_te_logit50",
+      "oof": 0.9507837643,
+      "public": 0.94989,
+      "ref": null,
+      "date": null,
+      "gap": -0.0008937642999999884
+    },
+    {
+      "src": "experiments",
+      "oof": 0.9514866205150575,
+      "public": 0.95166,
+      "ref": null,
+      "date": null,
+      "gap": 0.0001733794849424486
+    },
+    {
+      "src": "experiments\\2026-11-11_part12_wide_lm",
+      "oof": 0.9517463604,
+      "public": 0.95285,
+      "ref": null,
+      "date": null,
+      "gap": 0.0011036395999999282
+    },
+    {
+      "src": "experiments\\2026-11-13_fusion_layer_ablation",
+      "oof": 0.95186,
+      "public": 0.95347,
+      "ref": null,
+      "date": null,
+      "gap": 0.0016100000000000003
+    },
+    {
+      "src": "experiments\\2026-11-11_golem_screen",
+      "oof": 0.952565134,
+      "public": 0.95347,
+      "ref": null,
+      "date": null,
+      "gap": 0.0009048660000000597
+    },
+    {
+      "src": "experiments\\2026-11-18_new_oof_hunt",
+      "oof": 0.95266,
+      "public": 0.95482,
+      "ref": null,
+      "date": null,
+      "gap": 0.0021600000000000508
+    },
+    {
+      "src": "experiments\\2026-11-17_public_solution_search_round3",
+      "oof": 0.952664,
+      "public": 0.95424,
+      "ref": null,
+      "date": null,
+      "gap": 0.0015760000000000218
+    },
+    {
+      "src": "experiments\\2026-11-17_cv_replay_audit",
+      "oof": 0.952664,
+      "public": 0.95379,
+      "ref": null,
+      "date": null,
+      "gap": 0.0011260000000000714
+    },
+    {
+      "src": "README.md",
+      "oof": 0.9527723622,
+      "public": 0.94793,
+      "ref": null,
+      "date": null,
+      "gap": -0.0048423621999998945
+    }
+  ],
+  "davut_meta_files": [
+    "experiments\\2026-11-22_davut_wall_stack_blend\\MANIFEST.json",
+    "experiments\\2026-11-22_davut_wall_stack_blend\\submission_record.json",
+    "experiments\\2026-11-22_davut_wall_stack_blend\\results\\blend_report.json",
+    "experiments\\2026-11-22_davut_wall_stack_blend\\results\\upstream_audit.json"
+  ],
+  "member_lists_found": [],
+  "meta_convergence": {
+    "0": {
+      "auc_sklearn": 0.943458632317493,
+      "auc_newton": 0.9434577961340254,
+      "n_iter": 7,
+      "grad_max": 2.4018152577909293e-13,
+      "coef_maxdiff": 6.709995969893332e-05,
+      "intercept_diff": 0.0015528229813979166
+    },
+    "1": {
+      "auc_sklearn": 0.9519527413067487,
+      "auc_newton": 0.9519519582969478,
+      "n_iter": 7,
+      "grad_max": 2.383818475948374e-13,
+      "coef_maxdiff": 7.66212339932612e-05,
+      "intercept_diff": 0.00258249208605843
+    },
+    "2": {
+      "auc_sklearn": 0.9473384210493019,
+      "auc_newton": 0.9473384614426646,
+      "n_iter": 7,
+      "grad_max": 2.3837955609451457e-13,
+      "coef_maxdiff": 3.220126639596685e-05,
+      "intercept_diff": 0.000321886734961474
+    },
+    "3": {
+      "auc_sklearn": 0.9513751100051091,
+      "auc_newton": 0.9513745848913933,
+      "n_iter": 7,
+      "grad_max": 2.383814212691959e-13,
+      "coef_maxdiff": 8.159281371025555e-05,
+      "intercept_diff": 0.002492096659143961
+    },
+    "4": {
+      "auc_sklearn": 0.9489898104697434,
+      "auc_newton": 0.9489915535987051,
+      "n_iter": 7,
+      "grad_max": 2.383922037552111e-13,
+      "coef_maxdiff": 8.318216579674027e-05,
+      "intercept_diff": 0.0028786456843459263
+    },
+    "pooled": {
+      "auc_sklearn": 0.8737297616613712,
+      "auc_newton": 0.938681118402202
+    }
+  },
+  "_provenance_note": "unfiltered 15-point run: n=15, Spearman 0.377, sd 2.0e-3. The review's cleaned 12-point figures come from experiments/AUDIT_2026-11-27_tier1_clean.json (scripts/tier1_clean_stats.py)."
+}

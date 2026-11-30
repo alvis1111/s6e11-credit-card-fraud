@@ -1,0 +1,38 @@
+[    0.3s] device=cuda smoke=False cuda=True
+[    4.3s] rows train=699960 test=299984 cols=24 fraud=11689
+[    8.2s] vocab sizes min=4 max=16386
+[    8.3s] fit=559968 valid=139992
+[    8.8s] params=15.32M
+[  388.5s] stage epochs 1/6 loss 2.8262
+[  765.7s] stage epochs 2/6 loss 2.8124
+[ 1142.9s] stage epochs 3/6 loss 2.8106
+[ 1521.1s] stage epochs 4/6 loss 2.8098
+[ 1899.2s] stage epochs 5/6 loss 2.8092
+[ 2276.3s] stage epochs 6/6 loss 2.8064
+[ 2276.3s] pretrain done, peak vram 1.55 GiB
+[ 2488.7s] stage epochs 1/24 loss 2.7956
+[ 2701.2s] stage epochs 2/24 loss 2.7913
+[ 2913.9s] stage epochs 3/24 loss 2.7894
+[ 3125.1s] stage epochs 4/24 loss 2.7875
+[ 3337.0s] stage epochs 5/24 loss 2.7857
+[ 3548.6s] stage epochs 6/24 loss 2.7841
+[ 3760.6s] stage epochs 7/24 loss 2.7829
+[ 3972.5s] stage epochs 8/24 loss 2.7816
+[ 4183.8s] stage epochs 9/24 loss 2.7805
+[ 4395.2s] stage epochs 10/24 loss 2.7790
+[ 4607.3s] stage epochs 11/24 loss 2.7767
+[ 4820.3s] stage epochs 12/24 loss 2.7743
+[ 5032.0s] stage epochs 13/24 loss 2.7725
+[ 5243.1s] stage epochs 14/24 loss 2.7708
+[ 5454.6s] stage epochs 15/24 loss 2.7694
+[ 5666.0s] stage epochs 16/24 loss 2.7682
+[ 5878.3s] stage epochs 17/24 loss 2.7669
+[ 6091.2s] stage epochs 18/24 loss 2.7654
+[ 6304.0s] stage epochs 19/24 loss 2.7637
+[ 6516.5s] stage epochs 20/24 loss 2.7628
+[ 6728.7s] stage epochs 21/24 loss 2.7618
+[ 6941.0s] stage epochs 22/24 loss 2.7608
+[ 7153.2s] stage epochs 23/24 loss 2.7603
+[ 7365.0s] stage epochs 24/24 loss 2.7591
+[ 7621.6s] single AUC 0.910213459 rows=139992
+[ 7621.8s] {"single_auc": 0.9102134588329704, "rows": 139992, "fraud": 2337, "orders": 8, "epochs": [6, 24], "seconds": 7621.8}

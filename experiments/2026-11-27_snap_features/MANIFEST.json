@@ -1,0 +1,59 @@
+{
+  "experiment": "2026-11-27_snap_features",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3371,
+      "sha256": "c1c35b1dd842fe0ca47273de826ed17ba02356fdd5af828b65d9fd00a291238d",
+      "role": "doc"
+    },
+    {
+      "path": "results/outer0_M.npz",
+      "bytes": 1276332,
+      "sha256": "466cccb2cfcb4f479baf6e98b5e37df04ba4d07466df443c6afa2059d3cecf1e",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_M_snap.npz",
+      "bytes": 1276242,
+      "sha256": "bd476a576ac8522a2b7b58a80cfc421bb650e3984012c6b0d6c0383c26be2706",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_M.npz",
+      "bytes": 1277164,
+      "sha256": "e40cf20b1c99cebdff7fc520fb7f4996852acab66c4ca88be818cf5e124816ac",
+      "role": "data"
+    },
+    {
+      "path": "results/outer1_M_snap.npz",
+      "bytes": 1277096,
+      "sha256": "9657fde38517a6ef1352485847e9badcfd2f1e7ccfb85fbc7dbb46958dfaa9c7",
+      "role": "data"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 279,
+      "sha256": "14bdced8902ad65f56d492ad5c19c22e3cda41272f635f28ce3d1bc005cff67e",
+      "role": "data"
+    },
+    {
+      "path": "scripts/run_screen.py",
+      "bytes": 5672,
+      "sha256": "e629e339b26bfad3aa5966d8a3157dea3566cea74b571627149b99cb5bb03d20",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 7,
+    "bytes": 5116156,
+    "by_role": {
+      "script": 1,
+      "data": 5,
+      "result": 0,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

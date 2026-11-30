@@ -1,0 +1,119 @@
+{
+  "experiment": "2026-11-27_bpe_token_te",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5778,
+      "sha256": "dc05b5c3bce3be2c6762b99ea7795044d661ab6eea3ed93bf0b657d90bdcf49f",
+      "role": "doc"
+    },
+    {
+      "path": "results/cap10k_outer0_A.npz",
+      "bytes": 1277532,
+      "sha256": "ab72fda7e437dad1614b3b7713518419d6e0443b1b17ea43ef85268b146ba958",
+      "role": "data"
+    },
+    {
+      "path": "results/cap10k_outer0_L1.npz",
+      "bytes": 1276556,
+      "sha256": "8d2a41c722fac03ffb808b9779907ce7ca47aff48770668dfe4d8b79b3d0df8d",
+      "role": "data"
+    },
+    {
+      "path": "results/cap10k_outer1_A.npz",
+      "bytes": 1278050,
+      "sha256": "456191ffa23a66d7f31d19e836e1ab41448db16688ece294fb8400cf5cab1d14",
+      "role": "data"
+    },
+    {
+      "path": "results/cap10k_outer1_L1.npz",
+      "bytes": 1277730,
+      "sha256": "6e01d1a98b1276e28ce2e5de62772e40341512757aaf6c94a3b2908f4c044697",
+      "role": "data"
+    },
+    {
+      "path": "results/cap10k_summary.csv",
+      "bytes": 267,
+      "sha256": "d966cabcaaf81fc867d516b2a658b5df62bb28b7ead8b12a004f25445375a3b8",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_A.npz",
+      "bytes": 2553418,
+      "sha256": "908b9f0f5aca219d69bc24cd7b74c6d2436b556348c4c72ebcf76ff366e7ebee",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_B.npz",
+      "bytes": 2552902,
+      "sha256": "dd78d22a861e5579691ac4e2dd57fcf5a2e2ca6e661f982cef59c6a3602bc868",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_C.npz",
+      "bytes": 2550177,
+      "sha256": "438d2f1c2ba36ed0f765b378206c802e51564e38d7b0005b330b52b83fd70177",
+      "role": "data"
+    },
+    {
+      "path": "results/outer0_D.npz",
+      "bytes": 2550112,
+      "sha256": "b69c50f089d049d2d0ce4fb0ff9f143f9273a09e9fcf47c05b342fb3523ad047",
+      "role": "data"
+    },
+    {
+      "path": "results/screen_folds0.json",
+      "bytes": 789,
+      "sha256": "ba667d6ee5584c10bd5f3d999f2f4273a702f6b67a391f3025075994e4672a15",
+      "role": "result"
+    },
+    {
+      "path": "results/single_feature_auc.csv",
+      "bytes": 1635,
+      "sha256": "c58dcfa9ffe87ca2007e967763f36fa429c484d5d5cb79bc9c7559de65b92399",
+      "role": "data"
+    },
+    {
+      "path": "scripts/diagnose.py",
+      "bytes": 3538,
+      "sha256": "1ee2471bf28b141f8932dec421efab233a8da1951363f7aaaa9a0278702ede11",
+      "role": "script"
+    },
+    {
+      "path": "scripts/diagnose_l1.py",
+      "bytes": 2865,
+      "sha256": "15977a39a0c506728417764655e4e6f33510bb8f5423a202f53482dbedcd6822",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_cap_check.py",
+      "bytes": 3188,
+      "sha256": "706b7b991469f5caf4c734597f4a80cb380e018d4302284f7b7fa2d87e91aba5",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_marginal.py",
+      "bytes": 4791,
+      "sha256": "885a0f6d3331e0b9201f6e85d11e995c6ce3be4b15ba255a0bca4ae8fc51b063",
+      "role": "script"
+    },
+    {
+      "path": "scripts/run_screen.py",
+      "bytes": 7699,
+      "sha256": "32c508ab53230887fdb7d16775ffed97203c378cc21a8559823fda1a34533105",
+      "role": "script"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 17,
+    "bytes": 15347027,
+    "by_role": {
+      "script": 5,
+      "data": 10,
+      "result": 1,
+      "doc": 1,
+      "other": 0
+    }
+  }
+}

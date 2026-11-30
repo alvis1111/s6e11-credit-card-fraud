@@ -2,28 +2,24 @@
 
 [比赛页面](https://www.kaggle.com/competitions/playground-series-s6e11)。二分类 ROC-AUC。数据：train 699,960×26 / test 299,984×25，正例 11,689（约 1.67%），无缺失。原记录截止日期为 2026-11-30。
 
-## 当前状态（2026-11-23 21:47）
+## 当前状态（2026-11-30 21:28 · 双私榜封盘锁定）
 
-**双选：私榜主选 ＋ 公共备选。** 细节见 `final_selection/README.md`，本轮整理记录见 `reviews/2026-11-23_final_refresh.md`。
+**最终策略：双私榜互补锁定（两份均 100% OOF 支撑、零公共榜探测反馈）。** 细节见 `final_selection/README.md`，槽位 2 构造见 `experiments/2026-11-30_dual_private_wall50_z1/`。
 
 | 角色 | 文件 | 公共分 | 折外证据 |
 |---|---|---:|---|
-| **私榜主选** | `final_selection/submission_cv_0.95393.csv` | **0.95393**（ref `58705235`） | OOF **0.9527723622**，比旧主选 `0.95385` 高 **+5.48e-5（5/5 折，嵌套 +5.51e-5）**，公共同步 **+8.0e-5** |
-| **公共备选** | `final_selection/submission_public_0.95567.csv`（Areeb V43 quarter-step） | **0.95567**（ref `58780904`，用户实测） | 无匹配 OOF；只作公共榜对冲，不替换私榜主选 |
+| **槽位 1：私榜主选（稳态纯净）** | `final_selection/submission_cv_0.95393.csv` | **0.95393**（ref `59156785` = 原 `58705235`） | OOF **0.9527723622**（65% 旧主选 + 35% `davut_wall`，无 Z1 置底） |
+| **槽位 2：私榜次选（上行互补）** | `final_selection/submission_cv_wall50_z1_0.95391.csv` | **0.95391**（ref `59159567`） | OOF **0.9527934484**（50% 旧主选 + 50% `davut_wall` + `Z1`，**+2.11e-5、5/5 折**，p95 `+5.88e-5`） |
 
 | 指标 | 值 |
 |---|---|
-| 公共最高 | **0.95567**（2026-11-23 13:46:05 UTC，ref `58780904`；比前最高 `0.95555` 高 **0.00012**） |
-| 提交记录 | Kaggle API 返回 **44** 条：**43 COMPLETE、1 ERROR** |
-| 榜单排名 | 本轮未刷新；`reference/public_leaderboard_2026-11-22.csv` 的 **33 / 2,638** 仅为历史快照 |
-| 最近一次提交 | `58780904`（**0.95567**，当前公共备选，2026-11-23 13:46 UTC） |
-| 截止 | 2026-11-30 23:59 UTC |
-| 根目录 `submission.csv` | `submission.csv` = `final_selection/submission_cv_0.95393.csv`（`93f1873b…`，本轮未改变） |
-| 主选配方 | `0.65 × L(旧主选 58507753) + 0.35 × L(davut_wall::stack_all)`，中位权重由四折嵌套选出（`[0.35, 0.40, 0.35, 0.35, 0.40]`） |
+| 历史最高公共分（归档） | **0.95800**（Kaliden 11-30 ref `59156731`，公共榜排名 **89 / 3,685**；因目标为冲私榜前几，主动让位给双私榜槽位 2） |
+| 截止 | 北京时间 **2026-12-01 07:59**（`2026-11-30 23:59 UTC`） |
+| 根目录 `submission.csv` | `submission.csv` = `final_selection/submission_cv_0.95393.csv`（`93f1873b…`，全程未改变） |
+| 槽位 1 配方 | `0.65 × L(旧主选 58507753) + 0.35 × L(davut_wall::stack_all)`（无 Z1） |
+| 槽位 2 配方 | `rank(rank(0.50 × L(旧主选 58507753) + 0.50 × L(davut_wall::stack_all)) − 2·I(mrs < 13.1))` |
 
-新公共文件与作者实际评分版本 SHA-256 完全一致；上一公共最高 `58703666`／0.95555 和本地旧备选 `58643607`／0.95536 均已归档。公开 TabPFN-3.5 在当前主选上五折均选择 0 权重，路线关闭，详见 `experiments/2026-11-23_tfm_primary_screen/`。
-
-**最终计分勾选**：在 My Submissions 确认 **`58705235`（私榜主选 0.95393）＋ `58780904`（公共备选 0.95567）**。
+**最终计分勾选**：`59156785`（`0.95393`，65/35 无 Z1）＋ `59159567`（`0.95391`，50/50 + Z1）。
 
 ## 进展轨迹
 
@@ -53,6 +49,14 @@
 | **Aman Sat B4 固定公开输出（哈希核验）** | 作者报告 0.952552 | **0.95390** |
 | **Sriram RealMLP 差值固定融合（字节级复现）** | — | **0.95422** |
 | **95% 0.95422＋5% 自建 TE rank-logit** | — | **0.95424** |
+| Rishabh V16 原始输出恢复 | — | **0.95727** |
+| Rishabh V17 原始输出恢复 | — | **0.95726** |
+| Rishabh V18 原始输出恢复 | — | **0.95740** |
+| Dennis V54 原始输出恢复 | — | 0.95748 |
+| Monya V10 原始输出恢复 | — | 0.95748（同分备选） |
+| Areeb V26 18% XGB 融合（`59054202`） | — | 0.95779 |
+| Areeb V32 收缩（`59156738`） | — | 0.95799 |
+| **Kaliden 11-30 最终公共备选（`59156731`）** | — | **0.95800（当前公共备选，已勾选）** |
 
 ## 目录
 
@@ -88,10 +92,21 @@ submissions/
   submission_best_0.95422.csv           上一版最佳，保留
   submission_best_0.95424.csv           已退役历史公共文件
   submission_candidate_board_0.95555.csv 已退役公共备选，归档保留
-  submission_candidate_areeb_v43_quarter_step_author_public_0.95567.csv 当前公共备选的归档副本
+  submission_candidate_areeb_v43_quarter_step_author_public_0.95567.csv 旧公共备选，归档保留
+  submission_candidate_dennis_v54_public_0.95748.csv 旧公共备选，归档保留
+  submission_candidate_monya_v10_public_0.95748.csv 历史同分归档
+  submission_candidate_areeb_v26_public_0.95779.csv 旧公共备选（ref 59054202）
+  submission_candidate_cartoonistbeard_1128_public_0.95779.csv 历史同分归档（ref 59054177）
+  submission_candidate_dennis_1128eve_public_0.95779.csv 历史同分归档（ref 59054215）
+  submission_candidate_areeb_v32_public_0.95799.csv 历史归档（ref 59156738）
+  submission_candidate_kaliden_1130_public_0.95800.csv 最终公共备选（ref 59156731）
 submission.csv                         当前私榜主选的快捷副本（= final_selection/submission_cv_0.95393.csv）
-final_selection/                       最终两份：私榜主选 0.95393 / 公共备选 0.95567（含 manifest.json 与提交清单）
-experiments/2026-11-23_areeb_quarter_step/ 公共备选 0.95567 的作者哈希与提交核验
+final_selection/                       最终两份（双私榜）：0.95393（65/35 无 Z1）/ 0.95391（50/50 + Z1）
+experiments/2026-11-30_dual_private_wall50_z1/ 双私榜槽位 2（50/50 + Z1）构造、核验与实测记录
+experiments/2026-11-30_public_hedge_final/ 历史公共备选 0.95800 实测归档
+experiments/2026-11-28_public_hedge_refresh/ 公共备选 0.95779 三份实测与哈希核验
+experiments/2026-11-23_areeb_quarter_step/ 旧公共备选 0.95567 的作者哈希与提交核验
+experiments/2026-11-27_public_search/ 本轮公开检索、V16–V18、Dennis 与 Monya 实测记录
 experiments/2026-11-23_tfm_primary_screen/ 公开 TabPFN 在当前主选上的五折零权重阴性检验
 experiments/2026-11-01_lb_0.94762/
   README.md                            历史实验目录说明

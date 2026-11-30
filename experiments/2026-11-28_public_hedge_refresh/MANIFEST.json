@@ -1,0 +1,107 @@
+{
+  "experiment": "2026-11-28_public_hedge_refresh",
+  "files": [
+    {
+      "path": "data/areeb_v26_submission.csv",
+      "bytes": 7880432,
+      "sha256": "2461b2eebdf845638df7580cc2375685f9f75ccc9c34005ec5a1abb6cdc6dba3",
+      "role": "data"
+    },
+    {
+      "path": "data/cartoonistbeard_submission.csv",
+      "bytes": 7898158,
+      "sha256": "23bbd3d4326a207e4573a0941d0f4a5a5222816964d3398f0be48bd6f73687b9",
+      "role": "data"
+    },
+    {
+      "path": "data/dennis_1128eve_submission.csv",
+      "bytes": 7880432,
+      "sha256": "1005d23f74e18760d226c706a54bf33677c510490645f2c7f50991cba3830fa4",
+      "role": "data"
+    },
+    {
+      "path": "data/provenance/areeb_v26.log",
+      "bytes": 3633,
+      "sha256": "86b8f258df22c0c00c9dbf8d46916719901c60a5c8db7a1ecb1dabd1f8430e95",
+      "role": "other"
+    },
+    {
+      "path": "data/provenance/areeb_v26_metadata.json",
+      "bytes": 1226,
+      "sha256": "da0d2e4416095577c21ed9cc6d06bd67833107096c8b9feded77580f4ee0a69e",
+      "role": "doc"
+    },
+    {
+      "path": "data/provenance/cartoonistbeard.log",
+      "bytes": 8959,
+      "sha256": "50316f625c12d60123ca10da88bebcb3421024790b4611ee3b5d631d1d096831",
+      "role": "other"
+    },
+    {
+      "path": "data/provenance/cartoonistbeard_metadata.json",
+      "bytes": 828,
+      "sha256": "c4646da06bdcce3ba7106c9de32d9e5bb08a62ab64d17b20b6ece9087a193a21",
+      "role": "doc"
+    },
+    {
+      "path": "data/provenance/dennis_1128eve.log",
+      "bytes": 2344,
+      "sha256": "2ad0ad1f4f8eaf611c815413db955b7c6b046c6630e6bf52d61f12171d59270e",
+      "role": "other"
+    },
+    {
+      "path": "data/provenance/dennis_1128eve_metadata.json",
+      "bytes": 826,
+      "sha256": "49119901f90aefbe9e8e837464ba0a2e20ade2920040178269103f80adf879c7",
+      "role": "doc"
+    },
+    {
+      "path": "data/provenance/dennis_1128eve_proof.json",
+      "bytes": 162,
+      "sha256": "d3629bf25c3c8ba0ce4cd04406555b74045e25a967e7b93ea5f0a60cb3e3670b",
+      "role": "doc"
+    },
+    {
+      "path": "data/provenance/submission_result_2026-11-28.png",
+      "bytes": 50131,
+      "sha256": "5c5a01da35dd31367c2666d44b35bc61743fe2ad07f20ab2fbed413ae3d4522e",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3779,
+      "sha256": "88248bc8a91870d4b7428288d4ac3a1ca0c86e333136bbe8ad38660cf0ad19bd",
+      "role": "doc"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 4264,
+      "sha256": "86c69ac1e1812433e1b89d57e4f1f5c452d04cae9021471121bdeb86aa54e663",
+      "role": "result"
+    },
+    {
+      "path": "scripts/verify_candidates.py",
+      "bytes": 6213,
+      "sha256": "2e330263eec8ac96b7b8a37e60d55771ed7c66eec6a5123cf675a6099167d571",
+      "role": "script"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 1279,
+      "sha256": "24e63b1a8c2260e7fee5094809ee9483e22076028629c508a2433203cc37a0b6",
+      "role": "doc"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 15,
+    "bytes": 23742666,
+    "by_role": {
+      "script": 1,
+      "data": 3,
+      "result": 1,
+      "doc": 6,
+      "other": 4
+    }
+  }
+}

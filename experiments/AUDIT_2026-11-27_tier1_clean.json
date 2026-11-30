@@ -1,0 +1,21 @@
+{
+  "source": "experiments/AUDIT_2026-11-27_cv_lb_clean.csv",
+  "n_points": 12,
+  "spearman_oof_public": 0.9543859649122807,
+  "pearson_oof_public": 0.9586455865541712,
+  "gap_mean": 0.0007793597077748582,
+  "gap_sd": 0.0008191713681953628,
+  "gap_q25": 0.00021445345597859999,
+  "gap_median": 0.00079230799999995,
+  "gap_q75": 0.0012385,
+  "gap_q75_over_q25": 5.77514591382285,
+  "main": {
+    "oof": 0.9527723622,
+    "public": 0.95393,
+    "gap": 0.0011576377999999998,
+    "gap_percentile_below": 0.75
+  },
+  "slope_low60": 1.0627859224758125,
+  "slope_high40": 0.8890138664115176,
+  "note": "cleaned 12-point set (same file + same OOF only). Supersedes the 15-point AUDIT_2026-11-27_tier1.json for the review's claims; quartiles are numpy linear interpolation on 12 points."
+}

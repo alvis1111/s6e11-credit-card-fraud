@@ -1,0 +1,155 @@
+{
+  "experiment": "2026-11-27_public_search",
+  "files": [
+    {
+      "path": "provenance/metadata/dennis/kernel-metadata.json",
+      "bytes": 821,
+      "sha256": "0f92e180432a5511534ed8a1bfe53ec4aa5626b18d59cf7b23f16f2d921419a5",
+      "role": "doc"
+    },
+    {
+      "path": "provenance/metadata/dennis/s6e11-fraud-signal-rank-fusion-four-refinements.ipynb",
+      "bytes": 3089,
+      "sha256": "1649d7fc5d3d48b101587134f29b2589d3857bf15ebc7be71d57ac693c8957a6",
+      "role": "other"
+    },
+    {
+      "path": "provenance/metadata/monya/kernel-metadata.json",
+      "bytes": 944,
+      "sha256": "2dd16b8eb2017b7f039146b0cb8d344a363c29a9ea31bc864a3fbc84448001b3",
+      "role": "doc"
+    },
+    {
+      "path": "provenance/metadata/monya/s6e11-zero-fraud-zones-and-rank-extrapolation.ipynb",
+      "bytes": 5775,
+      "sha256": "336f2a75507b769c9a93f870fc51999cfed4b1bd448f18b68b0bf048a07aa72b",
+      "role": "other"
+    },
+    {
+      "path": "provenance/scripts/prepare_dennis_candidate.py",
+      "bytes": 2376,
+      "sha256": "c2bc469f85c069190d60b2e27bf60ecd2dd3b5186418d73cfb986bdbf889dc30",
+      "role": "script"
+    },
+    {
+      "path": "provenance/scripts/prepare_historical_candidates.py",
+      "bytes": 2413,
+      "sha256": "ca02b83c31c5db41beb4a6aed8c1e8799852b91ad8cc9f4168d7c5c154575c7e",
+      "role": "script"
+    },
+    {
+      "path": "provenance/scripts/record_dennis_score.py",
+      "bytes": 1920,
+      "sha256": "32faf20d6dafe721f0525eaa3df4d437ba4218e72d547c91395c0b298d453094",
+      "role": "script"
+    },
+    {
+      "path": "provenance/scripts/record_monya_score.py",
+      "bytes": 2246,
+      "sha256": "fd151dcf722521419b89d4fcd3e87d47950cc7937004f5a94fafcede30af2e22",
+      "role": "script"
+    },
+    {
+      "path": "provenance/scripts/record_verified_scores.py",
+      "bytes": 1729,
+      "sha256": "7fad2331d6243dc229ab1c0c83ab9eaaab5f9ac83fba5e96a847547f8077e0ce",
+      "role": "script"
+    },
+    {
+      "path": "provenance/scripts/reproduce_v16_v17.py",
+      "bytes": 4939,
+      "sha256": "bee69b5fa810f69a1a8e3e54135f662bb8f294365bdc4a3dbb79f3db04dda1fe",
+      "role": "script"
+    },
+    {
+      "path": "provenance/submission_result.png",
+      "bytes": 80621,
+      "sha256": "c1d2786511216327d08ebdff28b04ad5cf339b3585cd571d0bb2efe52ccdef34",
+      "role": "other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1379,
+      "sha256": "302a29f08697a1332749a853f169d49c262f89aa34353112c8474cdce8f4f3a0",
+      "role": "doc"
+    },
+    {
+      "path": "report.md",
+      "bytes": 8327,
+      "sha256": "a33e9d0a6ff8f4f0bf4a719d544f853dc1deb53b2b21e980973544fbd2e1b8d9",
+      "role": "doc"
+    },
+    {
+      "path": "results/delivery_manifest.json",
+      "bytes": 1911,
+      "sha256": "eb387fd3599e8a67fff4cfd7cc17281b550aa3bba8157bcba0d674ced7fd2f54",
+      "role": "result"
+    },
+    {
+      "path": "results/dennis_candidate_validation.json",
+      "bytes": 1188,
+      "sha256": "c846cdd49744c2af2742abdc3c980c107e14fe063f070f59d8ea89505c10347e",
+      "role": "result"
+    },
+    {
+      "path": "results/historical_candidates_manifest.json",
+      "bytes": 5251,
+      "sha256": "20bf6263009e044085874892819cca1ac71032488441987826b24f749d8714f2",
+      "role": "result"
+    },
+    {
+      "path": "results/submission_candidate_dennis_v54_public_0.95748.csv",
+      "bytes": 7880432,
+      "sha256": "00a6cececb73bced64066c5bb23e185e0ea00d2508b6eb31ed1027aa4fad98e7",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_monya_v10_public_0.95748.csv",
+      "bytes": 7880324,
+      "sha256": "9500a2e69ca981652bdbc5a257e18410ca72b5a9084e2a2dbab303b4332a6b5e",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_rishabh_v16_public_0.95727.csv",
+      "bytes": 7880385,
+      "sha256": "8da95ef8227f717c254befa1218d4f734cae90981972bc4cd64454780a4267ca",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_rishabh_v17_public_0.95726.csv",
+      "bytes": 7880385,
+      "sha256": "658e2d8ae588ddce8302160d724dd144cc02336c9bdf31fd7d6fc7d43693aa3a",
+      "role": "data"
+    },
+    {
+      "path": "results/submission_candidate_rishabh_v18_public_0.95740.csv",
+      "bytes": 7880432,
+      "sha256": "04c90efb29839b9b87b97563f8246764234aa9064372c2c9d4f51e4211167da8",
+      "role": "data"
+    },
+    {
+      "path": "results/verified_scores.json",
+      "bytes": 430,
+      "sha256": "4974ceb5f54e1ea1df4a6060fb3692f1d0f39e289d2bae98d97c00a6bd8b35a8",
+      "role": "result"
+    },
+    {
+      "path": "submission_record.json",
+      "bytes": 2372,
+      "sha256": "064d2e5192edbfb28831a6b8bb341c2649bebcf1a378d16fadb570beadf3c79c",
+      "role": "doc"
+    }
+  ],
+  "excluded": [],
+  "totals": {
+    "files": 23,
+    "bytes": 39529689,
+    "by_role": {
+      "script": 6,
+      "data": 5,
+      "result": 4,
+      "doc": 5,
+      "other": 3
+    }
+  }
+}

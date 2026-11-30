@@ -1,0 +1,15 @@
+{
+  "id": "elvisgem/s6e11-coltok-fold0",
+  "title": "S6E11 column-token generative fold0",
+  "code_file": "coltok_fold0.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": []
+}
